@@ -1,7 +1,7 @@
 {
   "version": "3.2",
-  "total_rules": 5436,
-  "total_migrations": 733,
+  "total_rules": 5438,
+  "total_migrations": 731,
   "modules_processed": 100,
   "rules": {
     "d131acb1": {
@@ -12897,7 +12897,7 @@
     "3ee01622": {
       "hash": "3ee01622",
       "character": "Belle",
-      "description": "Belle Body VB Hash",
+      "description": "Belle Body blend",
       "version_from": "",
       "version_to": "3.0",
       "actions": [
@@ -12910,8 +12910,11 @@
           "section_content": "match_priority = 0\n"
         },
         {
-          "type": "update_hash",
-          "new_hash": "b5e687b6"
+          "type": "multiply_section_if_missing",
+          "equiv_hashes": [
+            "b5e687b6"
+          ],
+          "section_title": "Belle.Body.Blend.A"
         }
       ]
     },
@@ -12981,7 +12984,7 @@
     "b4cd8580": {
       "hash": "b4cd8580",
       "character": "Belle",
-      "description": "Belle Leg VB Hash",
+      "description": "Belle Legs blend",
       "version_from": "",
       "version_to": "3.0",
       "actions": [
@@ -12994,8 +12997,11 @@
           "section_content": "match_priority = 0\n"
         },
         {
-          "type": "update_hash",
-          "new_hash": "2b02677a"
+          "type": "multiply_section_if_missing",
+          "equiv_hashes": [
+            "2b02677a"
+          ],
+          "section_title": "Belle.Legs.Blend.A"
         }
       ]
     },
@@ -114167,6 +114173,38 @@
           "new_hash": "b1edaf35"
         }
       ]
+    },
+    "b5e687b6": {
+      "hash": "b5e687b6",
+      "character": "Belle",
+      "description": "Belle Body blend",
+      "version_from": "",
+      "version_to": "",
+      "actions": [
+        {
+          "type": "multiply_section_if_missing",
+          "equiv_hashes": [
+            "3ee01622"
+          ],
+          "section_title": "Belle.Body.Blend.B"
+        }
+      ]
+    },
+    "2b02677a": {
+      "hash": "2b02677a",
+      "character": "Belle",
+      "description": "Belle Legs blend",
+      "version_from": "",
+      "version_to": "",
+      "actions": [
+        {
+          "type": "multiply_section_if_missing",
+          "equiv_hashes": [
+            "b4cd8580"
+          ],
+          "section_title": "Belle.Legs.Blend.B"
+        }
+      ]
     }
   },
   "migrations": [
@@ -119179,14 +119217,6 @@
       "version_to": "capture"
     },
     {
-      "old_hash": "3ee01622",
-      "new_hash": "b5e687b6",
-      "character": "Belle",
-      "component": "Belle Body VB Hash",
-      "version_from": "Previous",
-      "version_to": "capture"
-    },
-    {
       "old_hash": "24639b77",
       "new_hash": "ddcf8e95",
       "character": "Belle",
@@ -119207,14 +119237,6 @@
       "new_hash": "7b339a6e",
       "character": "Belle",
       "component": "Belle BodyA MaterialMap 2048p Hash",
-      "version_from": "Previous",
-      "version_to": "capture"
-    },
-    {
-      "old_hash": "b4cd8580",
-      "new_hash": "2b02677a",
-      "character": "Belle",
-      "component": "Belle Leg VB Hash",
       "version_from": "Previous",
       "version_to": "capture"
     },
