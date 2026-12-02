@@ -1,12 +1,12 @@
 [
   {
-    "id": "2.3.0-release",
+    "id": "2.3.1-release",
     "date": "2026-12-01T21:36:11Z",
-    "title": "Fairy's Secret Folder 2.3.0 is out",
+    "title": "Fairy's Secret Folder 2.3.1 is out",
     "message": "Fairy-led setup with three interface levels, in-app XXMI install and DirectX 12 alerts, inline card edits, one mod per Agent, import carry-over, better in-game toggles, and crash diagnosis. Existing players keep everything unlocked.",
-    "title_pt_BR": "Fairy's Secret Folder 2.3.0 chegou",
+    "title_pt_BR": "Fairy's Secret Folder 2.3.1 chegou",
     "message_pt_BR": "Configuração guiada pela Fairy com três níveis de interface, instalação do XXMI no app e alertas de DirectX 12, edição direto no card, um mod por Agente, importação com desfazer, menu no jogo melhorado e diagnóstico de crashes. Quem já usa mantém tudo liberado.",
-    "title_zh": "Fairy's Secret Folder 2.3.0 已发布",
+    "title_zh": "Fairy's Secret Folder 2.3.1 已发布",
     "message_zh": "新增由 Fairy 引导的开局设置与三级界面模式、应用内安装 XXMI 与 DirectX 12 提示、卡片内快捷编辑、每位代理人仅启用一个 Mod、导入保留与撤销、游戏内菜单与开关保存改进，以及崩溃诊断。老玩家默认保留全部功能。"
   },
   {
