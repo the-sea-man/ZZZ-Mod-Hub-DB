@@ -2,191 +2,912 @@
   {
     "id": "deep_sea_visitor",
     "name": "Deep Sea Visitor",
-    "aliases": ["deep_sea_visitor", "ellen weapon"],
+    "aliases": [
+      "deep_sea_visitor",
+      "ellen weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Deep Sea Visitor.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1191": {
+            "ib": "3815fc9a",
+            "position_vb": "492f7283",
+            "texcoord_vb": "a1cd5aff",
+            "blend_vb": "6f84e452",
+            "draw_vb": "58ff610a"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Visitante das Profundezas"
   },
   {
     "id": "steel_cushion",
     "name": "Steel Cushion",
-    "aliases": ["steel_cushion", "nekomata weapon"],
+    "aliases": [
+      "steel_cushion",
+      "nekomata weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Steel Cushion.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1021": {
+            "ib": "8602c1a8",
+            "position_vb": "420fb04b",
+            "texcoord_vb": "59ec2307",
+            "blend_vb": "d4713d2e",
+            "draw_vb": "83b4ad66"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Almofada de Aço"
   },
   {
     "id": "the_brimstone",
     "name": "The Brimstone",
-    "aliases": ["the_brimstone", "soldier 11 weapon"],
+    "aliases": [
+      "the_brimstone",
+      "soldier 11 weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine The Brimstone.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1041": {
+            "ib": "d5fc6feb",
+            "position_vb": "c1d8c278",
+            "draw_vb": "f90ca8a7",
+            "alt_hashes": [
+              {
+                "ib": "05837aaf",
+                "position_vb": "0e73f1d5",
+                "texcoord_vb": "1bd117ef",
+                "blend_vb": "d6f7f3ec",
+                "draw_vb": "534fd59a"
+              },
+              {
+                "ib": "547edef6",
+                "position_vb": "a0cd3e85",
+                "draw_vb": "9819545a"
+              }
+            ]
+          },
+          "Weapon_S_1042": {
+            "ib": "f54dd044",
+            "position_vb": "2e4dcf1e",
+            "draw_vb": "1699a5c1"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "O Enxofre"
   },
   {
     "id": "the_restrained",
     "name": "The Restrained",
-    "aliases": ["the_restrained", "lycaon weapon"],
+    "aliases": [
+      "the_restrained",
+      "lycaon weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine The Restrained.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Open": {
+            "ib": "2c710552",
+            "position_vb": "c7bedfcd",
+            "texcoord_vb": "65a4ac4a",
+            "blend_vb": "0f825332",
+            "draw_vb": "2d4f77bd"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "O Restrito"
   },
   {
     "id": "fusion_compiler",
     "name": "Fusion Compiler",
-    "aliases": ["fusion_compiler", "grace weapon"],
+    "aliases": [
+      "fusion_compiler",
+      "grace weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Fusion Compiler.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1181": {
+            "ib": "7a9b7997",
+            "position_vb": "ba123081",
+            "texcoord_vb": "2afe9ace",
+            "blend_vb": "3c56919d",
+            "draw_vb": "e852f58f",
+            "alt_hashes": [
+              {
+                "ib": "506aa9c7",
+                "position_vb": "1853a201",
+                "draw_vb": "2087c8de"
+              }
+            ]
+          },
+          "Weapon_S_1182": {
+            "ib": "a2010536",
+            "position_vb": "7d3b7e92",
+            "draw_vb": "45ef144d"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Compilador de Fusão"
   },
   {
     "id": "weeping_cradle",
     "name": "Weeping Cradle",
-    "aliases": ["weeping_cradle", "rina weapon"],
+    "aliases": [
+      "weeping_cradle",
+      "rina weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Weeping Cradle.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1211": {
+            "ib": "5d7c96c2",
+            "position_vb": "aa91729a",
+            "draw_vb": "92451845",
+            "alt_hashes": [
+              {
+                "ib": "66acd6ad",
+                "position_vb": "fe957422",
+                "texcoord_vb": "9f497d79",
+                "blend_vb": "b4bbb984",
+                "draw_vb": "e69b2c29"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Berço Choroso"
   },
   {
     "id": "hellfire_gears",
     "name": "Hellfire Gears",
-    "aliases": ["hellfire_gears", "koleda weapon"],
+    "aliases": [
+      "hellfire_gears",
+      "koleda weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Hellfire Gears.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1101": {
+            "ib": "8cf6e0a4",
+            "position_vb": "0565df85",
+            "texcoord_vb": "d90574da",
+            "blend_vb": "fae5c6c1",
+            "draw_vb": "d25d6cac",
+            "alt_hashes": [
+              {
+                "ib": "3f79c731",
+                "position_vb": "9240d561",
+                "draw_vb": "aa94bfbe"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Engrenagens Infernais"
   },
   {
     "id": "riot_suppressor_mark_vi",
     "name": "Riot Suppressor Mark VI",
-    "aliases": ["riot_suppressor_mark_vi", "zhu yuan weapon"],
+    "aliases": [
+      "riot_suppressor_mark_vi",
+      "zhu yuan weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Riot Suppressor Mark VI.png",
-    "release_date": "2024-07-24"
+    "release_date": "2024-07-24",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1241": {
+            "ib": "e6e05bc9",
+            "position_vb": "e8e7b329",
+            "texcoord_vb": "fba199b9",
+            "blend_vb": "e41eeaa3",
+            "draw_vb": "523c6af8",
+            "alt_hashes": [
+              {
+                "ib": "99d68cc8",
+                "position_vb": "109627f5",
+                "draw_vb": "28424d2a"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Supressora de Motim - Tipo VI"
   },
   {
     "id": "sharpened_stinger",
     "name": "Sharpened Stinger",
-    "aliases": ["sharpened_stinger", "jane doe weapon"],
+    "aliases": [
+      "sharpened_stinger",
+      "jane doe weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Sharpened Stinger.png",
-    "release_date": "2024-09-04"
+    "release_date": "2024-09-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1261": {
+            "ib": "d631308b",
+            "position_vb": "475433f1",
+            "texcoord_vb": "332043b0",
+            "blend_vb": "2a1cacfc",
+            "draw_vb": "278f864e"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Espinhaço Afiado"
   },
   {
     "id": "tusks_of_fury",
     "name": "Tusks of Fury",
-    "aliases": ["tusks_of_fury", "caesar weapon"],
+    "aliases": [
+      "tusks_of_fury",
+      "caesar weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Tusks of Fury.png",
-    "release_date": "2024-09-25"
+    "release_date": "2024-09-25",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Open": {
+            "ib": "3c027b58",
+            "position_vb": "005a91ac",
+            "draw_vb": "388efb73"
+          },
+          "Open001": {
+            "ib": "e9cd5715",
+            "position_vb": "f934c066",
+            "draw_vb": "c1e0aab9"
+          },
+          "Open002": {
+            "ib": "d37b58b4",
+            "position_vb": "d3ab3efe",
+            "draw_vb": "eb7f5421"
+          },
+          "Other_CZH_001": {
+            "ib": "efa66f30",
+            "position_vb": "e45a19d7",
+            "draw_vb": "dc8e7308"
+          },
+          "Other_CZH_002": {
+            "ib": "e62c2402",
+            "position_vb": "3b2654d0",
+            "draw_vb": "03f23e0f"
+          },
+          "Other_CZH_003": {
+            "ib": "5510225a",
+            "position_vb": "ea6333dc",
+            "draw_vb": "d2b75903"
+          },
+          "Weapon_S_1071": {
+            "ib": "da4f8547",
+            "position_vb": "8246d549",
+            "texcoord_vb": "b89d1216",
+            "blend_vb": "e0e17deb",
+            "draw_vb": "9efb85b9"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Presas da Investida"
   },
   {
     "id": "flamemaker_shaker",
     "name": "Flamemaker Shaker",
-    "aliases": ["flamemaker_shaker", "burnice weapon"],
+    "aliases": [
+      "flamemaker_shaker",
+      "burnice weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Flamemaker Shaker.png",
-    "release_date": "2024-10-16"
+    "release_date": "2024-10-16",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "01": {
+            "ib": "fcdda83d",
+            "position_vb": "aabda8d3",
+            "draw_vb": "9269c20c"
+          },
+          "02": {
+            "ib": "65568495",
+            "position_vb": "babe6228",
+            "draw_vb": "826a08f7"
+          },
+          "03": {
+            "ib": "dce52a35",
+            "position_vb": "0d45a82c",
+            "draw_vb": "3591c2f3"
+          },
+          "07": {
+            "ib": "580928b7",
+            "position_vb": "10015e0e",
+            "draw_vb": "28d534d1"
+          },
+          "08": {
+            "ib": "67c37e46",
+            "position_vb": "993f48d7",
+            "draw_vb": "a1eb2208"
+          },
+          "10": {
+            "ib": "0c4dd909",
+            "position_vb": "24a22f3c",
+            "draw_vb": "1c7645e3"
+          },
+          "Weapon_S_1171": {
+            "ib": "bc7c3cf6",
+            "position_vb": "f4685bbf",
+            "texcoord_vb": "f31e3461",
+            "blend_vb": "0f94d117",
+            "draw_vb": "57f85f0a"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Coqueteleira Ardente"
   },
   {
     "id": "hailstorm_shrine",
     "name": "Hailstorm Shrine",
-    "aliases": ["hailstorm_shrine", "miyabi weapon"],
+    "aliases": [
+      "hailstorm_shrine",
+      "miyabi weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Hailstorm Shrine.png",
-    "release_date": "2024-12-18"
+    "release_date": "2024-12-18",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Part003": {
+            "ib": "86e081e0",
+            "position_vb": "e9b38745",
+            "draw_vb": "d167ed9a"
+          },
+          "Part01": {
+            "ib": "390701e8",
+            "position_vb": "6800311c",
+            "texcoord_vb": "c40bcfa7",
+            "blend_vb": "d0c61679",
+            "draw_vb": "be0cab01"
+          },
+          "Part02": {
+            "ib": "1709a711",
+            "position_vb": "5f682281",
+            "texcoord_vb": "07413f5e",
+            "blend_vb": "4b2369f1",
+            "draw_vb": "7adfce95"
+          },
+          "Weapon_S_1091": {
+            "ib": "6a3ffc8b",
+            "position_vb": "b5ece004",
+            "draw_vb": "8d388adb"
+          },
+          "Weapon_S_1092": {
+            "ib": "a3d90f44",
+            "position_vb": "a12881c8",
+            "draw_vb": "99fceb17"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Santuário da Tormenta"
   },
   {
     "id": "timeweaver",
     "name": "Timeweaver",
-    "aliases": ["timeweaver", "yanagi weapon"],
+    "aliases": [
+      "timeweaver",
+      "yanagi weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Timeweaver.png",
-    "release_date": "2024-11-06"
+    "release_date": "2024-11-06",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1221": {
+            "ib": "767fb4a6",
+            "position_vb": "3d6b35ac",
+            "draw_vb": "05bf5f73",
+            "alt_hashes": [
+              {
+                "ib": "418a029b",
+                "position_vb": "a18c609e",
+                "texcoord_vb": "109bfa29",
+                "blend_vb": "9b89b842",
+                "draw_vb": "6d6b32cc"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Sábio do Tempo"
   },
   {
     "id": "blazing_laurel",
     "name": "Blazing Laurel",
-    "aliases": ["blazing_laurel", "lighter weapon"],
+    "aliases": [
+      "blazing_laurel",
+      "lighter weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Blazing Laurel.png",
-    "release_date": "2024-11-27"
+    "release_date": "2024-11-27",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1161": {
+            "ib": "c5d2388d",
+            "position_vb": "f8542fca",
+            "texcoord_vb": "d2e74471",
+            "blend_vb": "eca91f5a",
+            "draw_vb": "6f2f939b"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Coroa Flamejante"
   },
   {
     "id": "demara_battery_mark_ii",
     "name": "Demara Battery Mark II",
-    "aliases": ["demara_battery_mark_ii", "anby weapon"],
+    "aliases": [
+      "demara_battery_mark_ii",
+      "anby weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Demara Battery Mark II.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_1011": {
+            "ib": "7ea55a0c",
+            "position_vb": "01df1e12",
+            "texcoord_vb": "e94967bf",
+            "blend_vb": "9b0b7685",
+            "draw_vb": "a6d4af40"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Bateria da Demara - Tipo II"
   },
   {
     "id": "the_vault",
     "name": "The Vault",
-    "aliases": ["the_vault", "nicole weapon"],
+    "aliases": [
+      "the_vault",
+      "nicole weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine The Vault.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_1031": {
+            "ib": "f5135195",
+            "position_vb": "220a3c3c",
+            "texcoord_vb": "a82b8f9c",
+            "blend_vb": "8e5e40cc",
+            "draw_vb": "d3db09de"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Baú da Fortuna"
   },
   {
     "id": "starlight_engine_replica",
     "name": "Starlight Engine Replica",
-    "aliases": ["starlight_engine_replica", "billy weapon"],
+    "aliases": [
+      "starlight_engine_replica",
+      "billy weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Starlight Engine Replica.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "01_Eyes": {
+            "ib": "27572da8",
+            "position_vb": "64eac2e4",
+            "draw_vb": "5c3ea83b"
+          },
+          "Weapon_A_1081": {
+            "ib": "23a5f586",
+            "position_vb": "8f1c890d",
+            "texcoord_vb": "01995128",
+            "blend_vb": "dae1ab1b",
+            "draw_vb": "a55ae7b2"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Réplica de Motor da Constelação"
   },
   {
     "id": "big_cylinder",
     "name": "Big Cylinder",
-    "aliases": ["big_cylinder", "ben weapon"],
+    "aliases": [
+      "big_cylinder",
+      "ben weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Big Cylinder.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_1121": {
+            "ib": "2edba01e",
+            "position_vb": "6d1791c2",
+            "texcoord_vb": "041425db",
+            "blend_vb": "537a04ae",
+            "draw_vb": "520158c7"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Cilindro Grande"
   },
   {
     "id": "drill_rig_red_axis",
     "name": "Drill Rig - Red Axis",
-    "aliases": ["drill_rig_red_axis", "anton weapon"],
+    "aliases": [
+      "drill_rig_red_axis",
+      "anton weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Drill Rig - Red Axis.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_1111": {
+            "ib": "63332d70",
+            "position_vb": "b102158e",
+            "texcoord_vb": "e61aab15",
+            "blend_vb": "dbac5741",
+            "draw_vb": "ce64165a"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Perfuratriz - Eixo Vermelho"
   },
   {
     "id": "housekeeper",
     "name": "Housekeeper",
-    "aliases": ["housekeeper", "corin weapon"],
+    "aliases": [
+      "housekeeper",
+      "corin weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Housekeeper.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_1061": {
+            "ib": "c4c97ef8",
+            "position_vb": "ce7772e7",
+            "texcoord_vb": "13162698",
+            "blend_vb": "712e4f0f",
+            "draw_vb": "aae942a9"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Assistente Doméstico"
   },
   {
     "id": "bashful_demon",
     "name": "Bashful Demon",
-    "aliases": ["bashful_demon", "soukaku weapon"],
+    "aliases": [
+      "bashful_demon",
+      "soukaku weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Bashful Demon.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_1131": {
+            "ib": "a5016b2b",
+            "position_vb": "6b9e5648",
+            "draw_vb": "534a3c97",
+            "alt_hashes": [
+              {
+                "ib": "49547c48",
+                "position_vb": "f4945074",
+                "texcoord_vb": "d839332a",
+                "blend_vb": "df7a9518",
+                "draw_vb": "b0994efa"
+              },
+              {
+                "ib": "90eed756",
+                "position_vb": "77953860",
+                "draw_vb": "4f4152bf"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Demônio Bisonho"
   },
   {
     "id": "peacekeeper_specialized",
     "name": "Peacekeeper Specialized",
-    "aliases": ["peacekeeper_specialized", "seth weapon"],
+    "aliases": [
+      "peacekeeper_specialized",
+      "seth weapon"
+    ],
     "faction": "W-Engine",
-    "image_url": "",
-    "release_date": "2024-09-04"
+    "image_url": "images/W-Engine Peacekeeper - Specialized.webp",
+    "release_date": "2024-09-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_1271": {
+            "ib": "3d6d71f5",
+            "position_vb": "91d7f151",
+            "texcoord_vb": "74e0ac9a",
+            "blend_vb": "4887fc03",
+            "draw_vb": "504e2306"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Pacificador — Especializado"
   },
   {
     "id": "roaring_furnace",
     "name": "Roaring Furnace",
-    "aliases": ["roaring_furnace", "lucy weapon"],
+    "aliases": [
+      "roaring_furnace",
+      "lucy weapon"
+    ],
     "faction": "W-Engine",
-    "image_url": "",
-    "release_date": "2024-07-04"
+    "image_url": "images/W-Engine Roaring Fur-nace.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1391": {
+            "ib": "0c3150ef",
+            "position_vb": "35764d6d",
+            "texcoord_vb": "970d7192",
+            "blend_vb": "805daba6",
+            "draw_vb": "51b2d3ae"
+          },
+          "Weapon_S_1392": {
+            "ib": "48c75d7f",
+            "position_vb": "a4d10cbc",
+            "draw_vb": "9c056663"
+          },
+          "Weapon_S_1393": {
+            "ib": "f09d8dfe",
+            "position_vb": "7c3e339c",
+            "draw_vb": "44ea5943"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Fornalha Fufuriosa"
   },
   {
     "id": "original_transducer",
     "name": "Original Transducer",
-    "aliases": ["original_transducer", "piper weapon"],
+    "aliases": [
+      "original_transducer",
+      "piper weapon"
+    ],
     "faction": "W-Engine",
     "image_url": "",
     "release_date": "2024-07-04"
@@ -194,41 +915,3364 @@
   {
     "id": "bunny_band",
     "name": "Bunny Band",
-    "aliases": ["bunny_band"],
+    "aliases": [
+      "bunny_band"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Bunny Band.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_10": {
+            "ib": "869a02ef",
+            "position_vb": "1b33608c",
+            "texcoord_vb": "a23d1fdd",
+            "blend_vb": "5969d457",
+            "draw_vb": "2df816a7"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Band de Coelhinho"
   },
   {
     "id": "street_superstar",
     "name": "Street Superstar",
-    "aliases": ["street_superstar"],
+    "aliases": [
+      "street_superstar"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Street Superstar.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_01": {
+            "ib": "69a4c863",
+            "position_vb": "72446844",
+            "draw_vb": "4a90029b",
+            "alt_hashes": [
+              {
+                "ib": "19402b6f"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Superestrela das Ruas"
   },
   {
     "id": "steam_oven",
     "name": "Steam Oven",
-    "aliases": ["steam_oven"],
+    "aliases": [
+      "steam_oven"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Steam Oven.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_05": {
+            "ib": "ab91bf41",
+            "position_vb": "532af2d1",
+            "texcoord_vb": "29f59ca0",
+            "blend_vb": "297b2154",
+            "draw_vb": "f8cc709b"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Cozido a Vapor"
   },
   {
     "id": "starlight_engine",
     "name": "Starlight Engine",
-    "aliases": ["starlight_engine"],
+    "aliases": [
+      "starlight_engine"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Starlight Engine.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_04": {
+            "ib": "80f9c0ca"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Motor da Constelação"
   },
   {
     "id": "gilded_blossom",
     "name": "Gilded Blossom",
-    "aliases": ["gilded_blossom"],
+    "aliases": [
+      "gilded_blossom"
+    ],
     "faction": "W-Engine",
     "image_url": "images/W-Engine Gilded Blossom.png",
-    "release_date": "2024-08-14"
+    "release_date": "2024-08-14",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_13": {
+            "ib": "417eba50"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Florescer Dourado"
+  },
+  {
+    "id": "lunarpleniluna",
+    "name": "[Lunar] Pleniluna",
+    "aliases": [
+      "[lunar] pleniluna",
+      "lunar pleniluna",
+      "weapon_b_common_01"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Lunar Pleniluna.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_01": {
+            "ib": "80653b8f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Lunar] Plenilúnio"
+  },
+  {
+    "id": "lunardecrescent",
+    "name": "[Lunar] Decrescent",
+    "aliases": [
+      "[lunar] decrescent",
+      "lunar decrescent",
+      "weapon_b_common_02"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Lunar Decrescent.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_02": {
+            "ib": "80653b8f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Lunar] Decrescente"
+  },
+  {
+    "id": "lunarnoviluna",
+    "name": "[Lunar] Noviluna",
+    "aliases": [
+      "[lunar] noviluna",
+      "lunar noviluna",
+      "weapon_b_common_03"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Lunar Noviluna.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_03": {
+            "ib": "80653b8f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Lunar] Novilúnio"
+  },
+  {
+    "id": "reverbmarki",
+    "name": "[Reverb] Mark I",
+    "aliases": [
+      "[reverb] mark i",
+      "reverb mark i",
+      "weapon_b_common_04"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Support",
+    "image_url": "images/W-Engine Reverb Mark I.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_04": {
+            "ib": "debc3d2e"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Reverberação] Tipo I"
+  },
+  {
+    "id": "reverbmarkii",
+    "name": "[Reverb] Mark II",
+    "aliases": [
+      "[reverb] mark ii",
+      "reverb mark ii",
+      "weapon_b_common_05"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Support",
+    "image_url": "images/W-Engine Reverb Mark II.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_05": {
+            "ib": "300697d9"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Reverberação] Tipo II"
+  },
+  {
+    "id": "reverbmarkiii",
+    "name": "[Reverb] Mark III",
+    "aliases": [
+      "[reverb] mark iii",
+      "reverb mark iii",
+      "weapon_b_common_06"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Support",
+    "image_url": "images/W-Engine Reverb Mark III.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_06": {
+            "ib": "300697d9"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Reverberação] Tipo III"
+  },
+  {
+    "id": "vortexrevolver",
+    "name": "[Vortex] Revolver",
+    "aliases": [
+      "[vortex] revolver",
+      "vortex revolver",
+      "weapon_b_common_07"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Vortex Revolver.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_07": {
+            "ib": "300697d9"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Vórtice] Revólver"
+  },
+  {
+    "id": "vortexarrow",
+    "name": "[Vortex] Arrow",
+    "aliases": [
+      "[vortex] arrow",
+      "vortex arrow",
+      "weapon_b_common_08"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Vortex Arrow.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_08": {
+            "ib": "300697d9"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Vórtice] Flecha"
+  },
+  {
+    "id": "vortexhatchet",
+    "name": "[Vortex] Hatchet",
+    "aliases": [
+      "[vortex] hatchet",
+      "vortex hatchet",
+      "weapon_b_common_09"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Vortex Hatchet.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_09": {
+            "ib": "300697d9"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Vórtice] Machado"
+  },
+  {
+    "id": "magneticstormalpha",
+    "name": "[Magnetic Storm] Alpha",
+    "aliases": [
+      "[magnetic storm] alpha",
+      "magnetic storm alpha",
+      "weapon_b_common_10"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Magnetic Storm Alpha.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_10": {
+            "ib": "82fa2663"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Tempestade Magnética] Alfa"
+  },
+  {
+    "id": "magneticstormbravo",
+    "name": "[Magnetic Storm] Bravo",
+    "aliases": [
+      "[magnetic storm] bravo",
+      "magnetic storm bravo",
+      "weapon_b_common_11"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Magnetic Storm Bravo.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_11": {
+            "ib": "ccc00937"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Tempestade Magnética] Bravo"
+  },
+  {
+    "id": "magneticstormcharlie",
+    "name": "[Magnetic Storm] Charlie",
+    "aliases": [
+      "[magnetic storm] charlie",
+      "magnetic storm charlie",
+      "weapon_b_common_12"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Magnetic Storm Charlie.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_12": {
+            "ib": "ccc00937"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Tempestade Magnética] Charlie"
+  },
+  {
+    "id": "identitybase",
+    "name": "[Identity] Base",
+    "aliases": [
+      "[identity] base",
+      "identity base",
+      "weapon_b_common_13"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Defense",
+    "image_url": "images/W-Engine Identity Base.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_13": {
+            "ib": "debc3d2e"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Identidade] Base"
+  },
+  {
+    "id": "identityinflection",
+    "name": "[Identity] Inflection",
+    "aliases": [
+      "[identity] inflection",
+      "identity inflection",
+      "weapon_b_common_14"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Defense",
+    "image_url": "images/W-Engine Identity Inflection.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_14": {
+            "ib": "80653b8f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Identidade] Inflexão"
+  },
+  {
+    "id": "cindercobalt",
+    "name": "[Cinder] Cobalt",
+    "aliases": [
+      "[cinder] cobalt",
+      "cinder cobalt",
+      "weapon_b_common_15"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Rupture",
+    "image_url": "images/W-Engine Cinder Cobalt.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_15": {
+            "ib": "f8582e53"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Cinzas] Cobalto"
+  },
+  {
+    "id": "lunarsemiluna",
+    "name": "[Lunar] Semiluna",
+    "aliases": [
+      "[lunar] semiluna",
+      "lunar semiluna",
+      "weapon_b_common_16"
+    ],
+    "faction": "W-Engine",
+    "rarity": "B",
+    "specialty": "Armorer",
+    "image_url": "images/W-Engine Lunar Semiluna.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_B_Common_16": {
+            "ib": "80653b8f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "[Lunar] Crescente"
+  },
+  {
+    "id": "sliceoftime",
+    "name": "Slice of Time",
+    "aliases": [
+      "slice of time",
+      "weapon_a_common_02"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Support",
+    "image_url": "images/W-Engine Slice of Time.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_02": {
+            "ib": "94659973",
+            "alt_hashes": [
+              {
+                "ib": "87af7fd1",
+                "position_vb": "c18ff12a",
+                "draw_vb": "f95b9bf5"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Fração de Tempo"
+  },
+  {
+    "id": "rainforestgourmet",
+    "name": "Rainforest Gourmet",
+    "aliases": [
+      "rainforest gourmet",
+      "weapon_a_common_03"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Rainforest Gourmet.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_03": {
+            "ib": "78964bf1",
+            "alt_hashes": [
+              {
+                "ib": "e8eafe80",
+                "position_vb": "52324f66",
+                "draw_vb": "6ae625b9"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Gourmet Tropical"
+  },
+  {
+    "id": "preciousfossilizedcore",
+    "name": "Precious Fossilized Core",
+    "aliases": [
+      "precious fossilized core",
+      "weapon_a_common_06"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Precious Fossilized Core.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_06": {
+            "ib": "d5cfd85e"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Relíquia Óssea"
+  },
+  {
+    "id": "originaltransmorpher",
+    "name": "Original Transmorpher",
+    "aliases": [
+      "original transmorpher",
+      "weapon_a_common_07"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Defense",
+    "image_url": "images/W-Engine Original Transmorpher.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_07": {
+            "ib": "bbec655d",
+            "position_vb": "664016c1",
+            "draw_vb": "5e947c1e",
+            "alt_hashes": [
+              {
+                "ib": "183c1cd1"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Transmorfo Original"
+  },
+  {
+    "id": "weepinggemini",
+    "name": "Weeping Gemini",
+    "aliases": [
+      "weeping gemini",
+      "weapon_a_common_08"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Weeping Gemini.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_08": {
+            "ib": "eb7fd600"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Lamento das Estrelas"
+  },
+  {
+    "id": "electrolipgloss",
+    "name": "Electro-Lip Gloss",
+    "aliases": [
+      "electro-lip gloss",
+      "weapon_a_common_09"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Electro-Lip Gloss.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_09": {
+            "ib": "725ddedc",
+            "position_vb": "f02ad903",
+            "texcoord_vb": "d509b824",
+            "blend_vb": "a877b8a7",
+            "draw_vb": "e702dce0"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Batom Elétrico"
+  },
+  {
+    "id": "springembrace",
+    "name": "Spring Embrace",
+    "aliases": [
+      "spring embrace",
+      "weapon_a_common_11"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Defense",
+    "image_url": "images/W-Engine Spring Embrace.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_11": {
+            "ib": "d0b1ee70",
+            "position_vb": "c09112f5",
+            "draw_vb": "f845782a",
+            "alt_hashes": [
+              {
+                "ib": "95b6d523"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Abraço da Primavera"
+  },
+  {
+    "id": "puzzlesphere",
+    "name": "Puzzle Sphere",
+    "aliases": [
+      "puzzle sphere",
+      "weapon_a_common_12"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Rupture",
+    "image_url": "images/W-Engine Puzzle Sphere.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_12": {
+            "ib": "3b939a6d"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Cubo Mágico"
+  },
+  {
+    "id": "radiowavejourney",
+    "name": "Radiowave Journey",
+    "aliases": [
+      "radiowave journey",
+      "weapon_a_common_14"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Rupture",
+    "image_url": "images/W-Engine Radiowave Journey.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_14": {
+            "ib": "6f812040",
+            "position_vb": "b2544184",
+            "texcoord_vb": "00d58931",
+            "blend_vb": "01b9ba4f",
+            "draw_vb": "aa4f7071",
+            "alt_hashes": [
+              {
+                "ib": "0258199f",
+                "position_vb": "1722ae97",
+                "draw_vb": "2ff6c448"
+              },
+              {
+                "ib": "2673e53c",
+                "position_vb": "1cc28916",
+                "draw_vb": "2416e3c9"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Passeio Eletromagnético"
+  },
+  {
+    "id": "marcatodesire",
+    "name": "Marcato Desire",
+    "aliases": [
+      "marcato desire",
+      "weapon_a_common_15"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Marcato Desire.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_15": {
+            "ib": "6506fb14",
+            "position_vb": "d96aa0dd",
+            "texcoord_vb": "0fde8f21",
+            "blend_vb": "ff51007a",
+            "draw_vb": "a83dc82b"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Desejo Irreprimível"
+  },
+  {
+    "id": "reelprojector",
+    "name": "Reel Projector",
+    "aliases": [
+      "reel projector",
+      "weapon_a_common_16"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Defense",
+    "image_url": "images/W-Engine Reel Projector.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_16": {
+            "ib": "c2a13294",
+            "position_vb": "11a6e7ca",
+            "texcoord_vb": "bfe933ee",
+            "blend_vb": "a5a8ed27",
+            "draw_vb": "0b9a181c"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Projetor Analógico"
+  },
+  {
+    "id": "cattyluck",
+    "name": "Catty Luck",
+    "aliases": [
+      "catty luck",
+      "weapon_a_common_17"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Armorer",
+    "image_url": "images/W-Engine Catty Luck.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_17": {
+            "ib": "acadab99",
+            "position_vb": "7727a5bd",
+            "texcoord_vb": "4f503424",
+            "blend_vb": "247ca42e",
+            "draw_vb": "33c787a8"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Sorte Felina"
+  },
+  {
+    "id": "boisterousechoes",
+    "name": "Boisterous Echoes",
+    "aliases": [
+      "boisterous echoes",
+      "weapon_a_common_18"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Boisterous Echoes.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_18": {
+            "ib": "b2c8235d",
+            "position_vb": "40b4b989",
+            "texcoord_vb": "5e15dde5",
+            "blend_vb": "980bc8bb",
+            "draw_vb": "e86ed55c"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Eco Rítmico"
+  },
+  {
+    "id": "cauldronofclarity",
+    "name": "Cauldron of Clarity",
+    "aliases": [
+      "cauldron of clarity",
+      "weapon_a_common_19"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Rupture",
+    "image_url": "images/W-Engine Cauldron of Clarity.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_19": {
+            "ib": "0d6c46cf"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Caldeirão da Lucidez"
+  },
+  {
+    "id": "thesimmeringpot",
+    "name": "The Simmering Pot",
+    "aliases": [
+      "the simmering pot",
+      "weapon_a_common_20"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine The Simmering Pot.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_20": {
+            "ib": "d10b769e",
+            "position_vb": "e4b35ba0",
+            "texcoord_vb": "62621e87",
+            "blend_vb": "744038f7",
+            "draw_vb": "5f7ff5af"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Caldeirão Fervente"
+  },
+  {
+    "id": "bloodmarrowcoffer",
+    "name": "Bloodmarrow Coffer",
+    "aliases": [
+      "bloodmarrow coffer",
+      "weapon_a_common_21"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Armorer",
+    "image_url": "images/W-Engine Bloodmarrow Coffer.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_21": {
+            "ib": "a4bc72c7",
+            "position_vb": "33dbc916",
+            "texcoord_vb": "da44dc04",
+            "blend_vb": "bb9f6f2e",
+            "draw_vb": "e65be491"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Arca de Medula Sangrenta"
+  },
+  {
+    "id": "candlelitscheme",
+    "name": "Candlelit Scheme",
+    "aliases": [
+      "candlelit scheme",
+      "weapon_a_common_22"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Armorer",
+    "image_url": "images/W-Engine Candlelit Scheme.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_Common_22": {
+            "ib": "dea39be1"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Travessuras à Luz de Vela"
+  },
+  {
+    "id": "kaboomthecannon",
+    "name": "Kaboom the Cannon",
+    "aliases": [
+      "kaboom the cannon",
+      "weapon_a_1151"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Support",
+    "image_url": "images/W-Engine Kaboom the Cannon.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_1151": {
+            "ib": "a92c7564",
+            "position_vb": "986f1fa1",
+            "texcoord_vb": "8a65c6e2",
+            "blend_vb": "bf6df17e",
+            "draw_vb": "b312eb43"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Canhão Cabum"
+  },
+  {
+    "id": "roaringride",
+    "name": "Roaring Ride",
+    "aliases": [
+      "roaring ride",
+      "weapon_a_1281"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Roaring Ride.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Open": {
+            "ib": "db766afb",
+            "position_vb": "3eef038c",
+            "draw_vb": "063b6953"
+          },
+          "Open001": {
+            "ib": "577af478",
+            "position_vb": "086c3c55",
+            "draw_vb": "30b8568a"
+          },
+          "Open002": {
+            "ib": "46cee1dd",
+            "position_vb": "c168ee59",
+            "draw_vb": "f9bc8486"
+          },
+          "Open003": {
+            "ib": "75243ff0",
+            "position_vb": "bda78702",
+            "draw_vb": "8573eddd"
+          },
+          "Open004": {
+            "ib": "cc5b71c2",
+            "position_vb": "163b8831",
+            "draw_vb": "2eefe2ee"
+          },
+          "Open005": {
+            "ib": "45c03156",
+            "position_vb": "559d89f4",
+            "draw_vb": "6d49e32b"
+          },
+          "Open006": {
+            "ib": "39149d2b",
+            "position_vb": "fb0aa20f",
+            "draw_vb": "c3dec8d0"
+          },
+          "Weapon_A_1281": {
+            "ib": "6d32ff19",
+            "position_vb": "4cf54a4a",
+            "texcoord_vb": "3f1fcae4",
+            "blend_vb": "3994e07b",
+            "draw_vb": "2353cac6"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Rugido das Chamas"
+  },
+  {
+    "id": "boxcutter",
+    "name": "Box Cutter",
+    "aliases": [
+      "box cutter",
+      "weapon_a_1351"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Box Cutter.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_1351": {
+            "ib": "5be1a044",
+            "position_vb": "d31ff564",
+            "texcoord_vb": "4ef19a34",
+            "blend_vb": "ff51467f",
+            "draw_vb": "1664b737",
+            "alt_hashes": [
+              {
+                "ib": "5bee7e7a",
+                "position_vb": "bb1af649",
+                "draw_vb": "83ce9c96"
+              }
+            ]
+          },
+          "Weapon_A_1352": {
+            "ib": "48b01a02",
+            "position_vb": "74bbdb15",
+            "draw_vb": "4c6fb1ca"
+          },
+          "open": {
+            "ib": "c707a01f",
+            "position_vb": "3a312e16",
+            "draw_vb": "02e544c9"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Estilete"
+  },
+  {
+    "id": "tremortrigramvessel",
+    "name": "Tremor Trigram Vessel",
+    "aliases": [
+      "tremor trigram vessel",
+      "weapon_a_1421"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Defense",
+    "image_url": "images/W-Engine Tremor Trigram Vessel.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "01": {
+            "ib": "5bd71458",
+            "position_vb": "8cbea528",
+            "draw_vb": "b46acff7"
+          },
+          "02": {
+            "ib": "29232497",
+            "position_vb": "13b380fa",
+            "draw_vb": "2b67ea25"
+          },
+          "03": {
+            "ib": "943101b0",
+            "position_vb": "e944e4d2",
+            "draw_vb": "d1908e0d"
+          },
+          "04": {
+            "ib": "fa2d710c",
+            "position_vb": "d24b93ab",
+            "draw_vb": "ea9ff974"
+          },
+          "05": {
+            "ib": "153f87a2",
+            "position_vb": "3db22cc1",
+            "draw_vb": "0566461e"
+          },
+          "06": {
+            "ib": "c4e6c41f",
+            "position_vb": "1d003580",
+            "draw_vb": "25d45f5f"
+          },
+          "07_01": {
+            "ib": "a8f6eca5",
+            "position_vb": "94f38f6b",
+            "draw_vb": "ac27e5b4"
+          },
+          "07_02": {
+            "ib": "b6f1c493",
+            "position_vb": "61411695",
+            "draw_vb": "59957c4a"
+          },
+          "07_03": {
+            "ib": "5c02813f",
+            "position_vb": "742dc59d",
+            "draw_vb": "4cf9af42"
+          },
+          "07_04": {
+            "ib": "0c8ef0d3",
+            "position_vb": "8bd6d043",
+            "draw_vb": "b302ba9c"
+          },
+          "07_05": {
+            "ib": "78ea2b4b",
+            "position_vb": "97ca2185",
+            "draw_vb": "af1e4b5a"
+          },
+          "07_06": {
+            "ib": "3bb0d161",
+            "position_vb": "80d4d72b",
+            "draw_vb": "b800bdf4"
+          },
+          "07_07": {
+            "ib": "ecd509fa",
+            "position_vb": "ca0146bd",
+            "draw_vb": "f2d52c62"
+          },
+          "08": {
+            "ib": "4f163f2d",
+            "position_vb": "b16896eb",
+            "draw_vb": "89bcfc34"
+          },
+          "08_01": {
+            "ib": "0965d5d6",
+            "position_vb": "fa9098e5",
+            "draw_vb": "c244f23a"
+          },
+          "Weapon_A_1421": {
+            "ib": "9d56b38b",
+            "position_vb": "d40df044",
+            "texcoord_vb": "66220567",
+            "blend_vb": "ee238b5d",
+            "draw_vb": "2a255d17"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Núcleo Sísmico"
+  },
+  {
+    "id": "grillowisp",
+    "name": "Grill O'Wisp",
+    "aliases": [
+      "grill o'wisp",
+      "weapon_a_1441"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Rupture",
+    "image_url": "images/W-Engine Grill O'Wisp.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_A_1441": {
+            "ib": "ad994696",
+            "position_vb": "720d0f2b",
+            "draw_vb": "4ad965f4",
+            "alt_hashes": [
+              {
+                "ib": "7b390035",
+                "position_vb": "8cac7cd1",
+                "texcoord_vb": "32e2b3b9",
+                "blend_vb": "98e63a8b",
+                "draw_vb": "f39d5136"
+              }
+            ]
+          },
+          "Weapon_A_1442": {
+            "ib": "35050473",
+            "position_vb": "2b746d6e",
+            "draw_vb": "13a007b1"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Fogo Fátuo"
+  },
+  {
+    "id": "cannonrotor",
+    "name": "Cannon Rotor",
+    "aliases": [
+      "cannon rotor",
+      "weapon_s_common_01"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Cannon Rotor.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_Common_01": {
+            "ib": "91eeb6ff",
+            "position_vb": "8a09bc99",
+            "texcoord_vb": "dcb63bf6",
+            "blend_vb": "6d8c7447",
+            "draw_vb": "12a76e04"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Rotor de Canhão"
+  },
+  {
+    "id": "unfetteredgameball",
+    "name": "Unfettered Game Ball",
+    "aliases": [
+      "unfettered game ball",
+      "weapon_s_common_02"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Support",
+    "image_url": "images/W-Engine Unfettered Game Ball.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "01": {
+            "ib": "29b83e3b",
+            "position_vb": "7dd64b2a",
+            "texcoord_vb": "ee20d08c",
+            "blend_vb": "ad8a9045",
+            "draw_vb": "1d50675f"
+          },
+          "02": {
+            "ib": "15f9837b",
+            "position_vb": "e7abbe70",
+            "texcoord_vb": "ed95a35a",
+            "blend_vb": "828eb33b",
+            "draw_vb": "638442ed"
+          },
+          "03": {
+            "ib": "105e2b87",
+            "position_vb": "52e36148",
+            "texcoord_vb": "63852d85",
+            "blend_vb": "99406f12",
+            "draw_vb": "e88760f6"
+          },
+          "04": {
+            "ib": "91e8f859",
+            "position_vb": "a65cf734",
+            "texcoord_vb": "2ed7e704",
+            "blend_vb": "11f94d9b",
+            "draw_vb": "b040f517"
+          },
+          "Weapon_S_Common_02": {
+            "ib": "4557f68c",
+            "position_vb": "79a0aa03",
+            "draw_vb": "4174c0dc"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Jogada Livre"
+  },
+  {
+    "id": "sixshooter",
+    "name": "Six Shooter",
+    "aliases": [
+      "six shooter",
+      "weapon_s_common_03"
+    ],
+    "faction": "W-Engine",
+    "rarity": "A",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Six Shooter.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_Common_03": {
+            "ib": "f407b529",
+            "position_vb": "0c67af90",
+            "texcoord_vb": "854474da",
+            "blend_vb": "b86bb59b",
+            "draw_vb": "306892df",
+            "alt_hashes": [
+              {
+                "ib": "435ccafa",
+                "position_vb": "6764bcee",
+                "draw_vb": "5fb0d631"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Revólver Giratório"
+  },
+  {
+    "id": "krakenscradle",
+    "name": "Kraken's Cradle",
+    "aliases": [
+      "kraken's cradle",
+      "weapon_s_1051"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Rupture",
+    "image_url": "images/W-Engine Kraken's Cradle.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1051": {
+            "ib": "0a1d72e4",
+            "position_vb": "90b13a7c",
+            "texcoord_vb": "3d4c2686",
+            "blend_vb": "aa29808b",
+            "draw_vb": "7528c7ce",
+            "alt_hashes": [
+              {
+                "ib": "84599197",
+                "position_vb": "d7962c80",
+                "draw_vb": "ef42465f"
+              }
+            ]
+          },
+          "Weapon_S_1052": {
+            "ib": "6c39d52f",
+            "position_vb": "485c1af5",
+            "draw_vb": "7088702a"
+          },
+          "Weapon_S_1055": {
+            "ib": "a6aaa764",
+            "position_vb": "94e15056",
+            "draw_vb": "ac353a89"
+          },
+          "Weapon_S_1056": {
+            "ib": "8ec8efcd",
+            "position_vb": "f1f2a141",
+            "draw_vb": "c926cb9e"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Ninho do Kraken"
+  },
+  {
+    "id": "zanshinherbcase",
+    "name": "Zanshin Herb Case",
+    "aliases": [
+      "zanshin herb case",
+      "weapon_s_1201"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Zanshin Herb Case.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "01": {
+            "ib": "841c911e",
+            "position_vb": "95965533",
+            "draw_vb": "ad423fec"
+          },
+          "02": {
+            "ib": "8926b602",
+            "position_vb": "558a804a",
+            "draw_vb": "6d5eea95"
+          },
+          "Weapon_S_1201": {
+            "ib": "0f569b54",
+            "position_vb": "9168177c",
+            "texcoord_vb": "c4acef0a",
+            "blend_vb": "5f96c6f4",
+            "draw_vb": "eafbef71"
+          },
+          "Weapon_S_1202_03": {
+            "ib": "45cab839",
+            "position_vb": "8b274436",
+            "draw_vb": "b3f32ee9"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Caixa de Ervas Zanshin"
+  },
+  {
+    "id": "icejadeteapot",
+    "name": "Ice-Jade Teapot",
+    "aliases": [
+      "ice-jade teapot",
+      "weapon_s_1251"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Ice-Jade Teapot.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1251": {
+            "ib": "b8c0d026",
+            "position_vb": "e1c4dfdc",
+            "draw_vb": "d910b503",
+            "alt_hashes": [
+              {
+                "ib": "d64676f0",
+                "position_vb": "b46bf882",
+                "texcoord_vb": "33bc4e2c",
+                "blend_vb": "c2319040",
+                "draw_vb": "baa4b42a"
+              }
+            ]
+          },
+          "Weapon_S_1252": {
+            "ib": "69b16c60",
+            "position_vb": "49ff4d09",
+            "draw_vb": "712b27d6"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Bule Jade-Gelo"
+  },
+  {
+    "id": "myriadeclipse",
+    "name": "Myriad Eclipse",
+    "aliases": [
+      "myriad eclipse",
+      "weapon_s_1291"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Myriad Eclipse.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1291": {
+            "ib": "4d353ed1",
+            "position_vb": "3cad1483",
+            "texcoord_vb": "0718d795",
+            "blend_vb": "6b37c2b6",
+            "draw_vb": "0746916c"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Eclipse de Mil Faces"
+  },
+  {
+    "id": "bellicoseblaze",
+    "name": "Bellicose Blaze",
+    "aliases": [
+      "bellicose blaze",
+      "weapon_s_1301"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Bellicose Blaze.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Part003": {
+            "ib": "eed046cb",
+            "position_vb": "b689b02a",
+            "draw_vb": "8e5ddaf5"
+          },
+          "Part004": {
+            "ib": "0000f443",
+            "position_vb": "e884a375",
+            "draw_vb": "d050c9aa"
+          },
+          "Part005": {
+            "ib": "365462e8",
+            "position_vb": "d839323a",
+            "draw_vb": "e0ed58e5"
+          },
+          "Part007": {
+            "ib": "85a9c1e7",
+            "position_vb": "5d7bef45",
+            "draw_vb": "65af859a"
+          },
+          "Part008": {
+            "ib": "7ccd4c49",
+            "position_vb": "5b128b5d",
+            "draw_vb": "63c6e182"
+          },
+          "Part01": {
+            "ib": "d38591d0",
+            "position_vb": "a00048c1",
+            "texcoord_vb": "49cf1268",
+            "blend_vb": "87a63de9",
+            "draw_vb": "894452d2",
+            "alt_hashes": [
+              {
+                "ib": "ed8e85e6",
+                "position_vb": "c4d4d15d",
+                "draw_vb": "fc00bb82"
+              }
+            ]
+          },
+          "Part02": {
+            "ib": "a356d392",
+            "position_vb": "19c05285",
+            "texcoord_vb": "c7ffe6c9",
+            "blend_vb": "ed9f348a",
+            "draw_vb": "7c3db690",
+            "alt_hashes": [
+              {
+                "ib": "22a49b5a",
+                "position_vb": "a7130edf",
+                "draw_vb": "9fc76400"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Chamas Estrondosas"
+  },
+  {
+    "id": "elegantvanity",
+    "name": "Elegant Vanity",
+    "aliases": [
+      "elegant vanity",
+      "weapon_s_1311"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Support",
+    "image_url": "images/W-Engine Elegant Vanity.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1311": {
+            "ib": "4290360a",
+            "position_vb": "bebad71d",
+            "texcoord_vb": "09bf9238",
+            "blend_vb": "f6c19b74",
+            "draw_vb": "4ec52912",
+            "alt_hashes": [
+              {
+                "ib": "0b9bd38f",
+                "position_vb": "0d99030a",
+                "draw_vb": "354d69d5"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Vaidade Elegante"
+  },
+  {
+    "id": "heartstringnocturne",
+    "name": "Heartstring Nocturne",
+    "aliases": [
+      "heartstring nocturne",
+      "weapon_s_1321"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Heartstring Nocturne.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1321": {
+            "ib": "b821469e",
+            "position_vb": "552c484c",
+            "texcoord_vb": "da2701f2",
+            "blend_vb": "e08a7d9c",
+            "draw_vb": "7bfb973c"
+          },
+          "Weapon_S_13210": {
+            "ib": "c7f9c438",
+            "position_vb": "8ba2ddae",
+            "draw_vb": "b376b771"
+          },
+          "Weapon_S_13211": {
+            "ib": "f47d1eaa",
+            "position_vb": "1e1389aa",
+            "draw_vb": "26c7e375"
+          },
+          "Weapon_S_13213": {
+            "ib": "c8b59d3e",
+            "position_vb": "4b743ed1",
+            "draw_vb": "73a0540e"
+          },
+          "Weapon_S_13214": {
+            "ib": "cc4acc14",
+            "position_vb": "904e5653",
+            "draw_vb": "a89a3c8c"
+          },
+          "Weapon_S_13217": {
+            "ib": "bcc4325e",
+            "position_vb": "bd7550a7",
+            "draw_vb": "85a13a78"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Soar do Coração Noturno"
+  },
+  {
+    "id": "flightoffancy",
+    "name": "Flight of Fancy",
+    "aliases": [
+      "flight of fancy",
+      "weapon_s_1331"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Flight of Fancy.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1331": {
+            "ib": "24d4defa",
+            "position_vb": "f273f882",
+            "texcoord_vb": "aa214fba",
+            "blend_vb": "24018358",
+            "draw_vb": "4bf4c6f0",
+            "alt_hashes": [
+              {
+                "ib": "d08da7d1",
+                "position_vb": "6c77bd6f",
+                "draw_vb": "54a3d7b0"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Sonho Estelar do Pássaro"
+  },
+  {
+    "id": "halfsugarbunny",
+    "name": "Half-Sugar Bunny",
+    "aliases": [
+      "half-sugar bunny",
+      "weapon_s_1341"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Defense",
+    "image_url": "images/W-Engine Half-Sugar Bunny.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Part004": {
+            "ib": "6754d31a",
+            "position_vb": "82f31729",
+            "draw_vb": "ba277df6"
+          },
+          "Part007": {
+            "ib": "0b8a1f05",
+            "position_vb": "90566535",
+            "draw_vb": "a8820fea"
+          },
+          "Part1": {
+            "ib": "96e48ba9",
+            "position_vb": "ed6471f4",
+            "texcoord_vb": "f43fce96",
+            "blend_vb": "91a6d9c7",
+            "draw_vb": "e97b61fa",
+            "alt_hashes": [
+              {
+                "ib": "a6e51907",
+                "position_vb": "a2bc17dc",
+                "draw_vb": "9a687d03"
+              }
+            ]
+          },
+          "Part2": {
+            "ib": "95fb2eae",
+            "position_vb": "469850e5",
+            "texcoord_vb": "918fd107",
+            "blend_vb": "6f0c2751",
+            "draw_vb": "eccde145"
+          },
+          "Part3": {
+            "ib": "a58cffbd",
+            "position_vb": "8fe4b213",
+            "texcoord_vb": "3651d74d",
+            "blend_vb": "143d7dac",
+            "draw_vb": "c63ce1fc"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Coelhinha Meio Açucarada"
+  },
+  {
+    "id": "spectralgaze",
+    "name": "Spectral Gaze",
+    "aliases": [
+      "spectral gaze",
+      "weapon_s_1361"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Spectral Gaze.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1361": {
+            "ib": "f8cd0c19",
+            "position_vb": "df99f25d",
+            "texcoord_vb": "22c78e22",
+            "blend_vb": "44a76fc6",
+            "draw_vb": "3014e1eb",
+            "alt_hashes": [
+              {
+                "ib": "ef01b65c",
+                "position_vb": "96020d56",
+                "draw_vb": "aed66789"
+              }
+            ]
+          },
+          "Weapon_S_13612": {
+            "ib": "bd7b19ee",
+            "position_vb": "741d6096",
+            "draw_vb": "4cc90a49"
+          },
+          "Weapon_S_1362": {
+            "ib": "45cffa7d",
+            "position_vb": "a0170114",
+            "draw_vb": "98c36bcb"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Olhos da Ceifadora"
+  },
+  {
+    "id": "qingmingbirdcage",
+    "name": "Qingming Birdcage",
+    "aliases": [
+      "qingming birdcage",
+      "weapon_s_1371"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Rupture",
+    "image_url": "images/W-Engine Qingming Birdcage.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1371": {
+            "ib": "c075bda3",
+            "position_vb": "df64641d",
+            "texcoord_vb": "fa49f56b",
+            "blend_vb": "aec9c169",
+            "draw_vb": "ac56141d"
+          },
+          "Weapon_S_1373": {
+            "ib": "0b5d03bb",
+            "position_vb": "6454a113",
+            "draw_vb": "5c80cbcc"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Abrigo de Qingming"
+  },
+  {
+    "id": "severedinnocence",
+    "name": "Severed Innocence",
+    "aliases": [
+      "severed innocence",
+      "weapon_s_1381"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Severed Innocence.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1381": {
+            "ib": "baae6d58",
+            "position_vb": "f7f2a568",
+            "texcoord_vb": "de30cd08",
+            "blend_vb": "f7db343f",
+            "draw_vb": "96493db4",
+            "alt_hashes": [
+              {
+                "ib": "1ccd7c0c",
+                "position_vb": "1a7010d9",
+                "draw_vb": "22a47a06"
+              }
+            ]
+          },
+          "Weapon_S_1381445": {
+            "ib": "f6440664",
+            "position_vb": "3a13c0a2",
+            "draw_vb": "02c7aa7d"
+          },
+          "Weapon_S_1381446": {
+            "ib": "a89a092c",
+            "position_vb": "6dceaf6d",
+            "draw_vb": "551ac5b2"
+          },
+          "Weapon_S_1383": {
+            "ib": "06ee1e34",
+            "position_vb": "8dacc301",
+            "draw_vb": "b578a9de"
+          },
+          "Weapon_S_1384": {
+            "ib": "c1a8448f",
+            "position_vb": "a7ddbc70",
+            "draw_vb": "9f09d6af"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Sacrifício da Pureza"
+  },
+  {
+    "id": "practicedperfection",
+    "name": "Practiced Perfection",
+    "aliases": [
+      "practiced perfection",
+      "weapon_s_1401"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Practiced Perfection.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Part002": {
+            "ib": "d0d882e7",
+            "position_vb": "4eb2331e",
+            "draw_vb": "766659c1"
+          },
+          "Part003": {
+            "ib": "0219f530",
+            "position_vb": "cd3ccc11",
+            "draw_vb": "f5e8a6ce"
+          },
+          "Part004": {
+            "ib": "3df7c8a3",
+            "position_vb": "1fee9c55",
+            "draw_vb": "273af68a"
+          },
+          "Part005": {
+            "ib": "a7f83a39",
+            "position_vb": "f6b328ac",
+            "draw_vb": "ce674273"
+          },
+          "Part006": {
+            "ib": "61bc39ae",
+            "position_vb": "da706356",
+            "draw_vb": "e2a40989"
+          },
+          "Part007": {
+            "ib": "c5fe8993",
+            "position_vb": "4ecbc1c2",
+            "draw_vb": "761fab1d"
+          },
+          "Part008": {
+            "ib": "f555f5e0",
+            "position_vb": "0b1b6360",
+            "draw_vb": "33cf09bf"
+          },
+          "Part01": {
+            "ib": "4428fb80",
+            "position_vb": "d3fd39f0",
+            "texcoord_vb": "aa571363",
+            "blend_vb": "16f1ce7b",
+            "draw_vb": "75b8ec1b",
+            "alt_hashes": [
+              {
+                "texcoord_vb": "d3affd42"
+              }
+            ]
+          },
+          "Part02": {
+            "ib": "5d94e0aa",
+            "position_vb": "a3358689",
+            "texcoord_vb": "2cb7efb9",
+            "blend_vb": "bc146182",
+            "draw_vb": "06abc3a2",
+            "alt_hashes": [
+              {
+                "texcoord_vb": "3d6c633d"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Forja das Dez Direções"
+  },
+  {
+    "id": "metanukimorphosis",
+    "name": "Metanukimorphosis",
+    "aliases": [
+      "metanukimorphosis",
+      "weapon_s_1411"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Support",
+    "image_url": "images/W-Engine Metanukimorphosis.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "open": {
+            "ib": "a6023e42",
+            "position_vb": "75f97367",
+            "texcoord_vb": "0649e9dd",
+            "blend_vb": "8e19a232",
+            "draw_vb": "a7269991"
+          },
+          "open001": {
+            "ib": "b27cd6c6",
+            "position_vb": "930bcfdd",
+            "draw_vb": "abdfa502"
+          },
+          "open006": {
+            "ib": "1d140fb3",
+            "position_vb": "3f0be4d5",
+            "draw_vb": "07df8e0a"
+          },
+          "open007": {
+            "ib": "61812972",
+            "position_vb": "3356dcce",
+            "draw_vb": "0b82b611"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Sete Mudanças de Tanuki"
+  },
+  {
+    "id": "cloudcleaveradiance",
+    "name": "Cloudcleave Radiance",
+    "aliases": [
+      "cloudcleave radiance",
+      "weapon_s_1431"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Cloudcleave Radiance.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Part1": {
+            "ib": "214645ae",
+            "alt_hashes": [
+              {
+                "ib": "8930ed90",
+                "position_vb": "b71edb3c",
+                "draw_vb": "8fcab1e3"
+              }
+            ]
+          },
+          "Part2": {
+            "ib": "b8881585"
+          },
+          "Part3": {
+            "ib": "936e673d",
+            "position_vb": "5cb2646d",
+            "draw_vb": "64660eb2"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Radiância das Nuvens"
+  },
+  {
+    "id": "dreamlithearth",
+    "name": "Dreamlit Hearth",
+    "aliases": [
+      "dreamlit hearth",
+      "weapon_s_1451"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Support",
+    "image_url": "images/W-Engine Dreamlit Hearth.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1451": {
+            "ib": "99ff3114",
+            "position_vb": "882f5749",
+            "texcoord_vb": "644d1214",
+            "blend_vb": "ac01ec61",
+            "draw_vb": "d1e9e263"
+          },
+          "Weapon_S_1452": {
+            "ib": "b212bd61",
+            "position_vb": "f2cbfcf5",
+            "draw_vb": "ca1f962a"
+          },
+          "Weapon_S_1456": {
+            "ib": "563a48f3",
+            "position_vb": "95fa62e1",
+            "draw_vb": "ad2e083e"
+          },
+          "Weapon_S_1458": {
+            "ib": "fe7dc4dc",
+            "position_vb": "53b30da7",
+            "draw_vb": "6b676778"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Forja dos Sonhos"
+  },
+  {
+    "id": "cordisgermina",
+    "name": "Cordis Germina",
+    "aliases": [
+      "cordis germina",
+      "weapon_s_1461"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Cordis Germina.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1461": {
+            "ib": "885ab8ea",
+            "position_vb": "ab97ad72",
+            "texcoord_vb": "53453630",
+            "blend_vb": "74fd1970",
+            "draw_vb": "859e3d4c"
+          },
+          "open001": {
+            "ib": "edbda730",
+            "position_vb": "c2da3590",
+            "draw_vb": "fa0e5f4f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Cordis Germina"
+  },
+  {
+    "id": "wrathfulvajra",
+    "name": "Wrathful Vajra",
+    "aliases": [
+      "wrathful vajra",
+      "weapon_s_1471"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Rupture",
+    "image_url": "images/W-Engine Wrathful Vajra.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1471": {
+            "ib": "2c416565",
+            "position_vb": "aee88baa",
+            "draw_vb": "963ce175",
+            "alt_hashes": [
+              {
+                "ib": "7a3dd32b",
+                "position_vb": "82298e7b",
+                "texcoord_vb": "d78e628f",
+                "blend_vb": "14b53326",
+                "draw_vb": "546a89e6"
+              }
+            ]
+          },
+          "Weapon_S_1472": {
+            "ib": "898c4685",
+            "position_vb": "be3902fa",
+            "draw_vb": "86ed6825"
+          },
+          "Weapon_S_1473": {
+            "ib": "dc37663e",
+            "position_vb": "18f317bd",
+            "draw_vb": "20277d62"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Vajra Enfurecido"
+  },
+  {
+    "id": "yesterdaycalls",
+    "name": "Yesterday Calls",
+    "aliases": [
+      "yesterday calls",
+      "weapon_s_1481"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Yesterday Calls.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1481": {
+            "ib": "cec4084d",
+            "position_vb": "8a5b167d",
+            "texcoord_vb": "64e3d0fa",
+            "blend_vb": "361642c8",
+            "draw_vb": "66c6fb0a"
+          },
+          "Weapon_S_1482": {
+            "ib": "c0e3912f",
+            "position_vb": "4be3df08",
+            "draw_vb": "7337b5d7",
+            "alt_hashes": [
+              {
+                "ib": "9d9be78d",
+                "position_vb": "f74064d1",
+                "draw_vb": "cf940e0e"
+              }
+            ]
+          },
+          "Weapon_S_1486": {
+            "ib": "ed52fb62",
+            "position_vb": "31efd4f6",
+            "draw_vb": "093bbe29"
+          },
+          "Weapon_S_1487": {
+            "ib": "d311d6ab",
+            "position_vb": "81c2af33",
+            "draw_vb": "b916c5ec"
+          },
+          "Weapon_S_1489": {
+            "ib": "1e026152",
+            "position_vb": "34603680",
+            "draw_vb": "0cb45c5f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Chamadas do Passado"
+  },
+  {
+    "id": "thoughtbop",
+    "name": "Thoughtbop",
+    "aliases": [
+      "thoughtbop",
+      "weapon_s_1491"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Support",
+    "image_url": "images/W-Engine Thoughtbop.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1490": {
+            "ib": "b051b4c1",
+            "position_vb": "80c94d62",
+            "draw_vb": "b81d27bd"
+          },
+          "Weapon_S_1491": {
+            "ib": "8b1ea629",
+            "position_vb": "e5a0a792",
+            "texcoord_vb": "72ffd264",
+            "blend_vb": "929c7a6e",
+            "draw_vb": "95ed03f1",
+            "alt_hashes": [
+              {
+                "ib": "984783a1",
+                "position_vb": "2b9ca69f",
+                "draw_vb": "1348cc40"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Pensamentos em Canção"
+  },
+  {
+    "id": "angelintheshell",
+    "name": "Angel in the Shell",
+    "aliases": [
+      "angel in the shell",
+      "weapon_s_1501"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Angel in the Shell.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Part1": {
+            "ib": "75bc886d",
+            "position_vb": "828d9262",
+            "texcoord_vb": "6b55a47d",
+            "blend_vb": "2f9fbd5c",
+            "draw_vb": "093d353f",
+            "alt_hashes": [
+              {
+                "ib": "a67b4694",
+                "position_vb": "d51b1d19",
+                "texcoord_vb": "c6595db3",
+                "blend_vb": "ca6077c7"
+              }
+            ]
+          },
+          "Part2": {
+            "ib": "b7deb1e4",
+            "position_vb": "cc952678",
+            "texcoord_vb": "fae422e1",
+            "blend_vb": "240ad074",
+            "draw_vb": "63d1bd6f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Anjo na Concha"
+  },
+  {
+    "id": "neonfantasies",
+    "name": "Neon Fantasies",
+    "aliases": [
+      "neon fantasies",
+      "weapon_s_1511"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Neon Fantasies.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1511": {
+            "ib": "662c843e",
+            "position_vb": "b76cab13",
+            "texcoord_vb": "455d8090",
+            "blend_vb": "01a242c1",
+            "draw_vb": "91f17665"
+          },
+          "Weapon_S_1512": {
+            "ib": "fd755d82",
+            "position_vb": "b4596a58",
+            "draw_vb": "8c8d0087"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Fantasias de Neon"
+  },
+  {
+    "id": "serpentineseeker",
+    "name": "Serpentine Seeker",
+    "aliases": [
+      "serpentine seeker",
+      "weapon_s_1521"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Serpentine Seeker.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1521": {
+            "ib": "fdc907f1",
+            "position_vb": "7638c294",
+            "texcoord_vb": "28852f50",
+            "blend_vb": "cc0a2c8d",
+            "draw_vb": "6396eb2e",
+            "alt_hashes": [
+              {
+                "ib": "7a28ec4b",
+                "position_vb": "72739ceb",
+                "draw_vb": "4aa7f634"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Rastro Serpentino"
+  },
+  {
+    "id": "starlightriderfaceplate",
+    "name": "Starlight Rider Faceplate",
+    "aliases": [
+      "starlight rider faceplate",
+      "weapon_s_1531"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Rupture",
+    "image_url": "images/W-Engine Starlight Rider Faceplate.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1531": {
+            "ib": "cb98c632",
+            "position_vb": "1c613eb2",
+            "texcoord_vb": "93550a9f",
+            "blend_vb": "83780cc6",
+            "draw_vb": "e7888fc5",
+            "alt_hashes": [
+              {
+                "ib": "723ffa5d",
+                "position_vb": "65b094bd",
+                "draw_vb": "5d64fe62"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Máscara do Cavaleiro Radiante"
+  },
+  {
+    "id": "frostfallsickle",
+    "name": "Frostfall Sickle",
+    "aliases": [
+      "frostfall sickle",
+      "weapon_s_1541"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Frostfall Sickle.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1541": {
+            "ib": "bd6f37bc",
+            "position_vb": "be8ccf3d",
+            "texcoord_vb": "75b37b00",
+            "blend_vb": "3ec56392",
+            "draw_vb": "f300469b",
+            "alt_hashes": [
+              {
+                "ib": "723ffa5d",
+                "position_vb": "a818dc68",
+                "draw_vb": "90ccb6b7"
+              }
+            ]
+          },
+          "Weapon_S_1543": {
+            "ib": "3cf4b6c0",
+            "position_vb": "e1250df5",
+            "draw_vb": "d9f1672a"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Lua Gélida"
+  },
+  {
+    "id": "solexuvia",
+    "name": "Sol Exuvia",
+    "aliases": [
+      "sol exuvia",
+      "weapon_s_common_04"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Sol Exuvia.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_Common_04": {
+            "ib": "de251167",
+            "position_vb": "d1e76fcb",
+            "texcoord_vb": "ff5cd5e2",
+            "blend_vb": "9635e8b0",
+            "draw_vb": "b80766ae"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Exúvia Solar"
+  },
+  {
+    "id": "joyaudore",
+    "name": "Joyau Dore",
+    "aliases": [
+      "joyau dore",
+      "weapon_s_1561"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Joyau Dore.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1561": {
+            "ib": "934a214f",
+            "position_vb": "61115b77",
+            "texcoord_vb": "4d8caf02",
+            "blend_vb": "04671049",
+            "draw_vb": "075bec3a"
+          },
+          "Weapon_S_1563": {
+            "ib": "b3f46383",
+            "position_vb": "77803386",
+            "draw_vb": "4f545959"
+          },
+          "Weapon_S_1564": {
+            "ib": "3fc20f77",
+            "position_vb": "a080f037",
+            "draw_vb": "98549ae8"
+          },
+          "Weapon_S_1565": {
+            "ib": "c8ac062a",
+            "position_vb": "7a607131",
+            "draw_vb": "42b41bee"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Coração de Jade"
+  },
+  {
+    "id": "chiefsidekick",
+    "name": "Chief Sidekick",
+    "aliases": [
+      "chief sidekick",
+      "weapon_s_1571"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Chief Sidekick.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1571": {
+            "ib": "57607723",
+            "position_vb": "c0b7ff5c",
+            "texcoord_vb": "eaa8a0c2",
+            "blend_vb": "0485cd88",
+            "draw_vb": "664b5c2d"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Assistente-Chefe"
+  },
+  {
+    "id": "odeofresurrectedwings",
+    "name": "Ode of Resurrected Wings",
+    "aliases": [
+      "ode of resurrected wings",
+      "weapon_s_1581"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Ode of Resurrected Wings.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1581": {
+            "ib": "ae8860ea",
+            "position_vb": "b35c207c",
+            "texcoord_vb": "6ed9ad51",
+            "blend_vb": "bd84970a",
+            "draw_vb": "482f8024",
+            "alt_hashes": [
+              {
+                "ib": "574f6839",
+                "position_vb": "24d6b325",
+                "draw_vb": "1c02d9fa"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Ode à Ressurreição das Asas"
+  },
+  {
+    "id": "knightsextolment",
+    "name": "Knight's Extolment",
+    "aliases": [
+      "knight's extolment",
+      "weapon_s_1591"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Knight's Extolment.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1591": {
+            "ib": "f28674eb",
+            "position_vb": "962af077",
+            "texcoord_vb": "740024d4",
+            "blend_vb": "90d1782f",
+            "draw_vb": "6e67f828"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Exaltação do Cavaleiro"
+  },
+  {
+    "id": "dragonfiremirage",
+    "name": "Dragonfire Mirage",
+    "aliases": [
+      "dragonfire mirage",
+      "weapon_s_1601"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Armorer",
+    "image_url": "images/W-Engine Dragonfire Mirage.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "MOD_01": {
+            "ib": "d9321b97",
+            "position_vb": "60ef50ed",
+            "draw_vb": "583b3a32"
+          },
+          "MOD_02": {
+            "ib": "1d2fa3df",
+            "position_vb": "45f8b83b",
+            "draw_vb": "7d2cd2e4"
+          },
+          "MOD_03": {
+            "ib": "c4f601c2",
+            "position_vb": "44761f46",
+            "draw_vb": "7ca27599"
+          },
+          "MOD_06": {
+            "ib": "d97f4abd",
+            "position_vb": "4c09ad98",
+            "draw_vb": "74ddc747"
+          },
+          "MOD_07": {
+            "ib": "ed3a9b6d",
+            "position_vb": "d1dafcd2",
+            "draw_vb": "e90e960d"
+          },
+          "MOD_08": {
+            "ib": "91adc030",
+            "position_vb": "2105e8ec",
+            "draw_vb": "19d18233"
+          },
+          "Part1": {
+            "ib": "acda604b",
+            "position_vb": "e1e89662",
+            "texcoord_vb": "77cca5ff",
+            "blend_vb": "d69c3df0",
+            "draw_vb": "9ae0f58b"
+          },
+          "Part122_01": {
+            "ib": "550b3d19",
+            "position_vb": "3d46bab2",
+            "draw_vb": "0592d06d"
+          },
+          "Part122_02": {
+            "ib": "91ee6843",
+            "position_vb": "8c6d0e50",
+            "draw_vb": "b4b9648f"
+          },
+          "Part122_03": {
+            "ib": "626b2b23",
+            "position_vb": "2e28a65e",
+            "draw_vb": "16fccc81"
+          },
+          "Part2": {
+            "ib": "95bfcee9",
+            "position_vb": "1b78c8c8",
+            "texcoord_vb": "78a29481",
+            "blend_vb": "ca9413d8",
+            "draw_vb": "2ffefd5e"
+          },
+          "Part3": {
+            "ib": "1b5683c5",
+            "position_vb": "b7871013",
+            "texcoord_vb": "33d14605",
+            "blend_vb": "0b8afe16",
+            "draw_vb": "2e0adcc5"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Miragem Incendiária"
+  },
+  {
+    "id": "crimsonthirst",
+    "name": "Crimson Thirst",
+    "aliases": [
+      "crimson thirst",
+      "weapon_s_1611"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Armorer",
+    "image_url": "images/W-Engine Crimson Thirst.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1611": {
+            "ib": "2504c53a",
+            "position_vb": "264f5cad",
+            "texcoord_vb": "c8da3b45",
+            "blend_vb": "9123643b",
+            "draw_vb": "073f0f13"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Sede Escarlate"
+  },
+  {
+    "id": "crimsonmooncasket",
+    "name": "Crimson Moon Casket",
+    "aliases": [
+      "crimson moon casket",
+      "weapon_s_1621"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Stun",
+    "image_url": "images/W-Engine Crimson Moon Casket.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1621": {
+            "ib": "8cd5c721",
+            "position_vb": "97fbbfb2",
+            "texcoord_vb": "3a597b51",
+            "blend_vb": "c8171a4f",
+            "draw_vb": "36fca030"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Caixão da Lua Carmesim"
+  },
+  {
+    "id": "incarceratinggrip",
+    "name": "Incarcerating Grip",
+    "aliases": [
+      "incarcerating grip",
+      "weapon_s_1631"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Attack",
+    "image_url": "images/W-Engine Incarcerating Grip.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1631": {
+            "ib": "31587cfe",
+            "position_vb": "eeb89242",
+            "texcoord_vb": "d669bf98",
+            "blend_vb": "42ca9a73",
+            "draw_vb": "3302a25b",
+            "textures": {
+              "Diffuse": "87477a96",
+              "MaterialMap": "92f2b1f6"
+            },
+            "texture_aliases": {
+              "Diffuse": [
+                "4eaa4b15",
+                "7d2353fe",
+                "f9c2815b"
+              ],
+              "MaterialMap": [
+                "5ff89e1c",
+                "5ef6df47",
+                "86cd8a4d"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Garra Aprisionadora"
+  },
+  {
+    "id": "plumeofrebirth",
+    "name": "Plume of Rebirth",
+    "aliases": [
+      "plume of rebirth",
+      "weapon_s_1641"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Plume of Rebirth.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1641": {
+            "ib": "f55df938",
+            "position_vb": "5de88aa3",
+            "texcoord_vb": "b6e3ddc2",
+            "blend_vb": "03bed965",
+            "draw_vb": "834f40ab"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Pluma Renascente"
+  },
+  {
+    "id": "requiemaraneae",
+    "name": "Requiem Araneae",
+    "aliases": [
+      "requiem araneae",
+      "weapon_s_1651"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Anomaly",
+    "image_url": "images/W-Engine Requiem Araneae.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1651": {
+            "ib": "227ddae4",
+            "position_vb": "d2057257",
+            "texcoord_vb": "bf88bac3",
+            "blend_vb": "0536341b",
+            "draw_vb": "2ae5640b"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Sinfonia Aracnídea"
+  },
+  {
+    "id": "iridescentstarsong",
+    "name": "Iridescent Starsong",
+    "aliases": [
+      "iridescent starsong",
+      "weapon_s_1661"
+    ],
+    "faction": "W-Engine",
+    "rarity": "S",
+    "specialty": "Defense",
+    "image_url": "images/W-Engine Iridescent Starsong.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Weapon_S_1661": {
+            "ib": "8777555b",
+            "position_vb": "6b29ae9d",
+            "texcoord_vb": "f6403f9c",
+            "blend_vb": "efddce8f",
+            "draw_vb": "03c827c0"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Gramofonia Estelar"
   }
 ]

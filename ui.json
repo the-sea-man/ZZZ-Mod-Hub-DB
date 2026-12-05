@@ -1,8 +1,12 @@
 [
   {
-    "id": "main_menu",
-    "name": "Main Menu UI",
-    "aliases": ["main_menu", "UI Menu"],
+    "id": "ui",
+    "name": "UI",
+    "aliases": [
+      "main_menu",
+      "UI Menu",
+      "ui"
+    ],
     "faction": "UI",
     "image_url": "",
     "release_date": "2024-07-04"
