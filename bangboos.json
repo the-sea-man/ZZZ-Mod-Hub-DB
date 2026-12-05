@@ -8,7 +8,179 @@
     ],
     "faction": "Phaethon",
     "image_url": "images/Eous Portrait.png",
-    "release_date": "2024-07-04"
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Body": {
+            "ib": "df571f71",
+            "position_vb": "b7c03d1f",
+            "texcoord_vb": "bc8a81a4",
+            "blend_vb": "ff5b8b29",
+            "draw_vb": "7074f97e",
+            "alt_hashes": [
+              {
+                "texcoord_vb": "0f23e893",
+                "blend_vb": "455b2dab"
+              }
+            ]
+          },
+          "Eye": {
+            "ib": "bb56d32d",
+            "position_vb": "1a51991a",
+            "texcoord_vb": "41f31359",
+            "blend_vb": "8cd9c7be",
+            "draw_vb": "7373e90c",
+            "alt_hashes": [
+              {
+                "texcoord_vb": "a851eea7"
+              }
+            ]
+          },
+          "Item_BooDrone": {
+            "ib": "38d7a37e",
+            "position_vb": "da54dde6",
+            "texcoord_vb": "4694330f",
+            "blend_vb": "0940df05",
+            "draw_vb": "02b2aad9"
+          },
+          "Weapon_01": {
+            "ib": "debed04e",
+            "position_vb": "2b689733",
+            "texcoord_vb": "1575c67d",
+            "blend_vb": "9aae7970",
+            "draw_vb": "3167af2d",
+            "textures": {
+              "AmbientMap": "2b7a8585",
+              "Diffuse": "89010795",
+              "MaterialMap": "206d19b9"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "7584e797",
+                "71e7ef43",
+                "e88abcf7"
+              ],
+              "Diffuse": [
+                "358adfdd",
+                "4325a3b7",
+                "e528cd29"
+              ],
+              "MaterialMap": [
+                "7a33e54f",
+                "a4d3e0a7",
+                "0072e742"
+              ]
+            },
+            "alt_hashes": [
+              {
+                "texcoord_vb": "7a19508b"
+              }
+            ]
+          },
+          "Weapon_02": {
+            "ib": "c73addd9",
+            "position_vb": "0c636829",
+            "texcoord_vb": "b51804b4",
+            "blend_vb": "71fb1184",
+            "draw_vb": "096ad3f4",
+            "textures": {
+              "AmbientMap": "33c74a27",
+              "Diffuse": "03801e32",
+              "MaterialMap": "78ac5642"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "bec4706f",
+                "21715747",
+                "d9241122"
+              ],
+              "Diffuse": [
+                "59af5c92",
+                "9600505a",
+                "7be2d324"
+              ],
+              "MaterialMap": [
+                "979fd652",
+                "dfddd937",
+                "66015f95"
+              ]
+            },
+            "alt_hashes": [
+              {
+                "texcoord_vb": "ec6bacb7"
+              }
+            ]
+          },
+          "Weapon_03": {
+            "ib": "0c23bdfb",
+            "position_vb": "e093bb8f",
+            "texcoord_vb": "c7b6b19c",
+            "blend_vb": "ceb9bf8b",
+            "draw_vb": "7498bbb1",
+            "textures": {
+              "AmbientMap": "28858470",
+              "Diffuse": "fe86ca31",
+              "MaterialMap": "bd443cb5"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "55d89883",
+                "d3f2ead5",
+                "71c78faa"
+              ],
+              "Diffuse": [
+                "2a3f2e03",
+                "d5c4bb31",
+                "c7e2a31b"
+              ],
+              "MaterialMap": [
+                "69c3688d",
+                "08c545d8",
+                "63cb558d"
+              ]
+            },
+            "alt_hashes": [
+              {
+                "texcoord_vb": "ffd10e38"
+              }
+            ]
+          },
+          "Weapon_04": {
+            "ib": "3165094a",
+            "position_vb": "776c5362",
+            "texcoord_vb": "c3aaf9cb",
+            "blend_vb": "2caebe45",
+            "draw_vb": "4b7e95d5",
+            "alt_hashes": [
+              {
+                "texcoord_vb": "12912ee8"
+              }
+            ]
+          },
+          "Weapon_05": {
+            "ib": "8395835f",
+            "position_vb": "da6ce051",
+            "texcoord_vb": "ea14b8d3",
+            "blend_vb": "4ec5c069",
+            "draw_vb": "15d1dab0",
+            "alt_hashes": [
+              {
+                "texcoord_vb": "26ac614e"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Eous001"
   },
   {
     "id": "amillion",
@@ -30,21 +202,75 @@
         ],
         "components": {
           "Body": {
-            "draw_vb": "875df346",
-            "position_vb": "7d72c361",
-            "blend_vb": "982aa97d",
-            "texcoord_vb": "5a3a4a21",
             "ib": "11397a81",
+            "position_vb": "7d72c361",
+            "texcoord_vb": "fbc08fde",
+            "blend_vb": "ab2360e6",
+            "draw_vb": "875df346",
             "textures": {
+              "AmbientMap": "916bc4c1",
               "Diffuse": "cb3ee45a",
-              "NormalMap": "662cf7ad",
-              "LightMap": "20177657",
-              "MaterialMap": "be0854a3"
+              "MaterialMap": "4dac21c4"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "73334a5b",
+                "3c308f34",
+                "b24329bf"
+              ],
+              "Diffuse": [
+                "c989790d",
+                "b9148c10",
+                "8b2b5a7f"
+              ],
+              "MaterialMap": [
+                "7eea16d8",
+                "2b8c0729",
+                "a8172885"
+              ]
+            }
+          },
+          "Eye": {
+            "ib": "6b61a5ee",
+            "position_vb": "77d36f13",
+            "texcoord_vb": "3b7c87ca",
+            "blend_vb": "0ef941f7",
+            "draw_vb": "9d6f441f"
+          },
+          "Weapon": {
+            "ib": "c3e14ccf",
+            "position_vb": "79355478",
+            "texcoord_vb": "84974f9b",
+            "blend_vb": "d90b9b41",
+            "draw_vb": "03a929a2",
+            "textures": {
+              "AmbientMap": "ec6575cd",
+              "Diffuse": "2bc218e5",
+              "MaterialMap": "148cc93b"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "79a99bcb",
+                "b6fab26a",
+                "de67301c"
+              ],
+              "Diffuse": [
+                "2ec5d8e7",
+                "c086731c",
+                "7a7076c1"
+              ],
+              "MaterialMap": [
+                "9441b046",
+                "fb3162d8",
+                "eaa8352c"
+              ]
             }
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Amillion001"
   },
   {
     "id": "sharkboo",
@@ -65,22 +291,68 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "3e733899",
+            "texcoord_vb": "ba92fca0",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
           "Body": {
-            "draw_vb": "0c42bee7",
-            "position_vb": "3096414e",
-            "blend_vb": "bc47c658",
-            "texcoord_vb": "9cc1b9bf",
             "ib": "f502a761",
+            "position_vb": "3096414e",
+            "texcoord_vb": "9cc1b9bf",
+            "blend_vb": "330b1bdd",
+            "draw_vb": "0c42bee7",
             "textures": {
+              "AmbientMap": "a88da90c",
               "Diffuse": "56424e5a",
-              "NormalMap": "040af99e",
-              "LightMap": "6d3c303c",
-              "MaterialMap": "80167ad4"
+              "MaterialMap": "e2b72e91"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "93deca74",
+                "11868005",
+                "a94202ea"
+              ],
+              "Diffuse": [
+                "0ea9fb94",
+                "b2981a46",
+                "278c58dc"
+              ],
+              "MaterialMap": [
+                "d6ffcf09",
+                "5022d653",
+                "7412abcc"
+              ]
             }
+          },
+          "Weapon_01": {
+            "ib": "a29d0cef",
+            "position_vb": "cdd06b3f",
+            "texcoord_vb": "2a1d0d5a",
+            "blend_vb": "0f704b70",
+            "draw_vb": "01572433"
+          },
+          "Weapon_02": {
+            "ib": "657a8858",
+            "position_vb": "3cded529",
+            "texcoord_vb": "abe37e18",
+            "blend_vb": "19eba4e6",
+            "draw_vb": "530e6535"
+          },
+          "Weapon_03": {
+            "ib": "9c7e7d1b",
+            "position_vb": "42ae40a9",
+            "texcoord_vb": "a7e0630e",
+            "blend_vb": "33367bf5",
+            "draw_vb": "bc6791aa"
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Sharkboo"
   },
   {
     "id": "butler",
@@ -101,29 +373,89 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "1993bc80",
+            "texcoord_vb": "aaa50e1c",
+            "blend_vb": "cf23a922",
+            "draw_vb": "5df3bcd7"
+          },
           "Body": {
-            "draw_vb": "b6d818c8",
-            "position_vb": "39239aba",
-            "blend_vb": "42a9733b",
-            "texcoord_vb": "2105499d",
             "ib": "9c5af465",
+            "position_vb": "39239aba",
+            "texcoord_vb": "2105499d",
+            "blend_vb": "42a9733b",
+            "draw_vb": "b6d818c8",
             "textures": {
+              "AmbientMap": "e1424bff",
               "Diffuse": "8ddb31ec",
-              "NormalMap": "21740310",
-              "LightMap": "fd75ba49",
-              "MaterialMap": "e1424bff"
+              "MaterialMap": "fd75ba49"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "fcd3742a",
+                "ac87a3a0",
+                "a6198664"
+              ],
+              "Diffuse": [
+                "4b3958dd",
+                "ec7f24b3",
+                "6491d2dc"
+              ],
+              "MaterialMap": [
+                "59dfd043",
+                "a5dd3705",
+                "a7b240c3"
+              ]
             }
           },
-          "Eye": {
-            "draw_vb": "5df3bcd7",
-            "position_vb": "1993bc80",
-            "blend_vb": "cf23a922",
-            "texcoord_vb": "aaa50e1c",
-            "ib": "ff08213d"
+          "Weapon_01": {
+            "ib": "99e4bc4a",
+            "position_vb": "89cbb3d8",
+            "texcoord_vb": "e8f5a533",
+            "blend_vb": "7693d682",
+            "draw_vb": "aa3008e0"
+          },
+          "Weapon_02": {
+            "ib": "004a3eb0",
+            "position_vb": "580e149b",
+            "texcoord_vb": "f25bc70e",
+            "blend_vb": "7aa6614a",
+            "draw_vb": "24c1f7a0"
+          },
+          "Weapon_03": {
+            "ib": "b5e7a6ff",
+            "position_vb": "8c095b6e",
+            "texcoord_vb": "6e1e6750",
+            "blend_vb": "338c4606",
+            "draw_vb": "010736fa"
+          },
+          "Weapon_04": {
+            "ib": "cdab06bf",
+            "position_vb": "8ace68b6",
+            "texcoord_vb": "8d87aa7c",
+            "blend_vb": "72814c13",
+            "draw_vb": "333c6a65"
+          },
+          "Weapon_05": {
+            "ib": "36fcbc22",
+            "position_vb": "18748f82",
+            "texcoord_vb": "270ddc34",
+            "blend_vb": "a5388dc8",
+            "draw_vb": "b29fa503"
+          },
+          "Weapon_06": {
+            "ib": "10c819ad",
+            "position_vb": "cff7cf13",
+            "texcoord_vb": "7b77b8fc",
+            "blend_vb": "9c65d59f",
+            "draw_vb": "7be6ea6a"
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Butler"
   },
   {
     "id": "rocketboo",
@@ -144,22 +476,105 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "bb231b90",
+            "texcoord_vb": "82f231f0",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
           "Body": {
-            "draw_vb": "038d996c",
-            "position_vb": "97935da9",
-            "blend_vb": "c69b221b",
-            "texcoord_vb": "cf14d255",
             "ib": "1af87afb",
+            "position_vb": "97935da9",
+            "texcoord_vb": "cf14d255",
+            "blend_vb": "86e8be71",
+            "draw_vb": "038d996c",
             "textures": {
+              "AmbientMap": "cdfc97d2",
               "Diffuse": "451d6e10",
-              "NormalMap": "1f3948e7",
-              "LightMap": "a5369ddd",
-              "MaterialMap": "f223c308"
+              "MaterialMap": "0f7e6983"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "c969f0bc",
+                "9078ede3",
+                "ccb722bb"
+              ],
+              "Diffuse": [
+                "bb929e2b",
+                "fb400c5d",
+                "0c102d7c"
+              ],
+              "MaterialMap": [
+                "9084b1b9",
+                "7d047f26",
+                "066d46df"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "8690d011",
+            "position_vb": "e1c64bc3",
+            "texcoord_vb": "710f7ba4",
+            "blend_vb": "60b48726",
+            "draw_vb": "6563d7a3",
+            "textures": {
+              "AmbientMap": "52a7646c",
+              "Diffuse": "ac8ef344",
+              "MaterialMap": "09f2c65e"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "0167dff8",
+                "f8686cad",
+                "1d53634d"
+              ],
+              "Diffuse": [
+                "9c39adbd",
+                "fc8d7b2a",
+                "803a7c8e"
+              ],
+              "MaterialMap": [
+                "27296d37",
+                "52a5a73d",
+                "913e01be"
+              ]
+            }
+          },
+          "Weapon_T": {
+            "ib": "924efc70",
+            "position_vb": "4becb18d",
+            "texcoord_vb": "640a249b",
+            "blend_vb": "a9bbc36f",
+            "draw_vb": "2034379e",
+            "textures": {
+              "AmbientMap": "52a7646c",
+              "Diffuse": "ac8ef344",
+              "MaterialMap": "09f2c65e"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "0167dff8",
+                "f8686cad",
+                "1d53634d"
+              ],
+              "Diffuse": [
+                "9c39adbd",
+                "fc8d7b2a",
+                "803a7c8e"
+              ],
+              "MaterialMap": [
+                "27296d37",
+                "52a5a73d",
+                "913e01be"
+              ]
             }
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Rocketboo"
   },
   {
     "id": "safety",
@@ -180,22 +595,54 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "4f2b130a",
+            "position_vb": "abe0b7be",
+            "texcoord_vb": "6c433add",
+            "blend_vb": "9d0368b4",
+            "draw_vb": "ba8bde72"
+          },
           "Body": {
-            "draw_vb": "2ea7c52f",
-            "position_vb": "51ca1e7a",
-            "blend_vb": "9379d372",
-            "texcoord_vb": "243e35f6",
             "ib": "3a482f37",
+            "position_vb": "51ca1e7a",
+            "texcoord_vb": "27b62bac",
+            "blend_vb": "2e326236",
+            "draw_vb": "2ea7c52f",
             "textures": {
+              "AmbientMap": "5736ff02",
               "Diffuse": "c1c52286",
-              "NormalMap": "cde9a162",
-              "LightMap": "317f050d",
-              "MaterialMap": "956cae28"
+              "MaterialMap": "cd946ccb"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "dcfc4c36",
+                "3aa85c4d",
+                "a9181f59"
+              ],
+              "Diffuse": [
+                "e0fbba81",
+                "7ddcce23",
+                "8fb759c6"
+              ],
+              "MaterialMap": [
+                "7e79c6c1",
+                "75e338cb",
+                "207be8c3"
+              ]
             }
+          },
+          "Car": {
+            "ib": "197e57b3",
+            "position_vb": "fef231cc",
+            "texcoord_vb": "69fb4682",
+            "blend_vb": "dcb7a14e",
+            "draw_vb": "5ddcd68f"
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Safety"
   },
   {
     "id": "plugaboo",
@@ -217,21 +664,39 @@
         ],
         "components": {
           "Body": {
-            "draw_vb": "f9568bf7",
-            "position_vb": "c8ef0fc6",
-            "blend_vb": "a071cec1",
-            "texcoord_vb": "9a7655a1",
             "ib": "d02f7502",
+            "position_vb": "c8ef0fc6",
+            "texcoord_vb": "4f67ed62",
+            "blend_vb": "e5d25e90",
+            "draw_vb": "f9568bf7",
             "textures": {
+              "AmbientMap": "3fa6094b",
               "Diffuse": "0cb231e7",
-              "NormalMap": "579e88a0",
-              "LightMap": "93ffa741",
-              "MaterialMap": "b792ab93"
+              "MaterialMap": "106d34d0"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "e6c43413",
+                "49479112",
+                "8eb31315"
+              ],
+              "Diffuse": [
+                "4f28ac4c",
+                "226016eb",
+                "2bb55581"
+              ],
+              "MaterialMap": [
+                "dc6a29c9",
+                "f7eedf8f",
+                "c2cd327b"
+              ]
             }
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Plugboo"
   },
   {
     "id": "resonaboo",
@@ -252,22 +717,47 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "24a8828b",
+            "position_vb": "a2a47051",
+            "texcoord_vb": "894eae1f",
+            "blend_vb": "4266a4c4",
+            "draw_vb": "0183a3a6"
+          },
           "Body": {
-            "draw_vb": "50397b00",
-            "position_vb": "d6451189",
-            "blend_vb": "b3e86675",
-            "texcoord_vb": "2b8fd7fc",
             "ib": "4fb1ae75",
+            "position_vb": "d6451189",
+            "texcoord_vb": "2b8fd7fc",
+            "blend_vb": "061f3da4",
+            "draw_vb": "50397b00",
             "textures": {
+              "AmbientMap": "c0009f66",
               "Diffuse": "76862a21",
-              "NormalMap": "8e204cc5",
-              "LightMap": "0b9e3fd9",
-              "MaterialMap": "7173dc88"
+              "MaterialMap": "ad0331db"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "3f97cae2",
+                "398fa6b9",
+                "fd1d366f"
+              ],
+              "Diffuse": [
+                "af2f615d",
+                "437ce9b1",
+                "ef19c701"
+              ],
+              "MaterialMap": [
+                "4124f874",
+                "d07b1461",
+                "849fe57b"
+              ]
             }
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Resonaboo"
   },
   {
     "id": "red_moccus",
@@ -278,7 +768,71 @@
     ],
     "faction": "Sons of Calydon",
     "image_url": "images/Red Moccus Portrait.png",
-    "release_date": "2024-09-25"
+    "release_date": "2024-09-25",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "84b6c806",
+            "position_vb": "1f719064",
+            "texcoord_vb": "d16fc055",
+            "blend_vb": "3bf8b136",
+            "draw_vb": "0183a3a6"
+          },
+          "Body": {
+            "ib": "0d2efbd7",
+            "position_vb": "5e184433",
+            "texcoord_vb": "cd125c1a",
+            "blend_vb": "151161af",
+            "draw_vb": "e591f187",
+            "textures": {
+              "AmbientMap": "fc589c1f",
+              "Diffuse": "57d12f32",
+              "MaterialMap": "68fa48b3"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "9e3a2eb4",
+                "a7e65abf",
+                "5cd9746a"
+              ],
+              "Diffuse": [
+                "cd32560e",
+                "aa96c05f",
+                "8e04ebdb"
+              ],
+              "MaterialMap": [
+                "8307487d",
+                "bc6b6d90",
+                "470efe27"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "5c92fcf6",
+            "position_vb": "4f03a672",
+            "texcoord_vb": "fc21a0da",
+            "blend_vb": "b08ba602",
+            "draw_vb": "0969d851"
+          },
+          "Weapon_02": {
+            "ib": "50e1f034",
+            "position_vb": "03b1c845",
+            "texcoord_vb": "c3ab9000",
+            "blend_vb": "77135e0f",
+            "draw_vb": "b536bd10"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "RedMoccus"
   },
   {
     "id": "officer_cui",
@@ -289,7 +843,86 @@
     ],
     "faction": "Criminal Investigation Special Response Team",
     "image_url": "images/Officer Cui Portrait.png",
-    "release_date": "2024-08-14"
+    "release_date": "2024-08-14",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "e53fea41",
+            "position_vb": "3391b0af",
+            "texcoord_vb": "97dcac8e",
+            "blend_vb": "2f6304e6",
+            "draw_vb": "d57d2c3f"
+          },
+          "Body": {
+            "ib": "141ca915",
+            "position_vb": "59dedb3a",
+            "texcoord_vb": "4523720b",
+            "blend_vb": "e8b7ed36",
+            "draw_vb": "d57bcad1",
+            "textures": {
+              "AmbientMap": "ec3bef00",
+              "Diffuse": "92118e0c",
+              "MaterialMap": "a83deaed"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "1a5ab0a7",
+                "09d9445d",
+                "40526811"
+              ],
+              "Diffuse": [
+                "748e2787",
+                "4f663199",
+                "033ddd8b"
+              ],
+              "MaterialMap": [
+                "ec2ca673",
+                "be7cc502",
+                "fa27c315"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "3e554f88",
+            "position_vb": "3ef9598a",
+            "texcoord_vb": "cc6ed5f1",
+            "blend_vb": "95c7292a",
+            "draw_vb": "9a791d81",
+            "textures": {
+              "AmbientMap": "ec8243bf",
+              "Diffuse": "8af98989",
+              "MaterialMap": "21a79b1f"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "e780a3f6",
+                "5c2bcad3",
+                "c1562781"
+              ],
+              "Diffuse": [
+                "c1d1361a",
+                "ca8993ac",
+                "7e10d46a"
+              ],
+              "MaterialMap": [
+                "700bf152",
+                "019bfd54",
+                "c45ce92f"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Officercui"
   },
   {
     "id": "avocaboo",
@@ -310,21 +943,76 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "bb231b90",
+            "texcoord_vb": "82f231f0",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
           "Body": {
-            "draw_vb": "38e7e949",
-            "position_vb": "eecde6ec",
-            "blend_vb": "638706ad",
-            "texcoord_vb": "b86a9738",
             "ib": "5b602f3b",
+            "position_vb": "eecde6ec",
+            "texcoord_vb": "b86a9738",
+            "blend_vb": "c695486c",
+            "draw_vb": "38e7e949",
             "textures": {
+              "AmbientMap": "1f8bd622",
               "Diffuse": "d2c6a790",
-              "NormalMap": "2448c24e",
-              "LightMap": "7cb83df3"
+              "MaterialMap": "14a8f4c3"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "8eb67149",
+                "f2d55e6f",
+                "da3d72d5"
+              ],
+              "Diffuse": [
+                "40eaf40c",
+                "42dc9514",
+                "8a86fe9d"
+              ],
+              "MaterialMap": [
+                "118c013e",
+                "f999ca75",
+                "0ec69b3f"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "510d675d",
+            "position_vb": "c0f53a6a",
+            "texcoord_vb": "02f5de76",
+            "blend_vb": "475e1c27",
+            "draw_vb": "23bc6826",
+            "textures": {
+              "AmbientMap": "84e019c1",
+              "Diffuse": "bc8ae4cd",
+              "MaterialMap": "891eaabe"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "e52f61d2",
+                "f22e2e2c",
+                "e7dfa00e"
+              ],
+              "Diffuse": [
+                "d911deb8",
+                "f38252b2",
+                "b3f7938e"
+              ],
+              "MaterialMap": [
+                "be0bf579",
+                "aeac4f07",
+                "df644013"
+              ]
             }
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Avocaboo"
   },
   {
     "id": "bagboo",
@@ -345,22 +1033,60 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "24a8828b",
+            "position_vb": "539c9daa",
+            "texcoord_vb": "03b0772e",
+            "blend_vb": "4266a4c4",
+            "draw_vb": "0183a3a6"
+          },
           "Body": {
-            "draw_vb": "bdfd9b62",
-            "position_vb": "b56f3d72",
-            "blend_vb": "6efede02",
-            "texcoord_vb": "e9ba8f29",
             "ib": "cff75c13",
+            "position_vb": "b56f3d72",
+            "texcoord_vb": "5c3d2193",
+            "blend_vb": "4dc36450",
+            "draw_vb": "bdfd9b62",
             "textures": {
+              "AmbientMap": "f9d7464e",
               "Diffuse": "43fff68e",
-              "NormalMap": "731f198b",
-              "LightMap": "37c08bb8",
-              "MaterialMap": "f9d7464e"
+              "MaterialMap": "37c08bb8"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "4565a3b2",
+                "e032a1e9",
+                "2abc6a2a"
+              ],
+              "Diffuse": [
+                "eefad2a8",
+                "803147a5",
+                "70bcdbc1"
+              ],
+              "MaterialMap": [
+                "952037e5",
+                "267064a2",
+                "524bd79b"
+              ]
             }
+          },
+          "Weapon1": {
+            "ib": "58ee0b9b",
+            "position_vb": "b327fa9f",
+            "texcoord_vb": "713ede87",
+            "blend_vb": "b2c4ed98",
+            "draw_vb": "f7effe55",
+            "alt_hashes": [
+              {
+                "position_vb": "d3912fb5",
+                "texcoord_vb": "f57e27c9"
+              }
+            ]
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Bagboo"
   },
   {
     "id": "devilboo",
@@ -381,22 +1107,47 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "24a8828b",
+            "position_vb": "a2a47051",
+            "texcoord_vb": "894eae1f",
+            "blend_vb": "4266a4c4",
+            "draw_vb": "0183a3a6"
+          },
           "Body": {
-            "draw_vb": "d704bf57",
-            "position_vb": "63af8385",
-            "blend_vb": "a82da931",
-            "texcoord_vb": "eb1dc2e6",
             "ib": "d773d205",
+            "position_vb": "63af8385",
+            "texcoord_vb": "eb1dc2e6",
+            "blend_vb": "52941ae0",
+            "draw_vb": "d704bf57",
             "textures": {
+              "AmbientMap": "6d254469",
               "Diffuse": "b09e886d",
-              "NormalMap": "c83914d6",
-              "LightMap": "e7b6e5c3",
-              "MaterialMap": "6d254469"
+              "MaterialMap": "30e96c61"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "12eed882",
+                "8ce9981d",
+                "dd3a6186"
+              ],
+              "Diffuse": [
+                "3bbdce09",
+                "2f7113ed",
+                "3de22dc8"
+              ],
+              "MaterialMap": [
+                "a830e935",
+                "798dd0c3",
+                "bd062b95"
+              ]
             }
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Devilboo"
   },
   {
     "id": "exploreboo",
@@ -417,21 +1168,76 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "18772fe3",
+            "texcoord_vb": "ab81a65d",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
           "Body": {
-            "draw_vb": "07ffc7ab",
-            "position_vb": "af68a684",
-            "blend_vb": "4a385887",
-            "texcoord_vb": "97ac45b5",
             "ib": "4c6a5a3b",
+            "position_vb": "da0b2a68",
+            "texcoord_vb": "7dff8819",
+            "blend_vb": "b65be82a",
+            "draw_vb": "07ffc7ab",
             "textures": {
+              "AmbientMap": "b0f5988c",
               "Diffuse": "8f5753ec",
-              "NormalMap": "b86b4023",
-              "LightMap": "203aa3fc"
+              "MaterialMap": "88f08802"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "1746b160",
+                "8960cf59",
+                "fdfd7bd4"
+              ],
+              "Diffuse": [
+                "55e29f46",
+                "726a7777",
+                "f1a6ecbe"
+              ],
+              "MaterialMap": [
+                "03821d72",
+                "13fc170c",
+                "ed931088"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "64dd2541",
+            "position_vb": "90187cb4",
+            "texcoord_vb": "924bc23b",
+            "blend_vb": "41dd2edb",
+            "draw_vb": "3f10d44e",
+            "textures": {
+              "AmbientMap": "1757b960",
+              "Diffuse": "7a5ea47d",
+              "MaterialMap": "a0bc8de1"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "611de419",
+                "f1a2333e",
+                "5b7ea823"
+              ],
+              "Diffuse": [
+                "f1aeb0db",
+                "5ee58fb9",
+                "3076bd8f"
+              ],
+              "MaterialMap": [
+                "0f95c690",
+                "55504c35",
+                "e30b4612"
+              ]
             }
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Exploreboo"
   },
   {
     "id": "paperboo",
@@ -452,22 +1258,61 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "3e733899",
+            "texcoord_vb": "8991da96",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
           "Body": {
-            "draw_vb": "6381afa6",
-            "position_vb": "999cc7bc",
-            "blend_vb": "00e32b9f",
-            "texcoord_vb": "3aa34690",
             "ib": "d34b3aa1",
+            "position_vb": "999cc7bc",
+            "texcoord_vb": "c581854f",
+            "blend_vb": "663c4b07",
+            "draw_vb": "6381afa6",
             "textures": {
+              "AmbientMap": "434b5a3f",
               "Diffuse": "44e436be",
-              "NormalMap": "82c8192a",
-              "LightMap": "67b79920",
-              "MaterialMap": "74ab97ff"
+              "MaterialMap": "90baa25a"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "240bb900",
+                "ea68e6c3",
+                "4557eadb"
+              ],
+              "Diffuse": [
+                "fb19d084",
+                "a30d88c4",
+                "66e8ee35"
+              ],
+              "MaterialMap": [
+                "3187d6ca",
+                "c48d3172",
+                "0cac50c8"
+              ]
             }
+          },
+          "Weapon_01": {
+            "ib": "3dbb0e08",
+            "position_vb": "7fa5a68b",
+            "texcoord_vb": "cfff68e8",
+            "blend_vb": "17587e14",
+            "draw_vb": "50ddf2d2"
+          },
+          "Weapon_02": {
+            "ib": "15b6a31b",
+            "position_vb": "b7f3e562",
+            "texcoord_vb": "d7a48717",
+            "blend_vb": "04705890",
+            "draw_vb": "8ed382ff"
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Paperboo"
   },
   {
     "id": "penguinboo",
@@ -488,22 +1333,25 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "4f2b130a",
+            "position_vb": "1d9c66d0",
+            "texcoord_vb": "df137990",
+            "blend_vb": "9d0368b4",
+            "draw_vb": "ba8bde72"
+          },
           "Body": {
-            "draw_vb": "c691f816",
-            "position_vb": "2b87b4ec",
-            "blend_vb": "7f60ce15",
-            "texcoord_vb": "c0b3653b",
-            "ib": "f2b46cc9",
-            "textures": {
-              "Diffuse": "2e835881",
-              "NormalMap": "a3fa3b05",
-              "LightMap": "cd5f1276",
-              "MaterialMap": "29a4da1a"
-            }
+            "ib": "3e6728e0",
+            "position_vb": "e08eae8a",
+            "texcoord_vb": "1a3cc1f1",
+            "blend_vb": "5ae91428",
+            "draw_vb": "f7f84b79"
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Penguinboo"
   },
   {
     "id": "sumoboo",
@@ -524,21 +1372,47 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "bb231b90",
+            "texcoord_vb": "82f231f0",
+            "blend_vb": "cf23a922",
+            "draw_vb": "5df3bcd7"
+          },
           "Body": {
-            "draw_vb": "d0efedea",
-            "position_vb": "d0f36252",
-            "blend_vb": "dfc6cb14",
-            "texcoord_vb": "86c65451",
             "ib": "4ca2105a",
+            "position_vb": "d0f36252",
+            "texcoord_vb": "86c65451",
+            "blend_vb": "68e72aa2",
+            "draw_vb": "d0efedea",
             "textures": {
+              "AmbientMap": "1f8bd622",
               "Diffuse": "6070b7e3",
-              "NormalMap": "7f873230",
-              "LightMap": "94eb3315"
+              "MaterialMap": "3d2d6a95"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "8eb67149",
+                "f2d55e6f",
+                "da3d72d5"
+              ],
+              "Diffuse": [
+                "8b1432ed",
+                "6a9a2495",
+                "6feca953"
+              ],
+              "MaterialMap": [
+                "2dc50e38",
+                "02513eec",
+                "bd645704"
+              ]
             }
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Sumoboo"
   },
   {
     "id": "luckyboo",
@@ -559,22 +1433,54 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "9b2b5d6c",
+            "position_vb": "ca469f00",
+            "texcoord_vb": "15acee55",
+            "blend_vb": "5bea7920",
+            "draw_vb": "d3024397"
+          },
           "Body": {
-            "draw_vb": "bbab787c",
-            "position_vb": "ab4158b4",
-            "blend_vb": "cd299899",
-            "texcoord_vb": "7b5c15c7",
-            "ib": "42b62e3b",
+            "ib": "b8fd0562",
+            "position_vb": "fece6b32",
+            "texcoord_vb": "ecdbfbdd",
+            "blend_vb": "622fa23a",
+            "draw_vb": "4fe093f3",
             "textures": {
-              "Diffuse": "65f709bb",
-              "NormalMap": "674961dc",
-              "LightMap": "bc33143b",
-              "MaterialMap": "0da70f5b"
+              "AmbientMap": "0da70f5b",
+              "Diffuse": "070237d4",
+              "MaterialMap": "3f0a72dc"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "cbcef3c5",
+                "fca77987",
+                "d7991767"
+              ],
+              "Diffuse": [
+                "e2148fcd",
+                "1b398407",
+                "360998b9"
+              ],
+              "MaterialMap": [
+                "3cd0d422",
+                "55a58c33",
+                "9ea9de3b"
+              ]
             }
+          },
+          "Weapon": {
+            "ib": "0e94c6e8",
+            "position_vb": "71869cb9",
+            "texcoord_vb": "cbf6ed8f",
+            "blend_vb": "9817c609",
+            "draw_vb": "af972a39"
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Luckyboo"
   },
   {
     "id": "ariel",
@@ -639,22 +1545,61 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_002": {
+            "ib": "77e5b362",
+            "position_vb": "2f176355",
+            "texcoord_vb": "dd1212e2",
+            "blend_vb": "c71f45cb",
+            "draw_vb": "e84f88d9"
+          },
           "Body": {
-            "draw_vb": "527dda57",
-            "position_vb": "bfbaed43",
-            "blend_vb": "2b50f943",
-            "texcoord_vb": "14618ae9",
             "ib": "6d090a10",
+            "position_vb": "8f03b02c",
+            "texcoord_vb": "c901da99",
+            "blend_vb": "758a63a6",
+            "draw_vb": "527dda57",
             "textures": {
-              "Diffuse": "d214540d",
-              "NormalMap": "91154881",
-              "LightMap": "016f2055",
-              "MaterialMap": "13255f3f"
+              "AmbientMap": "28293681",
+              "Diffuse": "fb4de426",
+              "MaterialMap": "2ecd0f57"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "5645e9fe",
+                "4f079dbd",
+                "aff47233"
+              ],
+              "Diffuse": [
+                "0106a7b6",
+                "625fd32f",
+                "fd60425d"
+              ],
+              "MaterialMap": [
+                "ba349b68",
+                "b4da4f87",
+                "0c4dbd1b"
+              ]
             }
+          },
+          "Weapon_01": {
+            "ib": "9b3078ff",
+            "position_vb": "01e208e8",
+            "texcoord_vb": "8242d03a",
+            "blend_vb": "81f58050",
+            "draw_vb": "9bc14169"
+          },
+          "Weapon_02": {
+            "ib": "230486e7",
+            "position_vb": "a129fe39",
+            "texcoord_vb": "e1842872",
+            "blend_vb": "bd4debdd",
+            "draw_vb": "fca75d09"
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Baddieboo"
   },
   {
     "id": "bangvolver",
@@ -672,22 +1617,75 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "b55e5468",
+            "position_vb": "cfabfe0c",
+            "texcoord_vb": "e4603c3b",
+            "blend_vb": "100fbf73",
+            "draw_vb": "0a877d89"
+          },
           "Body": {
-            "draw_vb": "73397291",
-            "position_vb": "60c3c800",
-            "blend_vb": "c7243e47",
-            "texcoord_vb": "b8edc1dd",
             "ib": "4fc10edc",
+            "position_vb": "60c3c800",
+            "texcoord_vb": "4cffee10",
+            "blend_vb": "7f4f2a6c",
+            "draw_vb": "73397291",
             "textures": {
+              "AmbientMap": "1e2111aa",
               "Diffuse": "361d6b3b",
-              "NormalMap": "ab09cd41",
-              "LightMap": "ca8b2b0c",
-              "MaterialMap": "1e2111aa"
+              "MaterialMap": "ca8b2b0c"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "b647c155",
+                "7030c850",
+                "9b4377ba"
+              ],
+              "Diffuse": [
+                "178c6aab",
+                "0893802d",
+                "dbff77b9"
+              ],
+              "MaterialMap": [
+                "a4434878",
+                "fde62ce4",
+                "ec664fa1"
+              ]
             }
+          },
+          "Rose": {
+            "ib": "ba9a6b5b",
+            "position_vb": "e6217465",
+            "texcoord_vb": "695cf6b6",
+            "blend_vb": "b05aceb0",
+            "draw_vb": "e102cbd9"
+          },
+          "Weapon_01": {
+            "ib": "4389f60f",
+            "position_vb": "d363cac1",
+            "texcoord_vb": "4a590802",
+            "blend_vb": "6c7c8f8d",
+            "draw_vb": "e055c475"
+          },
+          "Weapon_02": {
+            "ib": "dcfc9063",
+            "position_vb": "25e92a3d",
+            "texcoord_vb": "071c3f59",
+            "blend_vb": "3b2d89e0",
+            "draw_vb": "cd444ce7"
+          },
+          "Weapon_03": {
+            "ib": "7dd86fc9",
+            "position_vb": "6df86484",
+            "texcoord_vb": "60e285af",
+            "blend_vb": "16060a52",
+            "draw_vb": "8db48e03"
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Bangvolver"
   },
   {
     "id": "boollseye",
@@ -706,21 +1704,60 @@
         ],
         "components": {
           "Body": {
-            "draw_vb": "1a753b23",
-            "position_vb": "fff64bf4",
-            "blend_vb": "0162908f",
-            "texcoord_vb": "5215313d",
             "ib": "cf979e17",
+            "position_vb": "ae46c9d3",
+            "texcoord_vb": "b764fbdb",
+            "blend_vb": "ac6d94b0",
+            "draw_vb": "1a753b23",
             "textures": {
+              "AmbientMap": "734314a8",
               "Diffuse": "32c5b466",
-              "NormalMap": "9bf9a736",
-              "LightMap": "eb8b317a",
-              "MaterialMap": "f5bbc931"
+              "MaterialMap": "ec226ffc"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "bd12f0d4",
+                "46115163",
+                "3052030b"
+              ],
+              "Diffuse": [
+                "a9ee0904",
+                "8f005382",
+                "8d83dba5"
+              ],
+              "MaterialMap": [
+                "611528c6",
+                "0a962cf2",
+                "73810847"
+              ]
             }
+          },
+          "Weapon_01": {
+            "ib": "33bb9d0f",
+            "position_vb": "7cdd972d",
+            "texcoord_vb": "9a766e79",
+            "blend_vb": "53a91263",
+            "draw_vb": "cb351492"
+          },
+          "Weapon_02": {
+            "ib": "5b197182",
+            "position_vb": "30e9b89c",
+            "texcoord_vb": "a78e667b",
+            "blend_vb": "ba348397",
+            "draw_vb": "d3aab736"
+          },
+          "Weapon_03": {
+            "ib": "69f180e5",
+            "position_vb": "17455de3",
+            "texcoord_vb": "00aca928",
+            "blend_vb": "d623cbf7",
+            "draw_vb": "8524602e"
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Boollseye"
   },
   {
     "id": "booressure",
@@ -738,22 +1775,54 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "fc3110ba",
+            "position_vb": "24b700e2",
+            "texcoord_vb": "b5a10491",
+            "blend_vb": "a72129b5",
+            "draw_vb": "31a170df"
+          },
           "Body": {
-            "draw_vb": "6054deaf",
-            "position_vb": "a878c25a",
-            "blend_vb": "4b6ade30",
-            "texcoord_vb": "053a4bb9",
             "ib": "6341a662",
+            "position_vb": "a878c25a",
+            "texcoord_vb": "053a4bb9",
+            "blend_vb": "f466c23f",
+            "draw_vb": "6054deaf",
             "textures": {
+              "AmbientMap": "d670f248",
               "Diffuse": "895deb84",
-              "NormalMap": "2b03b85a",
-              "LightMap": "f1e84925",
-              "MaterialMap": "d54d2160"
+              "MaterialMap": "3cb1d386"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "b2dfb89c",
+                "0ac2cb3f",
+                "45d072ee"
+              ],
+              "Diffuse": [
+                "c9e81a2f",
+                "19a24fc0",
+                "9b0ccea0"
+              ],
+              "MaterialMap": [
+                "4ec7dbbd",
+                "0ea8052c",
+                "5b57ca0e"
+              ]
             }
+          },
+          "Bubble": {
+            "ib": "56afd047",
+            "position_vb": "467472ad",
+            "texcoord_vb": "bae10fe0",
+            "blend_vb": "ab6d5f5e",
+            "draw_vb": "4ababa09"
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Booressure"
   },
   {
     "id": "cryboo",
@@ -771,22 +1840,76 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "3e733899",
+            "texcoord_vb": "c774fc7b",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
           "Body": {
-            "draw_vb": "e496ece2",
-            "position_vb": "8084c930",
-            "blend_vb": "e7aa7286",
-            "texcoord_vb": "61b95c38",
             "ib": "e694548a",
+            "position_vb": "8084c930",
+            "texcoord_vb": "4515e0d3",
+            "blend_vb": "fb5794f7",
+            "draw_vb": "e496ece2",
             "textures": {
+              "AmbientMap": "c12e6de5",
               "Diffuse": "72cfa619",
-              "NormalMap": "97a649f2",
-              "LightMap": "d7efc9e4",
-              "MaterialMap": "1e4afa03"
+              "MaterialMap": "4d6fc832"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "6ae6aa84",
+                "a9bee07c",
+                "53bc5730"
+              ],
+              "Diffuse": [
+                "c18bc5f1",
+                "a83e1145",
+                "032e1790"
+              ],
+              "MaterialMap": [
+                "f456219e",
+                "31934c29",
+                "8cb67b09"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "02300058",
+            "position_vb": "3fdab1c0",
+            "texcoord_vb": "8ad208a4",
+            "blend_vb": "f18c0fe3",
+            "draw_vb": "54aca7b0",
+            "textures": {
+              "AmbientMap": "a500166c",
+              "Diffuse": "c612ca78",
+              "MaterialMap": "aa0d3953"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "65756396",
+                "51251eb5",
+                "bd9bacff"
+              ],
+              "Diffuse": [
+                "2a498e83",
+                "20e39348",
+                "9f989f82"
+              ],
+              "MaterialMap": [
+                "3a2a8cc2",
+                "23a4dc0e",
+                "54ec227a"
+              ]
             }
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Cryboo"
   },
   {
     "id": "electroboo",
@@ -804,35 +1927,25 @@
           "default"
         ],
         "components": {
-          "Antenna": {
-            "draw_vb": "9c68597a",
-            "position_vb": "061fa22f",
-            "blend_vb": "d4ded674",
-            "texcoord_vb": "785cd687",
-            "ib": "2df24e11",
-            "textures": {
-              "Diffuse": "768ff56e",
-              "NormalMap": "3febdef1",
-              "LightMap": "f9450272",
-              "MaterialMap": "fc037429"
-            }
-          },
           "Body": {
-            "draw_vb": "4c6e2aa5",
-            "position_vb": "66a2bfad",
-            "blend_vb": "a104c5d7",
-            "texcoord_vb": "9abbc4d8",
             "ib": "2e52372e",
-            "textures": {
-              "Diffuse": "768ff56e",
-              "NormalMap": "3febdef1",
-              "LightMap": "f9450272",
-              "MaterialMap": "fc037429"
-            }
+            "position_vb": "66a2bfad",
+            "texcoord_vb": "9abbc4d8",
+            "blend_vb": "f8e6d63b",
+            "draw_vb": "4c6e2aa5"
+          },
+          "Ears": {
+            "ib": "2df24e11",
+            "position_vb": "061fa22f",
+            "texcoord_vb": "785cd687",
+            "blend_vb": "9c9769d8",
+            "draw_vb": "9c68597a"
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Electroboo"
   },
   {
     "id": "hiabangboo",
@@ -883,22 +1996,76 @@
           "default"
         ],
         "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "24a8828b",
+            "position_vb": "539c9daa",
+            "texcoord_vb": "5d5ec63c",
+            "blend_vb": "4266a4c4",
+            "draw_vb": "0183a3a6"
+          },
           "Body": {
-            "draw_vb": "a08c8a27",
-            "position_vb": "647b3510",
-            "blend_vb": "6575a46d",
-            "texcoord_vb": "7cc093d9",
             "ib": "c74bb988",
+            "position_vb": "647b3510",
+            "texcoord_vb": "ece67170",
+            "blend_vb": "d02b7c7b",
+            "draw_vb": "a08c8a27",
             "textures": {
+              "AmbientMap": "b10d2e2b",
               "Diffuse": "387f6fb4",
-              "NormalMap": "07d4be07",
-              "LightMap": "da9243ef",
-              "MaterialMap": "b10d2e2b"
+              "MaterialMap": "eb691dc1"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "47f3e9a9",
+                "b9e07a54",
+                "2f4e56bf"
+              ],
+              "Diffuse": [
+                "cfe565e9",
+                "cfd64fed",
+                "5d3a6701"
+              ],
+              "MaterialMap": [
+                "c8e2f300",
+                "f1c48c43",
+                "12f69fff"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "7aca7ee0",
+            "position_vb": "94433704",
+            "texcoord_vb": "565a7fa9",
+            "blend_vb": "cb73e6f4",
+            "draw_vb": "84a4e3b2",
+            "textures": {
+              "AmbientMap": "9bf367e0",
+              "Diffuse": "7a7f8ef3",
+              "MaterialMap": "f224df12"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "f0badffc",
+                "8d40c05b",
+                "03886912"
+              ],
+              "Diffuse": [
+                "bcb0d027",
+                "4314ca7a",
+                "b254e0f6"
+              ],
+              "MaterialMap": [
+                "a3d560d8",
+                "934efc1b",
+                "e44bcd0f"
+              ]
             }
           }
-        }
+        },
+        "last_verified_version": "game_extract_3.4.0"
       }
-    ]
+    ],
+    "name_pt": "Magnetiboo"
   },
   {
     "id": "securityboo",
@@ -984,5 +2151,2007 @@
         }
       }
     ]
+  },
+  {
+    "id": "agentgulliver",
+    "name": "Agent Gulliver",
+    "aliases": [
+      "agent gulliver",
+      "bangboo_agentgulliver",
+      "Agent Gulliver Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "24a8828b",
+            "position_vb": "539c9daa",
+            "texcoord_vb": "91aa3d58",
+            "blend_vb": "4266a4c4",
+            "draw_vb": "0183a3a6"
+          },
+          "Body": {
+            "ib": "b5e9169c",
+            "position_vb": "5ec165ea",
+            "texcoord_vb": "31703b5a",
+            "blend_vb": "7d1cdb3b",
+            "draw_vb": "0ca0d1db",
+            "textures": {
+              "AmbientMap": "722ec67d",
+              "Diffuse": "325ab536",
+              "MaterialMap": "34c1dd98"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "18098617",
+                "668883e0",
+                "e6ecb3a1"
+              ],
+              "Diffuse": [
+                "038b1e87",
+                "1207d304",
+                "b07a8f20"
+              ],
+              "MaterialMap": [
+                "aea38a0f",
+                "eb56fd3e",
+                "361ff553"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "26ad2507",
+            "position_vb": "651ccd4a",
+            "texcoord_vb": "82ec42cd",
+            "blend_vb": "f6046614",
+            "draw_vb": "c3cbd1ec",
+            "textures": {
+              "AmbientMap": "279a3554",
+              "Diffuse": "a2ae74a1",
+              "MaterialMap": "93892ef0"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "41ccef94",
+                "594b0f26",
+                "8277ea4e"
+              ],
+              "Diffuse": [
+                "79548721",
+                "5a54a0ac",
+                "9956a28a"
+              ],
+              "MaterialMap": [
+                "f5239627",
+                "67d7520a",
+                "6d5139ca"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "63f60536",
+            "position_vb": "e63c9c96",
+            "texcoord_vb": "afa2a4c7",
+            "blend_vb": "8aaa1465",
+            "draw_vb": "320e940c"
+          },
+          "Weapon_02": {
+            "ib": "5949ed53",
+            "position_vb": "7704bfcf",
+            "texcoord_vb": "c3fe1d45",
+            "blend_vb": "7924e816",
+            "draw_vb": "c4a1fb46"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "AgentGulliver"
+  },
+  {
+    "id": "angelboo",
+    "name": "Angelboo",
+    "aliases": [
+      "angelboo",
+      "bangboo_angelboo",
+      "Angelboo Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "76dfaf9f",
+            "position_vb": "dedc400b",
+            "texcoord_vb": "d42684ff",
+            "blend_vb": "07eae96c",
+            "draw_vb": "0302d6a6"
+          },
+          "Body": {
+            "ib": "70056bfa",
+            "position_vb": "d66b1cf0",
+            "texcoord_vb": "df023aa2",
+            "blend_vb": "fc3b1b76",
+            "draw_vb": "3ba1b830",
+            "textures": {
+              "AmbientMap": "25ef7a9e",
+              "Diffuse": "8a33e58e",
+              "MaterialMap": "907a6d26"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "351e400a",
+                "cffdfa5d",
+                "1fbe2418"
+              ],
+              "Diffuse": [
+                "825d6dbe",
+                "d1fb6e8a",
+                "f6f34e35"
+              ],
+              "MaterialMap": [
+                "8d2d9f8c",
+                "aa23cb90",
+                "e1b6a57d"
+              ]
+            }
+          },
+          "FX": {
+            "ib": "c56450f8",
+            "position_vb": "9b92005d",
+            "texcoord_vb": "795e7968",
+            "blend_vb": "584b504b",
+            "draw_vb": "1eeb3d05"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Angelboo"
+  },
+  {
+    "id": "battleboo",
+    "name": "Battleboo",
+    "aliases": [
+      "battleboo",
+      "bangboo_battleboo",
+      "Battleboo Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "c06808d8",
+            "position_vb": "4864ca4d",
+            "texcoord_vb": "c44c9c7d",
+            "blend_vb": "40385d44",
+            "draw_vb": "beb6f663"
+          },
+          "Body": {
+            "ib": "59f31ce8",
+            "position_vb": "00d72f58",
+            "texcoord_vb": "0015cc48",
+            "blend_vb": "fbacff8f",
+            "draw_vb": "2dfb1d02",
+            "textures": {
+              "AmbientMap": "0ea4eb2c",
+              "Diffuse": "9d3ab14b",
+              "MaterialMap": "aab539ba"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "c027e814",
+                "aeecead2",
+                "c44727ca"
+              ],
+              "Diffuse": [
+                "30f72b70",
+                "5555b876",
+                "9125bd4e"
+              ],
+              "MaterialMap": [
+                "c2b5519c",
+                "9cf19787",
+                "a690f114"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "9a30d08b",
+            "position_vb": "de0ef5af",
+            "texcoord_vb": "a91423df",
+            "blend_vb": "2c03dd9b",
+            "draw_vb": "fdc5b1a9"
+          },
+          "Weapon_02": {
+            "ib": "139e3a0a",
+            "position_vb": "c521671b",
+            "texcoord_vb": "d321713d",
+            "blend_vb": "d553c908",
+            "draw_vb": "f76b6b09"
+          },
+          "Weapon_03": {
+            "ib": "819f8640",
+            "position_vb": "fa7ffafd",
+            "texcoord_vb": "b6e43c6e",
+            "blend_vb": "62d30084",
+            "draw_vb": "a9c4246c"
+          },
+          "Weapon_04": {
+            "ib": "feaca8b3",
+            "position_vb": "9041abb8",
+            "texcoord_vb": "a56d372f",
+            "blend_vb": "ed42f067",
+            "draw_vb": "79702a46"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Battleboo"
+  },
+  {
+    "id": "belion",
+    "name": "Belion",
+    "aliases": [
+      "belion",
+      "bangboo_belion",
+      "Belion Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "c06808d8",
+            "position_vb": "7858f7e1",
+            "texcoord_vb": "f9ac6c6a",
+            "blend_vb": "40385d44",
+            "draw_vb": "beb6f663"
+          },
+          "Body": {
+            "ib": "a5389d67",
+            "position_vb": "3d3abb7c",
+            "texcoord_vb": "81e15191",
+            "blend_vb": "68f39251",
+            "draw_vb": "ebbba455",
+            "textures": {
+              "AmbientMap": "14283f4d",
+              "Diffuse": "0d6c5f61",
+              "MaterialMap": "57671118"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "4276e2c9",
+                "89f73d91",
+                "b62c1168"
+              ],
+              "Diffuse": [
+                "0ada1bcf",
+                "e1105452",
+                "414c4c9c"
+              ],
+              "MaterialMap": [
+                "a6a31ce3",
+                "470d5d1c",
+                "f515809e"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "f073a326",
+            "position_vb": "9f7b24eb",
+            "texcoord_vb": "0ca087b2",
+            "blend_vb": "d8a5ff2c",
+            "draw_vb": "9354420f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Belion"
+  },
+  {
+    "id": "biggestfan",
+    "name": "Biggest Fan",
+    "aliases": [
+      "biggest fan",
+      "bangboo_biggestfan",
+      "Biggest Fan Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "bb231b90",
+            "texcoord_vb": "b8de8720",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
+          "Body": {
+            "ib": "680922e9",
+            "position_vb": "18aaa433",
+            "texcoord_vb": "2da22cd0",
+            "blend_vb": "2b69ad8f",
+            "draw_vb": "8ddaa550",
+            "textures": {
+              "AmbientMap": "f892b581",
+              "Diffuse": "94e0b3b8",
+              "MaterialMap": "a9278d63"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "f434472d",
+                "770e77dc",
+                "eb2afa68"
+              ],
+              "Diffuse": [
+                "0e7c82c2",
+                "e5ee2794",
+                "aa509564"
+              ],
+              "MaterialMap": [
+                "6970af3c",
+                "25633f20",
+                "e80f1bdf"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "ba84292b",
+            "position_vb": "a99e0787",
+            "texcoord_vb": "732a03d9",
+            "blend_vb": "fd377c33",
+            "draw_vb": "22542607",
+            "textures": {
+              "AmbientMap": "640d0e30",
+              "Diffuse": "e02be4fc",
+              "MaterialMap": "c63065a0"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "a478f0f0",
+                "1fbce1d2",
+                "f496d510"
+              ],
+              "Diffuse": [
+                "d36abd14",
+                "0a618275",
+                "81f0182c"
+              ],
+              "MaterialMap": [
+                "4ceb2082",
+                "87bad648",
+                "f9ec9b3e"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "BiggestFan"
+  },
+  {
+    "id": "bildnboolok",
+    "name": "Bild N. Boolok",
+    "aliases": [
+      "bild n. boolok",
+      "bangboo_bildnboolok",
+      "Bild N. Boolok Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "c06808d8",
+            "position_vb": "9828a18d",
+            "texcoord_vb": "0abd1c38",
+            "blend_vb": "40385d44",
+            "draw_vb": "beb6f663"
+          },
+          "Body": {
+            "ib": "37fd35fd",
+            "position_vb": "5c41c498",
+            "texcoord_vb": "e0ad1bc3",
+            "blend_vb": "a23c8a14",
+            "draw_vb": "af8b4583"
+          },
+          "Weapon_1": {
+            "ib": "de054a8f",
+            "position_vb": "4c0bc5ef",
+            "texcoord_vb": "9a322197",
+            "blend_vb": "5a6fa373",
+            "draw_vb": "149abaa6"
+          },
+          "Weapon_2": {
+            "ib": "6add6eea",
+            "position_vb": "74fa5827",
+            "texcoord_vb": "354368fd",
+            "blend_vb": "6b93f10e",
+            "draw_vb": "dc722591"
+          },
+          "Weapon_3": {
+            "ib": "0e3a0033",
+            "position_vb": "2cc474e2",
+            "texcoord_vb": "bd8d59bc",
+            "blend_vb": "697f21f0",
+            "draw_vb": "c0ee97be"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "BildNBoolok"
+  },
+  {
+    "id": "birkblick",
+    "name": "Birkblick",
+    "aliases": [
+      "birkblick",
+      "bangboo_birkblick",
+      "Birkblick Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "16f55ced",
+            "position_vb": "aa3420e5",
+            "texcoord_vb": "c461b3d3",
+            "blend_vb": "eafdf892",
+            "draw_vb": "12be1d51"
+          },
+          "Body": {
+            "ib": "bf87baf8",
+            "position_vb": "49f1c78f",
+            "texcoord_vb": "2761b274",
+            "blend_vb": "9e9d3e2f",
+            "draw_vb": "56fa5e80",
+            "textures": {
+              "AmbientMap": "2b6165b7",
+              "Diffuse": "1a77ca12",
+              "MaterialMap": "9f8971e5"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "440e56a4",
+                "bd0f69b0",
+                "56fda824"
+              ],
+              "Diffuse": [
+                "19b9d71a",
+                "795435d1",
+                "64df7355"
+              ],
+              "MaterialMap": [
+                "35acade9",
+                "d1cc637e",
+                "d1f73f87"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "05ae03e7",
+            "position_vb": "a7a97742",
+            "texcoord_vb": "c5c6b789",
+            "blend_vb": "00bd29f6",
+            "draw_vb": "986ea5ba",
+            "textures": {
+              "AmbientMap": "5254b683",
+              "Diffuse": "1852c7b8",
+              "MaterialMap": "ef30f0b3"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "f42e1900",
+                "2be05437",
+                "55be55e4"
+              ],
+              "Diffuse": [
+                "e86a0e0d",
+                "b29612dc",
+                "4c99dea4"
+              ],
+              "MaterialMap": [
+                "a3472c38",
+                "33b40458",
+                "41eeecd5"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Birkblick"
+  },
+  {
+    "id": "booparazzi",
+    "name": "Booparazzi",
+    "aliases": [
+      "booparazzi",
+      "bangboo_booparazzi",
+      "Booparazzi Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "b55e5468",
+            "position_vb": "cfabfe0c",
+            "texcoord_vb": "9ca0ea40",
+            "blend_vb": "100fbf73",
+            "draw_vb": "0a877d89"
+          },
+          "Body": {
+            "ib": "1a7b42df",
+            "position_vb": "9e45d165",
+            "texcoord_vb": "ef31c6bc",
+            "blend_vb": "8b92f06a",
+            "draw_vb": "4eef5fa5",
+            "textures": {
+              "AmbientMap": "32c7e4f7",
+              "Diffuse": "f66fa769",
+              "MaterialMap": "22de4439"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "6f83cfb7",
+                "f5085e9e",
+                "d0a1bf32"
+              ],
+              "Diffuse": [
+                "59c33e95",
+                "fc5dffe5",
+                "ad048f59"
+              ],
+              "MaterialMap": [
+                "7bba1203",
+                "87aa9e92",
+                "d95deff3"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "d48f54d9",
+            "position_vb": "09a05de5",
+            "texcoord_vb": "8115f789",
+            "blend_vb": "dc45d9a2",
+            "draw_vb": "f8861aa2"
+          },
+          "Weapon_02": {
+            "ib": "346ac2b9",
+            "position_vb": "d58a1fc9",
+            "texcoord_vb": "3236f7a5",
+            "blend_vb": "df5ef1d8",
+            "draw_vb": "4fc91f45"
+          },
+          "Weapon_03": {
+            "ib": "d6832911",
+            "position_vb": "daa6b741",
+            "texcoord_vb": "062bbb26",
+            "blend_vb": "2cbda100",
+            "draw_vb": "3d3955ef"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Booparazzi"
+  },
+  {
+    "id": "brawlerboo",
+    "name": "Brawlerboo",
+    "aliases": [
+      "brawlerboo",
+      "bangboo_brawlerboo",
+      "Brawlerboo Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "b55e5468",
+            "position_vb": "cfabfe0c",
+            "texcoord_vb": "3f7d847d",
+            "blend_vb": "100fbf73",
+            "draw_vb": "0a877d89"
+          },
+          "Body": {
+            "ib": "506cfea7",
+            "position_vb": "ecd8dd71",
+            "texcoord_vb": "33182760",
+            "blend_vb": "218ba30a",
+            "draw_vb": "0969d851",
+            "textures": {
+              "AmbientMap": "790b2a37",
+              "Diffuse": "8bbdea43",
+              "MaterialMap": "d23685f4"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "c6994227",
+                "1ecf7b79",
+                "1b62f9bc"
+              ],
+              "Diffuse": [
+                "c962d6f1",
+                "5939ccce",
+                "635a2931"
+              ],
+              "MaterialMap": [
+                "86fc44d6",
+                "54e5a3e5",
+                "d64ef224"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Brawlerboo"
+  },
+  {
+    "id": "charley",
+    "name": "Charley",
+    "aliases": [
+      "charley",
+      "bangboo_charley",
+      "Charley Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "9b96750f",
+            "position_vb": "37edb25a",
+            "texcoord_vb": "a18e42fa",
+            "blend_vb": "e5ffb68d",
+            "draw_vb": "db462a2f"
+          },
+          "Bangboo_Eyes_001_2": {
+            "ib": "11036ef7",
+            "position_vb": "90cb0783",
+            "texcoord_vb": "ebe44ace",
+            "blend_vb": "ba6de1cc",
+            "draw_vb": "c784bd14"
+          },
+          "Body": {
+            "ib": "ebdf4159",
+            "position_vb": "9ff19180",
+            "texcoord_vb": "b82a0359",
+            "blend_vb": "48eb1bd9",
+            "draw_vb": "524dd410",
+            "textures": {
+              "AmbientMap": "6429bf13",
+              "Diffuse": "43842ee2",
+              "MaterialMap": "76e78837"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "96b68c0b",
+                "327056c4",
+                "4e900e21"
+              ],
+              "Diffuse": [
+                "ad93a562",
+                "a26defb0",
+                "6f287142"
+              ],
+              "MaterialMap": [
+                "51a7d91b",
+                "3984c669",
+                "48ee7a24"
+              ]
+            }
+          },
+          "Weapon_1": {
+            "ib": "3bb912ed",
+            "position_vb": "ceed8003",
+            "texcoord_vb": "beb96745",
+            "blend_vb": "7cc82dd4",
+            "draw_vb": "c607352d"
+          },
+          "Weapon_2": {
+            "ib": "0432a773",
+            "position_vb": "260c0fcb",
+            "texcoord_vb": "335ea3e0",
+            "blend_vb": "0489b2b5",
+            "draw_vb": "381138fc"
+          },
+          "Weapon_3": {
+            "ib": "ec896a28",
+            "position_vb": "6f39c85c",
+            "texcoord_vb": "825d2951",
+            "blend_vb": "30b47cd6",
+            "draw_vb": "4d61e6f3"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Charley"
+  },
+  {
+    "id": "excaliboo",
+    "name": "Excaliboo",
+    "aliases": [
+      "excaliboo",
+      "bangboo_excaliboo",
+      "Excaliboo Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "f738099b",
+            "position_vb": "28ae009c",
+            "texcoord_vb": "456fa1fc",
+            "blend_vb": "199a4c81",
+            "draw_vb": "ba8bde72"
+          },
+          "Body": {
+            "ib": "27450462",
+            "position_vb": "f89b7641",
+            "texcoord_vb": "cd5aa609",
+            "blend_vb": "b239ce4f",
+            "draw_vb": "26f1f4f0",
+            "textures": {
+              "AmbientMap": "ea0c5d40",
+              "Diffuse": "242c68dc",
+              "MaterialMap": "bb175a7f"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "022bba75",
+                "d0c28444",
+                "8a312c4c"
+              ],
+              "Diffuse": [
+                "f89103ec",
+                "bad31b2d",
+                "c20c9c80"
+              ],
+              "MaterialMap": [
+                "b8ad6556",
+                "433782cc",
+                "0a21f165"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "4a8dc09e",
+            "position_vb": "3be6db2d",
+            "texcoord_vb": "b45f7a9e",
+            "blend_vb": "be46b1e0",
+            "draw_vb": "f3e2d803"
+          },
+          "Weapon_02": {
+            "ib": "21b4dddb",
+            "position_vb": "f3d1219f",
+            "texcoord_vb": "2a119278",
+            "blend_vb": "e858b826",
+            "draw_vb": "610eed7b"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Excaliboo"
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost",
+    "aliases": [
+      "ghost",
+      "bangboo_ghost",
+      "Ghost Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "6030e115",
+            "position_vb": "43ec70e9",
+            "texcoord_vb": "d9a9dd46",
+            "blend_vb": "d573813d",
+            "draw_vb": "cd0ddcdf"
+          },
+          "Body": {
+            "ib": "2291525a",
+            "position_vb": "2342961e",
+            "texcoord_vb": "06a8fc45",
+            "blend_vb": "8a3c93da",
+            "draw_vb": "3504a228",
+            "textures": {
+              "AmbientMap": "24e74bb4",
+              "Diffuse": "6342fc4f",
+              "MaterialMap": "01088f94"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "32b085a0",
+                "1984bfc2",
+                "1106f307"
+              ],
+              "Diffuse": [
+                "5620a252",
+                "c9bf06b4",
+                "a6d8c7dc"
+              ],
+              "MaterialMap": [
+                "5fe2f8ec",
+                "5a6e1565",
+                "83cc3af5"
+              ]
+            }
+          },
+          "Mouth": {
+            "ib": "b9168814",
+            "position_vb": "11caf9e7",
+            "texcoord_vb": "f3bbec19",
+            "blend_vb": "fb36c78f",
+            "draw_vb": "ca9f101d"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Ghost"
+  },
+  {
+    "id": "knightboo",
+    "name": "Knightboo",
+    "aliases": [
+      "knightboo",
+      "bangboo_knightboo",
+      "Knightboo Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "b55e5468",
+            "position_vb": "cfabfe0c",
+            "texcoord_vb": "f8149441",
+            "blend_vb": "100fbf73",
+            "draw_vb": "0a877d89"
+          },
+          "Body": {
+            "ib": "bdf46002",
+            "position_vb": "8d151cb5",
+            "texcoord_vb": "e2556cbe",
+            "blend_vb": "adb430ef",
+            "draw_vb": "7b6f434e"
+          },
+          "SeparateMesh_Bangboo_Knightboo_Horse_Bangboo_Knightboo_Weapon": {
+            "ib": "67bc1669",
+            "position_vb": "51f9066e",
+            "texcoord_vb": "4bab9d5a",
+            "blend_vb": "268acbd1",
+            "draw_vb": "abb380d9",
+            "alt_hashes": []
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Knightboo"
+  },
+  {
+    "id": "observaboo",
+    "name": "Observaboo",
+    "aliases": [
+      "observaboo",
+      "bangboo_observaboo",
+      "Observaboo Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Armored_Body": {
+            "ib": "3b178519",
+            "position_vb": "30f1fc06",
+            "texcoord_vb": "3327db61",
+            "blend_vb": "deab98d0",
+            "draw_vb": "1b6698cf",
+            "textures": {
+              "AmbientMap": "ae86c740",
+              "Diffuse": "3e9f7692",
+              "MaterialMap": "8497d801"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "9190e0fe",
+                "fad20adf",
+                "b2a1420a"
+              ],
+              "Diffuse": [
+                "011a5b23",
+                "533725ee",
+                "e2e7cd88"
+              ],
+              "MaterialMap": [
+                "cfad31ed",
+                "492b585a",
+                "ae24bcfa"
+              ]
+            }
+          },
+          "Armored_Weapon_01": {
+            "ib": "62934e54",
+            "position_vb": "7c145e5e",
+            "texcoord_vb": "4bbcd82a",
+            "blend_vb": "bba7f3a6",
+            "draw_vb": "cbe298a2"
+          },
+          "Armored_Weapon_02": {
+            "ib": "ad730f5d",
+            "position_vb": "94524565",
+            "texcoord_vb": "7f3afd83",
+            "blend_vb": "70e5840f",
+            "draw_vb": "c625630d"
+          },
+          "Armored_Weapon_03": {
+            "ib": "52fc624b",
+            "position_vb": "a9d1420c",
+            "texcoord_vb": "df7fed72",
+            "blend_vb": "afc04530",
+            "draw_vb": "1798479f"
+          },
+          "Armored_Weapon_04": {
+            "ib": "155b6d50",
+            "position_vb": "4add9ccf",
+            "texcoord_vb": "6f681495",
+            "blend_vb": "ee3c157d",
+            "draw_vb": "a200c35f"
+          },
+          "Armored_Weapon_05": {
+            "ib": "3d650809",
+            "position_vb": "ac55610b",
+            "texcoord_vb": "cfc6bd31",
+            "blend_vb": "3f64ec3c",
+            "draw_vb": "42b4482c"
+          },
+          "Armored_Weapon_06": {
+            "ib": "9343b2be"
+          },
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "be0ec9ce",
+            "texcoord_vb": "6ab2c964",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
+          "Bangboo_Eyes_001_2": {
+            "ib": "24a8828b",
+            "position_vb": "b48beb84",
+            "texcoord_vb": "7ba7683f",
+            "blend_vb": "4266a4c4",
+            "draw_vb": "0183a3a6"
+          },
+          "Body": {
+            "ib": "b2663f29",
+            "position_vb": "e7794ef4",
+            "texcoord_vb": "283b4dce",
+            "blend_vb": "da9bbfa1",
+            "draw_vb": "b825c12a",
+            "textures": {
+              "AmbientMap": "09db332d",
+              "Diffuse": "9b63e178",
+              "MaterialMap": "bbbfff64"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "f12f9ac6",
+                "05ab1f80",
+                "d1dd313d"
+              ],
+              "Diffuse": [
+                "f07df408",
+                "9800b30a",
+                "0914de5b"
+              ],
+              "MaterialMap": [
+                "40ece02b",
+                "d5e8e730",
+                "bc49ac82"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Observaboo"
+  },
+  {
+    "id": "overtimeboo",
+    "name": "Overtimeboo",
+    "aliases": [
+      "overtimeboo",
+      "bangboo_overtimeboo",
+      "Overtimeboo Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_003": {
+            "ib": "777ea36a",
+            "position_vb": "6541eb99",
+            "texcoord_vb": "6dd9e9f2",
+            "blend_vb": "c24a2499",
+            "draw_vb": "bb7fffe9"
+          },
+          "Body": {
+            "ib": "1ab4f868",
+            "position_vb": "78c6dd15",
+            "texcoord_vb": "754f4169",
+            "blend_vb": "3f2f7517",
+            "draw_vb": "4e4c7192",
+            "textures": {
+              "AmbientMap": "72b2fcc3",
+              "Diffuse": "22affa82",
+              "MaterialMap": "d2fe6881"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "ea978e5b",
+                "4b8f5506",
+                "3288204b"
+              ],
+              "Diffuse": [
+                "c887c5fe",
+                "ff5efe0a",
+                "8373e0e2"
+              ],
+              "MaterialMap": [
+                "53e6b488",
+                "36a4d725",
+                "29889131"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "117d570b",
+            "position_vb": "103f3fd0",
+            "texcoord_vb": "8c366ff8",
+            "blend_vb": "fe65169c",
+            "draw_vb": "79026eaf"
+          },
+          "Weapon_02": {
+            "ib": "4a77eebc",
+            "position_vb": "3664c06c",
+            "texcoord_vb": "a85b8bc2",
+            "blend_vb": "3f1034f4",
+            "draw_vb": "d47a315a"
+          },
+          "Weapon_03": {
+            "ib": "a5dbc136",
+            "position_vb": "3b395a91",
+            "texcoord_vb": "85f5ed50",
+            "blend_vb": "6e1c4465",
+            "draw_vb": "a4d453f3"
+          },
+          "Weapon_04": {
+            "ib": "6241ec50",
+            "position_vb": "530c7bdc",
+            "texcoord_vb": "cf697d31",
+            "blend_vb": "166a5b92",
+            "draw_vb": "78f64f34"
+          },
+          "Weapon_05": {
+            "ib": "3d51f6ff",
+            "position_vb": "d5e09896",
+            "texcoord_vb": "5855d686",
+            "blend_vb": "af088d9f",
+            "draw_vb": "c4e3b1e8"
+          },
+          "Weapon_06": {
+            "ib": "e5f14c98",
+            "position_vb": "f2a76aa6",
+            "texcoord_vb": "f0a90cb9",
+            "blend_vb": "a2e5899c",
+            "draw_vb": "a417614a"
+          },
+          "Weapon_07": {
+            "ib": "84f774cb",
+            "position_vb": "84d1b78d",
+            "texcoord_vb": "a35eb281",
+            "blend_vb": "fdd01643",
+            "draw_vb": "1026eaa0"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Overtimeboo"
+  },
+  {
+    "id": "phantomboo",
+    "name": "Phantomboo",
+    "aliases": [
+      "phantomboo",
+      "bangboo_phantomboo",
+      "Phantomboo Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "2414a04a",
+            "position_vb": "800d27e0",
+            "texcoord_vb": "f3d412cf",
+            "blend_vb": "d55a4c17",
+            "draw_vb": "42e75140"
+          },
+          "Body": {
+            "ib": "b55f1b54",
+            "position_vb": "d14fa928",
+            "texcoord_vb": "5d385986",
+            "blend_vb": "11b1fb99",
+            "draw_vb": "7d403e2f",
+            "textures": {
+              "AmbientMap": "8c76b180",
+              "Diffuse": "96ef1157",
+              "MaterialMap": "a096e8fd"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "41568813",
+                "a6a3c3d3",
+                "c39372aa"
+              ],
+              "Diffuse": [
+                "7ff31f85",
+                "99f5170c",
+                "bfe0add4"
+              ],
+              "MaterialMap": [
+                "b3f83824",
+                "49eaa2f8",
+                "656fe4b6"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "6330d4b5",
+            "position_vb": "feef4443",
+            "texcoord_vb": "b37ec04f",
+            "blend_vb": "51f4297d",
+            "draw_vb": "ce59d5c1"
+          },
+          "Weapon_02": {
+            "ib": "ef1f297e",
+            "position_vb": "d9877947",
+            "texcoord_vb": "e864279f",
+            "blend_vb": "42594132",
+            "draw_vb": "a1d5b256",
+            "alt_hashes": [
+              {
+                "position_vb": "ad873979",
+                "texcoord_vb": "ba11f4f3"
+              }
+            ]
+          },
+          "Weapon_03": {
+            "ib": "6a4be750",
+            "position_vb": "ed50a181",
+            "texcoord_vb": "9a89767d",
+            "blend_vb": "43fff9f1",
+            "draw_vb": "6f4c7514"
+          },
+          "Weapon_04": {
+            "ib": "7bf0ec6b",
+            "position_vb": "6b03c16b",
+            "texcoord_vb": "915f7c04",
+            "blend_vb": "42594132",
+            "draw_vb": "a1d5b256"
+          },
+          "Weapon_06": {
+            "ib": "95baf6b1",
+            "position_vb": "41670b4e",
+            "texcoord_vb": "5259fa0b",
+            "blend_vb": "98c673e5",
+            "draw_vb": "56f28fb3"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Phantomboo"
+  },
+  {
+    "id": "pudding",
+    "name": "Pudding",
+    "aliases": [
+      "pudding",
+      "bangboo_pudding",
+      "Pudding Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "973ba56e",
+            "texcoord_vb": "73e0c777",
+            "blend_vb": "cf23a922",
+            "draw_vb": "5df3bcd7"
+          },
+          "Body": {
+            "ib": "4bbd8715",
+            "position_vb": "e3acd55c",
+            "texcoord_vb": "00ae4c24",
+            "blend_vb": "69afd813",
+            "draw_vb": "5921c782",
+            "textures": {
+              "AmbientMap": "b20914d9",
+              "Diffuse": "6f35b766",
+              "MaterialMap": "b67224a1"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "6c9b4ff1",
+                "4cf44fda",
+                "c4f886af"
+              ],
+              "Diffuse": [
+                "ff179e7c",
+                "7f7ebadd",
+                "4d7fd6c2"
+              ],
+              "MaterialMap": [
+                "e975dd6a",
+                "4c8ea0a5",
+                "054c9300"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "debed04e",
+            "position_vb": "bf26c3b6",
+            "texcoord_vb": "ec6d3fab",
+            "blend_vb": "9aae7970",
+            "draw_vb": "3167af2d",
+            "textures": {
+              "AmbientMap": "2b7a8585",
+              "Diffuse": "65aaf95a",
+              "MaterialMap": "202b7107"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "7584e797",
+                "71e7ef43",
+                "e88abcf7"
+              ],
+              "Diffuse": [
+                "4baac463",
+                "0ace6e3e",
+                "ace53606"
+              ],
+              "MaterialMap": [
+                "db8f9ec9",
+                "431eb2ea",
+                "3c197d65"
+              ]
+            }
+          },
+          "Weapon_02": {
+            "ib": "c73addd9",
+            "position_vb": "1763c6e1",
+            "texcoord_vb": "8ef36277",
+            "blend_vb": "71fb1184",
+            "draw_vb": "096ad3f4",
+            "textures": {
+              "AmbientMap": "05c3e035",
+              "Diffuse": "0af38925",
+              "MaterialMap": "02d3adcb"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "29d80a87",
+                "865566f1",
+                "52f0c3de"
+              ],
+              "Diffuse": [
+                "73dbb848",
+                "0ebc4dd3",
+                "ef890683"
+              ],
+              "MaterialMap": [
+                "4d9ac223",
+                "52e10a5b",
+                "d2bc2fba"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Pudding"
+  },
+  {
+    "id": "rabbit",
+    "name": "Rabbit",
+    "aliases": [
+      "rabbit",
+      "bangboo_rabbit",
+      "Rabbit Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Blush": {
+            "ib": "13290b77",
+            "position_vb": "79ebefdb",
+            "texcoord_vb": "c7635915",
+            "blend_vb": "0ca0f07e",
+            "draw_vb": "62a109a8"
+          },
+          "Body": {
+            "ib": "40cc21d3",
+            "position_vb": "f070b109",
+            "texcoord_vb": "1b80bf78",
+            "blend_vb": "23d715eb",
+            "draw_vb": "e13c03e7",
+            "textures": {
+              "AmbientMap": "39924ec8",
+              "Diffuse": "7b1259c4",
+              "MaterialMap": "6936d083"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "f9700db3",
+                "a3f324d0",
+                "57f7ee80"
+              ],
+              "Diffuse": [
+                "b3e01823",
+                "e7ad1bf6",
+                "c036aa00"
+              ],
+              "MaterialMap": [
+                "a799eac3",
+                "983b2bce",
+                "5b4fb7a8"
+              ]
+            }
+          },
+          "Eyebrow": {
+            "ib": "524bae4a",
+            "position_vb": "0b094f5e",
+            "texcoord_vb": "d1d3f332",
+            "blend_vb": "137c439d",
+            "draw_vb": "311bdc19",
+            "alt_hashes": [
+              {
+                "position_vb": "3099521d"
+              }
+            ]
+          },
+          "Face": {
+            "ib": "73193052",
+            "position_vb": "9b51ec2a",
+            "texcoord_vb": "edd102dd",
+            "blend_vb": "db9ccd81",
+            "draw_vb": "a1437f6d",
+            "alt_hashes": [
+              {
+                "position_vb": "d89fc5e1"
+              }
+            ],
+            "textures": {
+              "AmbientMap": "04497af6",
+              "Diffuse": "6ce3fb60",
+              "MaterialMap": "6c35316d"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "128e607f",
+                "9640da1e",
+                "8e0ff2cd"
+              ],
+              "Diffuse": [
+                "579647de",
+                "67360a2c",
+                "c8ec01cd"
+              ],
+              "MaterialMap": [
+                "460cdc76",
+                "7e2ab905",
+                "a396bc55"
+              ]
+            }
+          },
+          "Weapon01": {
+            "ib": "2d0ddecb",
+            "position_vb": "f52bb957",
+            "texcoord_vb": "2fe99986",
+            "blend_vb": "f9065d0d",
+            "draw_vb": "069e20ae"
+          },
+          "Weapon02": {
+            "ib": "685ca9e3",
+            "position_vb": "70a8e52e",
+            "texcoord_vb": "b1b0aaf6",
+            "blend_vb": "c47d99d3",
+            "draw_vb": "fdd20485"
+          },
+          "Weapon03": {
+            "ib": "953802c0",
+            "position_vb": "3bbd96c5",
+            "texcoord_vb": "b021ee07",
+            "blend_vb": "b903d7bc",
+            "draw_vb": "d3625f19"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Rabbit"
+  },
+  {
+    "id": "robot",
+    "name": "Robot",
+    "aliases": [
+      "robot",
+      "bangboo_robot",
+      "Robot Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eous001_Body": {
+            "ib": "e19b7885",
+            "position_vb": "135c0bcf",
+            "texcoord_vb": "398bf7f5",
+            "blend_vb": "7d177ab0",
+            "draw_vb": "7074f97e"
+          },
+          "Bangboo_Eous001_Eye": {
+            "ib": "258af02f",
+            "position_vb": "afdec286",
+            "texcoord_vb": "cbd9f6a4",
+            "blend_vb": "8cd9c7be",
+            "draw_vb": "7373e90c"
+          },
+          "Bangboo_Eous001_Weapon_01": {
+            "ib": "8a37f8b5",
+            "position_vb": "854816c5",
+            "texcoord_vb": "f71975b3",
+            "blend_vb": "df30a4a2",
+            "draw_vb": "d13c771a"
+          },
+          "Bangboo_Eous001_Weapon_02": {
+            "ib": "0da1d486",
+            "position_vb": "f276c4ed",
+            "texcoord_vb": "642e43b7",
+            "blend_vb": "71fb1184",
+            "draw_vb": "096ad3f4"
+          },
+          "Bangboo_Eous001_Weapon_03": {
+            "ib": "29ec453b",
+            "position_vb": "d261294f",
+            "texcoord_vb": "12b30848",
+            "blend_vb": "42284fb8",
+            "draw_vb": "7498bbb1"
+          },
+          "Bangboo_Eous001_Weapon_04": {
+            "ib": "3b846188",
+            "position_vb": "56204a26",
+            "texcoord_vb": "ee04c7e9",
+            "blend_vb": "2caebe45",
+            "draw_vb": "4b7e95d5"
+          },
+          "Bangboo_Eous001_Weapon_05": {
+            "ib": "82a4f4f3",
+            "position_vb": "461c1f8f",
+            "texcoord_vb": "c5797e25",
+            "blend_vb": "4ec5c069",
+            "draw_vb": "15d1dab0"
+          },
+          "Body": {
+            "ib": "6abc3602",
+            "position_vb": "f3b74178",
+            "texcoord_vb": "f45bf274",
+            "blend_vb": "4518ad13",
+            "draw_vb": "a04570e4",
+            "textures": {
+              "AmbientMap": "8e4e16f7",
+              "Diffuse": "41de8c4f",
+              "MaterialMap": "1369f1e7"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "a1193fb8",
+                "1103098b",
+                "d7eaafa9"
+              ],
+              "Diffuse": [
+                "3b22eb3b",
+                "0372bbd0",
+                "83a7ce5f"
+              ],
+              "MaterialMap": [
+                "592d5f9c",
+                "f37283dd",
+                "bd296f0b"
+              ]
+            }
+          },
+          "Component_01": {
+            "ib": "45d73876",
+            "position_vb": "6299bcc5",
+            "texcoord_vb": "bfc6843c",
+            "blend_vb": "d15cae4a",
+            "draw_vb": "9829025f"
+          },
+          "Component_02": {
+            "ib": "93d06bde",
+            "position_vb": "b926f861",
+            "texcoord_vb": "c1d3b369",
+            "blend_vb": "4687c74f",
+            "draw_vb": "a1d5b256"
+          },
+          "Component_03": {
+            "ib": "a8cb1047",
+            "position_vb": "61ceed08",
+            "texcoord_vb": "c36d9f70",
+            "blend_vb": "262d76d6",
+            "draw_vb": "a5e6ad9a"
+          },
+          "Ear": {
+            "ib": "ee738558",
+            "position_vb": "e724cc55",
+            "texcoord_vb": "a791410a",
+            "blend_vb": "02e12238",
+            "draw_vb": "0362ca28"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Robot"
+  },
+  {
+    "id": "sailorboo",
+    "name": "Sailorboo",
+    "aliases": [
+      "sailorboo",
+      "bangboo_sailorboo",
+      "Sailorboo Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "27c25eed",
+            "position_vb": "54859096",
+            "texcoord_vb": "c80935be",
+            "blend_vb": "10ac9d7b",
+            "draw_vb": "0dbd45ea"
+          },
+          "Body": {
+            "ib": "286f9d7f",
+            "position_vb": "ae92be1b",
+            "texcoord_vb": "df80f067",
+            "blend_vb": "c316e7b5",
+            "draw_vb": "e81a775b",
+            "textures": {
+              "AmbientMap": "896146a1",
+              "Diffuse": "afd12ded",
+              "MaterialMap": "26006860"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "57eb157d",
+                "2bf602d1",
+                "cfb9bbb1"
+              ],
+              "Diffuse": [
+                "a666ac3c",
+                "43522212",
+                "1746f6c0"
+              ],
+              "MaterialMap": [
+                "33e058a8",
+                "0b5c00a7",
+                "340ccc31"
+              ]
+            }
+          },
+          "Mask1": {
+            "ib": "16c2960f",
+            "position_vb": "981e985e",
+            "texcoord_vb": "7d80ade6",
+            "blend_vb": "cc0f7084",
+            "draw_vb": "ff068e07"
+          },
+          "Mask2": {
+            "ib": "0ae7fd98",
+            "position_vb": "97a97ab5",
+            "texcoord_vb": "160baf79",
+            "blend_vb": "b86174c0",
+            "draw_vb": "a38b9a55"
+          },
+          "Mask3": {
+            "ib": "ad474b3b",
+            "position_vb": "98f3fa1d",
+            "texcoord_vb": "60da96c4",
+            "blend_vb": "284fe069",
+            "draw_vb": "9b7e00e4"
+          },
+          "Mask4": {
+            "ib": "3176ebbe",
+            "position_vb": "a481053e",
+            "texcoord_vb": "59884e88",
+            "blend_vb": "140c2396",
+            "draw_vb": "66a9c2b5"
+          },
+          "Mask5": {
+            "ib": "9f08b79f",
+            "position_vb": "b141746e",
+            "texcoord_vb": "41ad887b",
+            "blend_vb": "883825ac",
+            "draw_vb": "00726f76"
+          },
+          "Mask6": {
+            "ib": "76f5eb3e",
+            "position_vb": "70a2e934",
+            "texcoord_vb": "f05280f2",
+            "blend_vb": "59d93b5b",
+            "draw_vb": "f18724d1"
+          },
+          "Mask7": {
+            "ib": "a6e86587",
+            "position_vb": "57917f75",
+            "texcoord_vb": "c40a5988",
+            "blend_vb": "427ee97e",
+            "draw_vb": "3d83f929"
+          },
+          "Weapon": {
+            "ib": "401cf204",
+            "position_vb": "a5ac9426",
+            "texcoord_vb": "b41428c8",
+            "blend_vb": "cec0ddc6",
+            "draw_vb": "06ae2ee9",
+            "textures": {
+              "AmbientMap": "11fb484e",
+              "Diffuse": "baee8f33",
+              "MaterialMap": "9f2662d4"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "d4442f19",
+                "1dec3352",
+                "01a7de69"
+              ],
+              "Diffuse": [
+                "b82f57d1",
+                "d0efec67",
+                "7f165ee8"
+              ],
+              "MaterialMap": [
+                "04138813",
+                "2e6d3d80",
+                "e46bf852"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Sailorboo"
+  },
+  {
+    "id": "ultraboo",
+    "name": "Ultraboo",
+    "aliases": [
+      "ultraboo",
+      "bangboo_ultraboo",
+      "Ultraboo Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "9b2b5d6c",
+            "position_vb": "c999c424",
+            "texcoord_vb": "af9cb19f",
+            "blend_vb": "5bea7920",
+            "draw_vb": "d3024397"
+          },
+          "Body_1": {
+            "ib": "a14e18a0",
+            "position_vb": "830e4e1a",
+            "texcoord_vb": "2f11ca50",
+            "blend_vb": "ed3232ca",
+            "draw_vb": "66a11386"
+          },
+          "Body_2": {
+            "ib": "0bfee78e",
+            "position_vb": "e8c5cf02",
+            "texcoord_vb": "1bbebc22",
+            "blend_vb": "6f864b76",
+            "draw_vb": "d47a315a"
+          },
+          "NPC_Static_Badge_004": {
+            "ib": "48f2151d",
+            "position_vb": "241b1abd",
+            "texcoord_vb": "5a4f1ec9",
+            "blend_vb": "9ffdd6d3",
+            "draw_vb": "7a6b558e"
+          },
+          "Weapon_1": {
+            "ib": "f4821885",
+            "position_vb": "b955f37b",
+            "texcoord_vb": "2e1e9730",
+            "blend_vb": "4d44b1b1",
+            "draw_vb": "8347603c",
+            "alt_hashes": [
+              {
+                "position_vb": "9dd36c18"
+              }
+            ]
+          },
+          "Weapon_2": {
+            "ib": "f59ecd3a",
+            "position_vb": "94aca406",
+            "texcoord_vb": "1f800726",
+            "blend_vb": "199c7ce5",
+            "draw_vb": "c0ee97be"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Ultraboo"
+  },
+  {
+    "id": "yaya",
+    "name": "YaYa",
+    "aliases": [
+      "yaya",
+      "bangboo_yaya",
+      "YaYa Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_011": {
+            "ib": "8dfe5937",
+            "position_vb": "42f7499b",
+            "texcoord_vb": "af5a090d",
+            "blend_vb": "92d77503",
+            "draw_vb": "34240426"
+          },
+          "Body_01": {
+            "ib": "0a41fe53",
+            "position_vb": "d689211f",
+            "texcoord_vb": "536a684c",
+            "blend_vb": "6c4f794a",
+            "draw_vb": "32387ca5",
+            "textures": {
+              "AmbientMap": "87bea7b6",
+              "Diffuse": "733e646e",
+              "MaterialMap": "1948fa11"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "dddb6f61",
+                "b2e30058",
+                "ccf85699"
+              ],
+              "Diffuse": [
+                "9a1aafe4",
+                "47d8bcb1",
+                "56f86c8b"
+              ],
+              "MaterialMap": [
+                "501231bf",
+                "80a90eb6",
+                "85e9effe"
+              ]
+            }
+          },
+          "Body_02": {
+            "ib": "05cca229",
+            "position_vb": "7bbad524",
+            "texcoord_vb": "e34a28d0",
+            "blend_vb": "e0481be0",
+            "draw_vb": "a6fdd252"
+          },
+          "Weapon": {
+            "ib": "7aa4f172",
+            "position_vb": "d186e634",
+            "texcoord_vb": "4519b19b",
+            "blend_vb": "8288273e",
+            "draw_vb": "f3664d5f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "YaYa"
   }
 ]
