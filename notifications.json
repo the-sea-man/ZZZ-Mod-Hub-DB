@@ -3,11 +3,11 @@
     "id": "2.3.2-release",
     "date": "2026-12-05T02:40:09Z",
     "title": "Fairy's Secret Folder 2.3.2 is out",
-    "message": "You can now block creators in Discover so their mods stay hidden. Mod Warnings also catches INI lines that crash the game, and a failed Launch tells you why.",
+    "message": "You can now block creators in Discover. Mod Warnings catches more broken mods, the mod fixer repairs more of them, installs and downloads are sturdier, and Linux and Steam Deck support arrives as an experiment.",
     "title_pt_BR": "Fairy's Secret Folder 2.3.2 chegou",
-    "message_pt_BR": "Agora dá para bloquear criadores no Descobrir e esconder os mods deles. Avisos do Mod também pega linhas de INI que travam o jogo, e um Jogar que falha diz o motivo.",
+    "message_pt_BR": "Agora dá para bloquear criadores no Descobrir. Avisos do Mod pega mais mods quebrados, o corretor conserta mais deles, instalações e downloads estão mais firmes, e o suporte a Linux e Steam Deck chega como experimento.",
     "title_zh": "Fairy's Secret Folder 2.3.2 已发布",
-    "message_zh": "现在可以在发现页屏蔽作者，隐藏他们的 Mod。Mod 警告还能找出让游戏崩溃的 INI 行，启动失败会说明原因。"
+    "message_zh": "现在可以在发现页屏蔽作者了。Mod 警告能发现更多有问题的 Mod，修复器能修好更多 Mod，安装和下载更可靠，并以实验形式支持 Linux 和 Steam Deck。"
   },
   {
     "id": "2.3.1-release",
