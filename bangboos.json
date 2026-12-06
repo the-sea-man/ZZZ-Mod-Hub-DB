@@ -1,13 +1,1695 @@
 [
   {
+    "id": "agentgulliver",
+    "name": "Agent Gulliver",
+    "aliases": [
+      "agent gulliver",
+      "bangboo_agentgulliver",
+      "Agent Gulliver Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Agent Gulliver Portrait.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "24a8828b",
+            "position_vb": "539c9daa",
+            "texcoord_vb": "91aa3d58",
+            "blend_vb": "4266a4c4",
+            "draw_vb": "0183a3a6"
+          },
+          "Body": {
+            "ib": "b5e9169c",
+            "position_vb": "5ec165ea",
+            "texcoord_vb": "31703b5a",
+            "blend_vb": "7d1cdb3b",
+            "draw_vb": "0ca0d1db",
+            "textures": {
+              "AmbientMap": "722ec67d",
+              "Diffuse": "325ab536",
+              "MaterialMap": "34c1dd98"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "18098617",
+                "668883e0",
+                "e6ecb3a1"
+              ],
+              "Diffuse": [
+                "038b1e87",
+                "1207d304",
+                "b07a8f20"
+              ],
+              "MaterialMap": [
+                "aea38a0f",
+                "eb56fd3e",
+                "361ff553"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "26ad2507",
+            "position_vb": "651ccd4a",
+            "texcoord_vb": "82ec42cd",
+            "blend_vb": "f6046614",
+            "draw_vb": "c3cbd1ec",
+            "textures": {
+              "AmbientMap": "279a3554",
+              "Diffuse": "a2ae74a1",
+              "MaterialMap": "93892ef0"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "41ccef94",
+                "594b0f26",
+                "8277ea4e"
+              ],
+              "Diffuse": [
+                "79548721",
+                "5a54a0ac",
+                "9956a28a"
+              ],
+              "MaterialMap": [
+                "f5239627",
+                "67d7520a",
+                "6d5139ca"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "63f60536",
+            "position_vb": "e63c9c96",
+            "texcoord_vb": "afa2a4c7",
+            "blend_vb": "8aaa1465",
+            "draw_vb": "320e940c"
+          },
+          "Weapon_02": {
+            "ib": "5949ed53",
+            "position_vb": "7704bfcf",
+            "texcoord_vb": "c3fe1d45",
+            "blend_vb": "7924e816",
+            "draw_vb": "c4a1fb46"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "AgentGulliver",
+    "rarity": "S"
+  },
+  {
+    "id": "amillion",
+    "name": "Amillion",
+    "aliases": [
+      "amillion",
+      "Amillion Bangboo",
+      "amillion001",
+      "bangboo_amillion001"
+    ],
+    "faction": "Cunning Hares",
+    "image_url": "images/Bangboo Amillion Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Body": {
+            "ib": "11397a81",
+            "position_vb": "7d72c361",
+            "texcoord_vb": "fbc08fde",
+            "blend_vb": "ab2360e6",
+            "draw_vb": "875df346",
+            "textures": {
+              "AmbientMap": "916bc4c1",
+              "Diffuse": "cb3ee45a",
+              "MaterialMap": "4dac21c4"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "73334a5b",
+                "3c308f34",
+                "b24329bf"
+              ],
+              "Diffuse": [
+                "c989790d",
+                "b9148c10",
+                "8b2b5a7f"
+              ],
+              "MaterialMap": [
+                "7eea16d8",
+                "2b8c0729",
+                "a8172885"
+              ]
+            }
+          },
+          "Eye": {
+            "ib": "6b61a5ee",
+            "position_vb": "77d36f13",
+            "texcoord_vb": "3b7c87ca",
+            "blend_vb": "0ef941f7",
+            "draw_vb": "9d6f441f"
+          },
+          "Weapon": {
+            "ib": "c3e14ccf",
+            "position_vb": "79355478",
+            "texcoord_vb": "84974f9b",
+            "blend_vb": "d90b9b41",
+            "draw_vb": "03a929a2",
+            "textures": {
+              "AmbientMap": "ec6575cd",
+              "Diffuse": "2bc218e5",
+              "MaterialMap": "148cc93b"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "79a99bcb",
+                "b6fab26a",
+                "de67301c"
+              ],
+              "Diffuse": [
+                "2ec5d8e7",
+                "c086731c",
+                "7a7076c1"
+              ],
+              "MaterialMap": [
+                "9441b046",
+                "fb3162d8",
+                "eaa8352c"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Amillion001",
+    "rarity": "S"
+  },
+  {
+    "id": "ariel",
+    "name": "Ariel",
+    "aliases": [
+      "ariel",
+      "Ariel Bangboo",
+      "angelboo",
+      "bangboo_angelboo",
+      "Angelboo Bangboo"
+    ],
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "76dfaf9f",
+            "position_vb": "dedc400b",
+            "texcoord_vb": "d42684ff",
+            "blend_vb": "07eae96c",
+            "draw_vb": "0302d6a6"
+          },
+          "Body": {
+            "ib": "70056bfa",
+            "position_vb": "d66b1cf0",
+            "texcoord_vb": "df023aa2",
+            "blend_vb": "fc3b1b76",
+            "draw_vb": "3ba1b830",
+            "textures": {
+              "AmbientMap": "25ef7a9e",
+              "Diffuse": "8a33e58e",
+              "MaterialMap": "907a6d26"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "351e400a",
+                "cffdfa5d",
+                "1fbe2418"
+              ],
+              "Diffuse": [
+                "825d6dbe",
+                "d1fb6e8a",
+                "f6f34e35"
+              ],
+              "MaterialMap": [
+                "8d2d9f8c",
+                "aa23cb90",
+                "e1b6a57d"
+              ]
+            }
+          },
+          "FX": {
+            "ib": "c56450f8",
+            "position_vb": "9b92005d",
+            "texcoord_vb": "795e7968",
+            "blend_vb": "584b504b",
+            "draw_vb": "1eeb3d05"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "image_url": "images/Bangboo Ariel Portrait.webp",
+    "name_pt": "Angelboo",
+    "rarity": "S"
+  },
+  {
+    "id": "avocaboo",
+    "name": "Avocaboo",
+    "aliases": [
+      "avocaboo",
+      "Avocaboo Bangboo",
+      "bangboo_avocaboo"
+    ],
+    "faction": "Support",
+    "image_url": "images/Bangboo Avocaboo Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "bb231b90",
+            "texcoord_vb": "82f231f0",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
+          "Body": {
+            "ib": "5b602f3b",
+            "position_vb": "eecde6ec",
+            "texcoord_vb": "b86a9738",
+            "blend_vb": "c695486c",
+            "draw_vb": "38e7e949",
+            "textures": {
+              "AmbientMap": "1f8bd622",
+              "Diffuse": "d2c6a790",
+              "MaterialMap": "14a8f4c3"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "8eb67149",
+                "f2d55e6f",
+                "da3d72d5"
+              ],
+              "Diffuse": [
+                "40eaf40c",
+                "42dc9514",
+                "8a86fe9d"
+              ],
+              "MaterialMap": [
+                "118c013e",
+                "f999ca75",
+                "0ec69b3f"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "510d675d",
+            "position_vb": "c0f53a6a",
+            "texcoord_vb": "02f5de76",
+            "blend_vb": "475e1c27",
+            "draw_vb": "23bc6826",
+            "textures": {
+              "AmbientMap": "84e019c1",
+              "Diffuse": "bc8ae4cd",
+              "MaterialMap": "891eaabe"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "e52f61d2",
+                "f22e2e2c",
+                "e7dfa00e"
+              ],
+              "Diffuse": [
+                "d911deb8",
+                "f38252b2",
+                "b3f7938e"
+              ],
+              "MaterialMap": [
+                "be0bf579",
+                "aeac4f07",
+                "df644013"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Avocaboo",
+    "rarity": "A"
+  },
+  {
+    "id": "baddieboo",
+    "name": "Baddieboo",
+    "aliases": [
+      "baddieboo",
+      "BaddieBoo Bangboo",
+      "bangboo_baddieboo"
+    ],
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_002": {
+            "ib": "77e5b362",
+            "position_vb": "2f176355",
+            "texcoord_vb": "dd1212e2",
+            "blend_vb": "c71f45cb",
+            "draw_vb": "e84f88d9"
+          },
+          "Body": {
+            "ib": "6d090a10",
+            "position_vb": "8f03b02c",
+            "texcoord_vb": "c901da99",
+            "blend_vb": "758a63a6",
+            "draw_vb": "527dda57",
+            "textures": {
+              "AmbientMap": "28293681",
+              "Diffuse": "fb4de426",
+              "MaterialMap": "2ecd0f57"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "5645e9fe",
+                "4f079dbd",
+                "aff47233"
+              ],
+              "Diffuse": [
+                "0106a7b6",
+                "625fd32f",
+                "fd60425d"
+              ],
+              "MaterialMap": [
+                "ba349b68",
+                "b4da4f87",
+                "0c4dbd1b"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "9b3078ff",
+            "position_vb": "01e208e8",
+            "texcoord_vb": "8242d03a",
+            "blend_vb": "81f58050",
+            "draw_vb": "9bc14169"
+          },
+          "Weapon_02": {
+            "ib": "230486e7",
+            "position_vb": "a129fe39",
+            "texcoord_vb": "e1842872",
+            "blend_vb": "bd4debdd",
+            "draw_vb": "fca75d09"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Baddieboo",
+    "image_url": "images/Bangboo Baddieboo Portrait.webp",
+    "rarity": "A"
+  },
+  {
+    "id": "bagboo",
+    "name": "Bagboo",
+    "aliases": [
+      "bagboo",
+      "Bagboo Bangboo",
+      "bangboo_bagboo"
+    ],
+    "faction": "Attack",
+    "image_url": "images/Bangboo Bagboo Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "24a8828b",
+            "position_vb": "539c9daa",
+            "texcoord_vb": "03b0772e",
+            "blend_vb": "4266a4c4",
+            "draw_vb": "0183a3a6"
+          },
+          "Body": {
+            "ib": "cff75c13",
+            "position_vb": "b56f3d72",
+            "texcoord_vb": "5c3d2193",
+            "blend_vb": "4dc36450",
+            "draw_vb": "bdfd9b62",
+            "textures": {
+              "AmbientMap": "f9d7464e",
+              "Diffuse": "43fff68e",
+              "MaterialMap": "37c08bb8"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "4565a3b2",
+                "e032a1e9",
+                "2abc6a2a"
+              ],
+              "Diffuse": [
+                "eefad2a8",
+                "803147a5",
+                "70bcdbc1"
+              ],
+              "MaterialMap": [
+                "952037e5",
+                "267064a2",
+                "524bd79b"
+              ]
+            }
+          },
+          "Weapon1": {
+            "ib": "58ee0b9b",
+            "position_vb": "b327fa9f",
+            "texcoord_vb": "713ede87",
+            "blend_vb": "b2c4ed98",
+            "draw_vb": "f7effe55",
+            "alt_hashes": [
+              {
+                "position_vb": "d3912fb5",
+                "texcoord_vb": "f57e27c9"
+              }
+            ]
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Bagboo",
+    "rarity": "A"
+  },
+  {
+    "id": "bangvolver",
+    "name": "Bangvolver",
+    "aliases": [
+      "bangvolver",
+      "Bangvolver Bangboo",
+      "bangboo_bangvolver"
+    ],
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "b55e5468",
+            "position_vb": "cfabfe0c",
+            "texcoord_vb": "e4603c3b",
+            "blend_vb": "100fbf73",
+            "draw_vb": "0a877d89"
+          },
+          "Body": {
+            "ib": "4fc10edc",
+            "position_vb": "60c3c800",
+            "texcoord_vb": "4cffee10",
+            "blend_vb": "7f4f2a6c",
+            "draw_vb": "73397291",
+            "textures": {
+              "AmbientMap": "1e2111aa",
+              "Diffuse": "361d6b3b",
+              "MaterialMap": "ca8b2b0c"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "b647c155",
+                "7030c850",
+                "9b4377ba"
+              ],
+              "Diffuse": [
+                "178c6aab",
+                "0893802d",
+                "dbff77b9"
+              ],
+              "MaterialMap": [
+                "a4434878",
+                "fde62ce4",
+                "ec664fa1"
+              ]
+            }
+          },
+          "Rose": {
+            "ib": "ba9a6b5b",
+            "position_vb": "e6217465",
+            "texcoord_vb": "695cf6b6",
+            "blend_vb": "b05aceb0",
+            "draw_vb": "e102cbd9"
+          },
+          "Weapon_01": {
+            "ib": "4389f60f",
+            "position_vb": "d363cac1",
+            "texcoord_vb": "4a590802",
+            "blend_vb": "6c7c8f8d",
+            "draw_vb": "e055c475"
+          },
+          "Weapon_02": {
+            "ib": "dcfc9063",
+            "position_vb": "25e92a3d",
+            "texcoord_vb": "071c3f59",
+            "blend_vb": "3b2d89e0",
+            "draw_vb": "cd444ce7"
+          },
+          "Weapon_03": {
+            "ib": "7dd86fc9",
+            "position_vb": "6df86484",
+            "texcoord_vb": "60e285af",
+            "blend_vb": "16060a52",
+            "draw_vb": "8db48e03"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Bangvolver",
+    "image_url": "images/Bangboo Bangvolver Portrait.webp",
+    "rarity": "S"
+  },
+  {
+    "id": "battleboo",
+    "name": "Mercury",
+    "aliases": [
+      "battleboo",
+      "bangboo_battleboo",
+      "Battleboo Bangboo",
+      "mercury",
+      "Mercury Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Mercury Portrait.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "c06808d8",
+            "position_vb": "4864ca4d",
+            "texcoord_vb": "c44c9c7d",
+            "blend_vb": "40385d44",
+            "draw_vb": "beb6f663"
+          },
+          "Body": {
+            "ib": "59f31ce8",
+            "position_vb": "00d72f58",
+            "texcoord_vb": "0015cc48",
+            "blend_vb": "fbacff8f",
+            "draw_vb": "2dfb1d02",
+            "textures": {
+              "AmbientMap": "0ea4eb2c",
+              "Diffuse": "9d3ab14b",
+              "MaterialMap": "aab539ba"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "c027e814",
+                "aeecead2",
+                "c44727ca"
+              ],
+              "Diffuse": [
+                "30f72b70",
+                "5555b876",
+                "9125bd4e"
+              ],
+              "MaterialMap": [
+                "c2b5519c",
+                "9cf19787",
+                "a690f114"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "9a30d08b",
+            "position_vb": "de0ef5af",
+            "texcoord_vb": "a91423df",
+            "blend_vb": "2c03dd9b",
+            "draw_vb": "fdc5b1a9"
+          },
+          "Weapon_02": {
+            "ib": "139e3a0a",
+            "position_vb": "c521671b",
+            "texcoord_vb": "d321713d",
+            "blend_vb": "d553c908",
+            "draw_vb": "f76b6b09"
+          },
+          "Weapon_03": {
+            "ib": "819f8640",
+            "position_vb": "fa7ffafd",
+            "texcoord_vb": "b6e43c6e",
+            "blend_vb": "62d30084",
+            "draw_vb": "a9c4246c"
+          },
+          "Weapon_04": {
+            "ib": "feaca8b3",
+            "position_vb": "9041abb8",
+            "texcoord_vb": "a56d372f",
+            "blend_vb": "ed42f067",
+            "draw_vb": "79702a46"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Battleboo",
+    "rarity": "S"
+  },
+  {
+    "id": "belion",
+    "name": "Belion",
+    "aliases": [
+      "belion",
+      "bangboo_belion",
+      "Belion Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Belion Portrait.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "c06808d8",
+            "position_vb": "7858f7e1",
+            "texcoord_vb": "f9ac6c6a",
+            "blend_vb": "40385d44",
+            "draw_vb": "beb6f663"
+          },
+          "Body": {
+            "ib": "a5389d67",
+            "position_vb": "3d3abb7c",
+            "texcoord_vb": "81e15191",
+            "blend_vb": "68f39251",
+            "draw_vb": "ebbba455",
+            "textures": {
+              "AmbientMap": "14283f4d",
+              "Diffuse": "0d6c5f61",
+              "MaterialMap": "57671118"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "4276e2c9",
+                "89f73d91",
+                "b62c1168"
+              ],
+              "Diffuse": [
+                "0ada1bcf",
+                "e1105452",
+                "414c4c9c"
+              ],
+              "MaterialMap": [
+                "a6a31ce3",
+                "470d5d1c",
+                "f515809e"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "f073a326",
+            "position_vb": "9f7b24eb",
+            "texcoord_vb": "0ca087b2",
+            "blend_vb": "d8a5ff2c",
+            "draw_vb": "9354420f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Belion",
+    "rarity": "S"
+  },
+  {
+    "id": "biggestfan",
+    "name": "Biggest Fan",
+    "aliases": [
+      "biggest fan",
+      "bangboo_biggestfan",
+      "Biggest Fan Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Biggest Fan Portrait.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "bb231b90",
+            "texcoord_vb": "b8de8720",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
+          "Body": {
+            "ib": "680922e9",
+            "position_vb": "18aaa433",
+            "texcoord_vb": "2da22cd0",
+            "blend_vb": "2b69ad8f",
+            "draw_vb": "8ddaa550",
+            "textures": {
+              "AmbientMap": "f892b581",
+              "Diffuse": "94e0b3b8",
+              "MaterialMap": "a9278d63"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "f434472d",
+                "770e77dc",
+                "eb2afa68"
+              ],
+              "Diffuse": [
+                "0e7c82c2",
+                "e5ee2794",
+                "aa509564"
+              ],
+              "MaterialMap": [
+                "6970af3c",
+                "25633f20",
+                "e80f1bdf"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "ba84292b",
+            "position_vb": "a99e0787",
+            "texcoord_vb": "732a03d9",
+            "blend_vb": "fd377c33",
+            "draw_vb": "22542607",
+            "textures": {
+              "AmbientMap": "640d0e30",
+              "Diffuse": "e02be4fc",
+              "MaterialMap": "c63065a0"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "a478f0f0",
+                "1fbce1d2",
+                "f496d510"
+              ],
+              "Diffuse": [
+                "d36abd14",
+                "0a618275",
+                "81f0182c"
+              ],
+              "MaterialMap": [
+                "4ceb2082",
+                "87bad648",
+                "f9ec9b3e"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "BiggestFan",
+    "rarity": "S"
+  },
+  {
+    "id": "bildnboolok",
+    "name": "Bild N. Boolok",
+    "aliases": [
+      "bild n. boolok",
+      "bangboo_bildnboolok",
+      "Bild N. Boolok Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Bild N. Boolok Portrait.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "c06808d8",
+            "position_vb": "9828a18d",
+            "texcoord_vb": "0abd1c38",
+            "blend_vb": "40385d44",
+            "draw_vb": "beb6f663"
+          },
+          "Body": {
+            "ib": "37fd35fd",
+            "position_vb": "5c41c498",
+            "texcoord_vb": "e0ad1bc3",
+            "blend_vb": "a23c8a14",
+            "draw_vb": "af8b4583"
+          },
+          "Weapon_1": {
+            "ib": "de054a8f",
+            "position_vb": "4c0bc5ef",
+            "texcoord_vb": "9a322197",
+            "blend_vb": "5a6fa373",
+            "draw_vb": "149abaa6"
+          },
+          "Weapon_2": {
+            "ib": "6add6eea",
+            "position_vb": "74fa5827",
+            "texcoord_vb": "354368fd",
+            "blend_vb": "6b93f10e",
+            "draw_vb": "dc722591"
+          },
+          "Weapon_3": {
+            "ib": "0e3a0033",
+            "position_vb": "2cc474e2",
+            "texcoord_vb": "bd8d59bc",
+            "blend_vb": "697f21f0",
+            "draw_vb": "c0ee97be"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "BildNBoolok",
+    "rarity": "A"
+  },
+  {
+    "id": "birkblick",
+    "name": "Birkblick",
+    "aliases": [
+      "birkblick",
+      "bangboo_birkblick",
+      "Birkblick Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Birkblick Portrait.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "16f55ced",
+            "position_vb": "aa3420e5",
+            "texcoord_vb": "c461b3d3",
+            "blend_vb": "eafdf892",
+            "draw_vb": "12be1d51"
+          },
+          "Body": {
+            "ib": "bf87baf8",
+            "position_vb": "49f1c78f",
+            "texcoord_vb": "2761b274",
+            "blend_vb": "9e9d3e2f",
+            "draw_vb": "56fa5e80",
+            "textures": {
+              "AmbientMap": "2b6165b7",
+              "Diffuse": "1a77ca12",
+              "MaterialMap": "9f8971e5"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "440e56a4",
+                "bd0f69b0",
+                "56fda824"
+              ],
+              "Diffuse": [
+                "19b9d71a",
+                "795435d1",
+                "64df7355"
+              ],
+              "MaterialMap": [
+                "35acade9",
+                "d1cc637e",
+                "d1f73f87"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "05ae03e7",
+            "position_vb": "a7a97742",
+            "texcoord_vb": "c5c6b789",
+            "blend_vb": "00bd29f6",
+            "draw_vb": "986ea5ba",
+            "textures": {
+              "AmbientMap": "5254b683",
+              "Diffuse": "1852c7b8",
+              "MaterialMap": "ef30f0b3"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "f42e1900",
+                "2be05437",
+                "55be55e4"
+              ],
+              "Diffuse": [
+                "e86a0e0d",
+                "b29612dc",
+                "4c99dea4"
+              ],
+              "MaterialMap": [
+                "a3472c38",
+                "33b40458",
+                "41eeecd5"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Birkblick",
+    "rarity": "S"
+  },
+  {
+    "id": "boollseye",
+    "name": "Boollseye",
+    "aliases": [
+      "boollseye",
+      "Boollseye Bangboo",
+      "bangboo_boollseye"
+    ],
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Body": {
+            "ib": "cf979e17",
+            "position_vb": "ae46c9d3",
+            "texcoord_vb": "b764fbdb",
+            "blend_vb": "ac6d94b0",
+            "draw_vb": "1a753b23",
+            "textures": {
+              "AmbientMap": "734314a8",
+              "Diffuse": "32c5b466",
+              "MaterialMap": "ec226ffc"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "bd12f0d4",
+                "46115163",
+                "3052030b"
+              ],
+              "Diffuse": [
+                "a9ee0904",
+                "8f005382",
+                "8d83dba5"
+              ],
+              "MaterialMap": [
+                "611528c6",
+                "0a962cf2",
+                "73810847"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "33bb9d0f",
+            "position_vb": "7cdd972d",
+            "texcoord_vb": "9a766e79",
+            "blend_vb": "53a91263",
+            "draw_vb": "cb351492"
+          },
+          "Weapon_02": {
+            "ib": "5b197182",
+            "position_vb": "30e9b89c",
+            "texcoord_vb": "a78e667b",
+            "blend_vb": "ba348397",
+            "draw_vb": "d3aab736"
+          },
+          "Weapon_03": {
+            "ib": "69f180e5",
+            "position_vb": "17455de3",
+            "texcoord_vb": "00aca928",
+            "blend_vb": "d623cbf7",
+            "draw_vb": "8524602e"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Boollseye",
+    "image_url": "images/Bangboo Boollseye Portrait.webp",
+    "rarity": "A"
+  },
+  {
+    "id": "booparazzi",
+    "name": "Snap",
+    "aliases": [
+      "booparazzi",
+      "bangboo_booparazzi",
+      "Booparazzi Bangboo",
+      "snap",
+      "Snap Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Snap Portrait.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "b55e5468",
+            "position_vb": "cfabfe0c",
+            "texcoord_vb": "9ca0ea40",
+            "blend_vb": "100fbf73",
+            "draw_vb": "0a877d89"
+          },
+          "Body": {
+            "ib": "1a7b42df",
+            "position_vb": "9e45d165",
+            "texcoord_vb": "ef31c6bc",
+            "blend_vb": "8b92f06a",
+            "draw_vb": "4eef5fa5",
+            "textures": {
+              "AmbientMap": "32c7e4f7",
+              "Diffuse": "f66fa769",
+              "MaterialMap": "22de4439"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "6f83cfb7",
+                "f5085e9e",
+                "d0a1bf32"
+              ],
+              "Diffuse": [
+                "59c33e95",
+                "fc5dffe5",
+                "ad048f59"
+              ],
+              "MaterialMap": [
+                "7bba1203",
+                "87aa9e92",
+                "d95deff3"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "d48f54d9",
+            "position_vb": "09a05de5",
+            "texcoord_vb": "8115f789",
+            "blend_vb": "dc45d9a2",
+            "draw_vb": "f8861aa2"
+          },
+          "Weapon_02": {
+            "ib": "346ac2b9",
+            "position_vb": "d58a1fc9",
+            "texcoord_vb": "3236f7a5",
+            "blend_vb": "df5ef1d8",
+            "draw_vb": "4fc91f45"
+          },
+          "Weapon_03": {
+            "ib": "d6832911",
+            "position_vb": "daa6b741",
+            "texcoord_vb": "062bbb26",
+            "blend_vb": "2cbda100",
+            "draw_vb": "3d3955ef"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Booparazzi",
+    "rarity": "S"
+  },
+  {
+    "id": "booressure",
+    "name": "Booressure",
+    "aliases": [
+      "booressure",
+      "Booressure Bangboo",
+      "bangboo_booressure"
+    ],
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "fc3110ba",
+            "position_vb": "24b700e2",
+            "texcoord_vb": "b5a10491",
+            "blend_vb": "a72129b5",
+            "draw_vb": "31a170df"
+          },
+          "Body": {
+            "ib": "6341a662",
+            "position_vb": "a878c25a",
+            "texcoord_vb": "053a4bb9",
+            "blend_vb": "f466c23f",
+            "draw_vb": "6054deaf",
+            "textures": {
+              "AmbientMap": "d670f248",
+              "Diffuse": "895deb84",
+              "MaterialMap": "3cb1d386"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "b2dfb89c",
+                "0ac2cb3f",
+                "45d072ee"
+              ],
+              "Diffuse": [
+                "c9e81a2f",
+                "19a24fc0",
+                "9b0ccea0"
+              ],
+              "MaterialMap": [
+                "4ec7dbbd",
+                "0ea8052c",
+                "5b57ca0e"
+              ]
+            }
+          },
+          "Bubble": {
+            "ib": "56afd047",
+            "position_vb": "467472ad",
+            "texcoord_vb": "bae10fe0",
+            "blend_vb": "ab6d5f5e",
+            "draw_vb": "4ababa09"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Booressure",
+    "image_url": "images/Bangboo Booressure Portrait.webp",
+    "rarity": "A"
+  },
+  {
+    "id": "brawlerboo",
+    "name": "Brawlerboo",
+    "aliases": [
+      "brawlerboo",
+      "bangboo_brawlerboo",
+      "Brawlerboo Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Brawlerboo Portrait.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "b55e5468",
+            "position_vb": "cfabfe0c",
+            "texcoord_vb": "3f7d847d",
+            "blend_vb": "100fbf73",
+            "draw_vb": "0a877d89"
+          },
+          "Body": {
+            "ib": "506cfea7",
+            "position_vb": "ecd8dd71",
+            "texcoord_vb": "33182760",
+            "blend_vb": "218ba30a",
+            "draw_vb": "0969d851",
+            "textures": {
+              "AmbientMap": "790b2a37",
+              "Diffuse": "8bbdea43",
+              "MaterialMap": "d23685f4"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "c6994227",
+                "1ecf7b79",
+                "1b62f9bc"
+              ],
+              "Diffuse": [
+                "c962d6f1",
+                "5939ccce",
+                "635a2931"
+              ],
+              "MaterialMap": [
+                "86fc44d6",
+                "54e5a3e5",
+                "d64ef224"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Brawlerboo",
+    "rarity": "A"
+  },
+  {
+    "id": "butler",
+    "name": "Butler",
+    "aliases": [
+      "butler",
+      "Butler Bangboo",
+      "bangboo_butler"
+    ],
+    "faction": "Victoria Housekeeping Co.",
+    "image_url": "images/Bangboo Butler Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "1993bc80",
+            "texcoord_vb": "aaa50e1c",
+            "blend_vb": "cf23a922",
+            "draw_vb": "5df3bcd7"
+          },
+          "Body": {
+            "ib": "9c5af465",
+            "position_vb": "39239aba",
+            "texcoord_vb": "2105499d",
+            "blend_vb": "42a9733b",
+            "draw_vb": "b6d818c8",
+            "textures": {
+              "AmbientMap": "e1424bff",
+              "Diffuse": "8ddb31ec",
+              "MaterialMap": "fd75ba49"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "fcd3742a",
+                "ac87a3a0",
+                "a6198664"
+              ],
+              "Diffuse": [
+                "4b3958dd",
+                "ec7f24b3",
+                "6491d2dc"
+              ],
+              "MaterialMap": [
+                "59dfd043",
+                "a5dd3705",
+                "a7b240c3"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "99e4bc4a",
+            "position_vb": "89cbb3d8",
+            "texcoord_vb": "e8f5a533",
+            "blend_vb": "7693d682",
+            "draw_vb": "aa3008e0"
+          },
+          "Weapon_02": {
+            "ib": "004a3eb0",
+            "position_vb": "580e149b",
+            "texcoord_vb": "f25bc70e",
+            "blend_vb": "7aa6614a",
+            "draw_vb": "24c1f7a0"
+          },
+          "Weapon_03": {
+            "ib": "b5e7a6ff",
+            "position_vb": "8c095b6e",
+            "texcoord_vb": "6e1e6750",
+            "blend_vb": "338c4606",
+            "draw_vb": "010736fa"
+          },
+          "Weapon_04": {
+            "ib": "cdab06bf",
+            "position_vb": "8ace68b6",
+            "texcoord_vb": "8d87aa7c",
+            "blend_vb": "72814c13",
+            "draw_vb": "333c6a65"
+          },
+          "Weapon_05": {
+            "ib": "36fcbc22",
+            "position_vb": "18748f82",
+            "texcoord_vb": "270ddc34",
+            "blend_vb": "a5388dc8",
+            "draw_vb": "b29fa503"
+          },
+          "Weapon_06": {
+            "ib": "10c819ad",
+            "position_vb": "cff7cf13",
+            "texcoord_vb": "7b77b8fc",
+            "blend_vb": "9c65d59f",
+            "draw_vb": "7be6ea6a"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Butler",
+    "rarity": "S"
+  },
+  {
+    "id": "charley",
+    "name": "Charley",
+    "aliases": [
+      "charley",
+      "bangboo_charley",
+      "Charley Bangboo"
+    ],
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Charley Portrait.webp",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "9b96750f",
+            "position_vb": "37edb25a",
+            "texcoord_vb": "a18e42fa",
+            "blend_vb": "e5ffb68d",
+            "draw_vb": "db462a2f"
+          },
+          "Bangboo_Eyes_001_2": {
+            "ib": "11036ef7",
+            "position_vb": "90cb0783",
+            "texcoord_vb": "ebe44ace",
+            "blend_vb": "ba6de1cc",
+            "draw_vb": "c784bd14"
+          },
+          "Body": {
+            "ib": "ebdf4159",
+            "position_vb": "9ff19180",
+            "texcoord_vb": "b82a0359",
+            "blend_vb": "48eb1bd9",
+            "draw_vb": "524dd410",
+            "textures": {
+              "AmbientMap": "6429bf13",
+              "Diffuse": "43842ee2",
+              "MaterialMap": "76e78837"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "96b68c0b",
+                "327056c4",
+                "4e900e21"
+              ],
+              "Diffuse": [
+                "ad93a562",
+                "a26defb0",
+                "6f287142"
+              ],
+              "MaterialMap": [
+                "51a7d91b",
+                "3984c669",
+                "48ee7a24"
+              ]
+            }
+          },
+          "Weapon_1": {
+            "ib": "3bb912ed",
+            "position_vb": "ceed8003",
+            "texcoord_vb": "beb96745",
+            "blend_vb": "7cc82dd4",
+            "draw_vb": "c607352d"
+          },
+          "Weapon_2": {
+            "ib": "0432a773",
+            "position_vb": "260c0fcb",
+            "texcoord_vb": "335ea3e0",
+            "blend_vb": "0489b2b5",
+            "draw_vb": "381138fc"
+          },
+          "Weapon_3": {
+            "ib": "ec896a28",
+            "position_vb": "6f39c85c",
+            "texcoord_vb": "825d2951",
+            "blend_vb": "30b47cd6",
+            "draw_vb": "4d61e6f3"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Charley"
+  },
+  {
+    "id": "cryboo",
+    "name": "Cryboo",
+    "aliases": [
+      "cryboo",
+      "Cryboo Bangboo",
+      "bangboo_cryboo"
+    ],
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "3e733899",
+            "texcoord_vb": "c774fc7b",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
+          "Body": {
+            "ib": "e694548a",
+            "position_vb": "8084c930",
+            "texcoord_vb": "4515e0d3",
+            "blend_vb": "fb5794f7",
+            "draw_vb": "e496ece2",
+            "textures": {
+              "AmbientMap": "c12e6de5",
+              "Diffuse": "72cfa619",
+              "MaterialMap": "4d6fc832"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "6ae6aa84",
+                "a9bee07c",
+                "53bc5730"
+              ],
+              "Diffuse": [
+                "c18bc5f1",
+                "a83e1145",
+                "032e1790"
+              ],
+              "MaterialMap": [
+                "f456219e",
+                "31934c29",
+                "8cb67b09"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "02300058",
+            "position_vb": "3fdab1c0",
+            "texcoord_vb": "8ad208a4",
+            "blend_vb": "f18c0fe3",
+            "draw_vb": "54aca7b0",
+            "textures": {
+              "AmbientMap": "a500166c",
+              "Diffuse": "c612ca78",
+              "MaterialMap": "aa0d3953"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "65756396",
+                "51251eb5",
+                "bd9bacff"
+              ],
+              "Diffuse": [
+                "2a498e83",
+                "20e39348",
+                "9f989f82"
+              ],
+              "MaterialMap": [
+                "3a2a8cc2",
+                "23a4dc0e",
+                "54ec227a"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Cryboo",
+    "image_url": "images/Bangboo Cryboo Portrait.webp",
+    "rarity": "A"
+  },
+  {
+    "id": "devilboo",
+    "name": "Devilboo",
+    "aliases": [
+      "devilboo",
+      "Devilboo Bangboo",
+      "bangboo_devilboo"
+    ],
+    "faction": "Ether",
+    "image_url": "images/Bangboo Devilboo Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "24a8828b",
+            "position_vb": "a2a47051",
+            "texcoord_vb": "894eae1f",
+            "blend_vb": "4266a4c4",
+            "draw_vb": "0183a3a6"
+          },
+          "Body": {
+            "ib": "d773d205",
+            "position_vb": "63af8385",
+            "texcoord_vb": "eb1dc2e6",
+            "blend_vb": "52941ae0",
+            "draw_vb": "d704bf57",
+            "textures": {
+              "AmbientMap": "6d254469",
+              "Diffuse": "b09e886d",
+              "MaterialMap": "30e96c61"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "12eed882",
+                "8ce9981d",
+                "dd3a6186"
+              ],
+              "Diffuse": [
+                "3bbdce09",
+                "2f7113ed",
+                "3de22dc8"
+              ],
+              "MaterialMap": [
+                "a830e935",
+                "798dd0c3",
+                "bd062b95"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Devilboo",
+    "rarity": "A"
+  },
+  {
+    "id": "electroboo",
+    "name": "Electroboo",
+    "aliases": [
+      "electroboo",
+      "Electroboo Bangboo",
+      "bangboo_electroboo"
+    ],
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Body": {
+            "ib": "2e52372e",
+            "position_vb": "66a2bfad",
+            "texcoord_vb": "9abbc4d8",
+            "blend_vb": "f8e6d63b",
+            "draw_vb": "4c6e2aa5"
+          },
+          "Ears": {
+            "ib": "2df24e11",
+            "position_vb": "061fa22f",
+            "texcoord_vb": "785cd687",
+            "blend_vb": "9c9769d8",
+            "draw_vb": "9c68597a"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Electroboo",
+    "image_url": "images/Bangboo Electroboo Portrait.webp",
+    "rarity": "A"
+  },
+  {
     "id": "eous",
     "name": "Eous",
     "aliases": [
       "eous",
-      "Eous Bangboo"
+      "Eous Bangboo",
+      "eous001",
+      "bangboo_eous001"
     ],
     "faction": "Phaethon",
-    "image_url": "images/Eous Portrait.png",
+    "image_url": "images/Bangboo Eous Portrait.webp",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -180,108 +1862,19 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Eous001"
+    "name_pt": "Eous001",
+    "rarity": "A"
   },
   {
-    "id": "amillion",
-    "name": "Amillion",
+    "id": "excaliboo",
+    "name": "Excaliboo",
     "aliases": [
-      "amillion",
-      "Amillion Bangboo"
+      "excaliboo",
+      "bangboo_excaliboo",
+      "Excaliboo Bangboo"
     ],
-    "faction": "Cunning Hares",
-    "image_url": "images/Amillion Portrait.png",
-    "release_date": "2024-07-04",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Body": {
-            "ib": "11397a81",
-            "position_vb": "7d72c361",
-            "texcoord_vb": "fbc08fde",
-            "blend_vb": "ab2360e6",
-            "draw_vb": "875df346",
-            "textures": {
-              "AmbientMap": "916bc4c1",
-              "Diffuse": "cb3ee45a",
-              "MaterialMap": "4dac21c4"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "73334a5b",
-                "3c308f34",
-                "b24329bf"
-              ],
-              "Diffuse": [
-                "c989790d",
-                "b9148c10",
-                "8b2b5a7f"
-              ],
-              "MaterialMap": [
-                "7eea16d8",
-                "2b8c0729",
-                "a8172885"
-              ]
-            }
-          },
-          "Eye": {
-            "ib": "6b61a5ee",
-            "position_vb": "77d36f13",
-            "texcoord_vb": "3b7c87ca",
-            "blend_vb": "0ef941f7",
-            "draw_vb": "9d6f441f"
-          },
-          "Weapon": {
-            "ib": "c3e14ccf",
-            "position_vb": "79355478",
-            "texcoord_vb": "84974f9b",
-            "blend_vb": "d90b9b41",
-            "draw_vb": "03a929a2",
-            "textures": {
-              "AmbientMap": "ec6575cd",
-              "Diffuse": "2bc218e5",
-              "MaterialMap": "148cc93b"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "79a99bcb",
-                "b6fab26a",
-                "de67301c"
-              ],
-              "Diffuse": [
-                "2ec5d8e7",
-                "c086731c",
-                "7a7076c1"
-              ],
-              "MaterialMap": [
-                "9441b046",
-                "fb3162d8",
-                "eaa8352c"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Amillion001"
-  },
-  {
-    "id": "sharkboo",
-    "name": "Sharkboo",
-    "aliases": [
-      "sharkboo",
-      "Sharkboo Bangboo"
-    ],
-    "faction": "Victoria Housekeeping Co.",
-    "image_url": "images/Sharkboo Portrait.png",
-    "release_date": "2024-07-04",
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Excaliboo Portrait.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -292,872 +1885,72 @@
         ],
         "components": {
           "Bangboo_Eyes_001": {
-            "ib": "ff08213d",
-            "position_vb": "3e733899",
-            "texcoord_vb": "ba92fca0",
-            "blend_vb": "348ca508",
-            "draw_vb": "5df3bcd7"
-          },
-          "Body": {
-            "ib": "f502a761",
-            "position_vb": "3096414e",
-            "texcoord_vb": "9cc1b9bf",
-            "blend_vb": "330b1bdd",
-            "draw_vb": "0c42bee7",
-            "textures": {
-              "AmbientMap": "a88da90c",
-              "Diffuse": "56424e5a",
-              "MaterialMap": "e2b72e91"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "93deca74",
-                "11868005",
-                "a94202ea"
-              ],
-              "Diffuse": [
-                "0ea9fb94",
-                "b2981a46",
-                "278c58dc"
-              ],
-              "MaterialMap": [
-                "d6ffcf09",
-                "5022d653",
-                "7412abcc"
-              ]
-            }
-          },
-          "Weapon_01": {
-            "ib": "a29d0cef",
-            "position_vb": "cdd06b3f",
-            "texcoord_vb": "2a1d0d5a",
-            "blend_vb": "0f704b70",
-            "draw_vb": "01572433"
-          },
-          "Weapon_02": {
-            "ib": "657a8858",
-            "position_vb": "3cded529",
-            "texcoord_vb": "abe37e18",
-            "blend_vb": "19eba4e6",
-            "draw_vb": "530e6535"
-          },
-          "Weapon_03": {
-            "ib": "9c7e7d1b",
-            "position_vb": "42ae40a9",
-            "texcoord_vb": "a7e0630e",
-            "blend_vb": "33367bf5",
-            "draw_vb": "bc6791aa"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Sharkboo"
-  },
-  {
-    "id": "butler",
-    "name": "Butler",
-    "aliases": [
-      "butler",
-      "Butler Bangboo"
-    ],
-    "faction": "Victoria Housekeeping Co.",
-    "image_url": "images/Butler Portrait.png",
-    "release_date": "2024-07-04",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "ff08213d",
-            "position_vb": "1993bc80",
-            "texcoord_vb": "aaa50e1c",
-            "blend_vb": "cf23a922",
-            "draw_vb": "5df3bcd7"
-          },
-          "Body": {
-            "ib": "9c5af465",
-            "position_vb": "39239aba",
-            "texcoord_vb": "2105499d",
-            "blend_vb": "42a9733b",
-            "draw_vb": "b6d818c8",
-            "textures": {
-              "AmbientMap": "e1424bff",
-              "Diffuse": "8ddb31ec",
-              "MaterialMap": "fd75ba49"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "fcd3742a",
-                "ac87a3a0",
-                "a6198664"
-              ],
-              "Diffuse": [
-                "4b3958dd",
-                "ec7f24b3",
-                "6491d2dc"
-              ],
-              "MaterialMap": [
-                "59dfd043",
-                "a5dd3705",
-                "a7b240c3"
-              ]
-            }
-          },
-          "Weapon_01": {
-            "ib": "99e4bc4a",
-            "position_vb": "89cbb3d8",
-            "texcoord_vb": "e8f5a533",
-            "blend_vb": "7693d682",
-            "draw_vb": "aa3008e0"
-          },
-          "Weapon_02": {
-            "ib": "004a3eb0",
-            "position_vb": "580e149b",
-            "texcoord_vb": "f25bc70e",
-            "blend_vb": "7aa6614a",
-            "draw_vb": "24c1f7a0"
-          },
-          "Weapon_03": {
-            "ib": "b5e7a6ff",
-            "position_vb": "8c095b6e",
-            "texcoord_vb": "6e1e6750",
-            "blend_vb": "338c4606",
-            "draw_vb": "010736fa"
-          },
-          "Weapon_04": {
-            "ib": "cdab06bf",
-            "position_vb": "8ace68b6",
-            "texcoord_vb": "8d87aa7c",
-            "blend_vb": "72814c13",
-            "draw_vb": "333c6a65"
-          },
-          "Weapon_05": {
-            "ib": "36fcbc22",
-            "position_vb": "18748f82",
-            "texcoord_vb": "270ddc34",
-            "blend_vb": "a5388dc8",
-            "draw_vb": "b29fa503"
-          },
-          "Weapon_06": {
-            "ib": "10c819ad",
-            "position_vb": "cff7cf13",
-            "texcoord_vb": "7b77b8fc",
-            "blend_vb": "9c65d59f",
-            "draw_vb": "7be6ea6a"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Butler"
-  },
-  {
-    "id": "rocketboo",
-    "name": "Rocketboo",
-    "aliases": [
-      "rocketboo",
-      "Rocketboo Bangboo"
-    ],
-    "faction": "Belobog Heavy Industries",
-    "image_url": "images/Rocketboo Portrait.png",
-    "release_date": "2024-07-04",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "ff08213d",
-            "position_vb": "bb231b90",
-            "texcoord_vb": "82f231f0",
-            "blend_vb": "348ca508",
-            "draw_vb": "5df3bcd7"
-          },
-          "Body": {
-            "ib": "1af87afb",
-            "position_vb": "97935da9",
-            "texcoord_vb": "cf14d255",
-            "blend_vb": "86e8be71",
-            "draw_vb": "038d996c",
-            "textures": {
-              "AmbientMap": "cdfc97d2",
-              "Diffuse": "451d6e10",
-              "MaterialMap": "0f7e6983"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "c969f0bc",
-                "9078ede3",
-                "ccb722bb"
-              ],
-              "Diffuse": [
-                "bb929e2b",
-                "fb400c5d",
-                "0c102d7c"
-              ],
-              "MaterialMap": [
-                "9084b1b9",
-                "7d047f26",
-                "066d46df"
-              ]
-            }
-          },
-          "Weapon": {
-            "ib": "8690d011",
-            "position_vb": "e1c64bc3",
-            "texcoord_vb": "710f7ba4",
-            "blend_vb": "60b48726",
-            "draw_vb": "6563d7a3",
-            "textures": {
-              "AmbientMap": "52a7646c",
-              "Diffuse": "ac8ef344",
-              "MaterialMap": "09f2c65e"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "0167dff8",
-                "f8686cad",
-                "1d53634d"
-              ],
-              "Diffuse": [
-                "9c39adbd",
-                "fc8d7b2a",
-                "803a7c8e"
-              ],
-              "MaterialMap": [
-                "27296d37",
-                "52a5a73d",
-                "913e01be"
-              ]
-            }
-          },
-          "Weapon_T": {
-            "ib": "924efc70",
-            "position_vb": "4becb18d",
-            "texcoord_vb": "640a249b",
-            "blend_vb": "a9bbc36f",
-            "draw_vb": "2034379e",
-            "textures": {
-              "AmbientMap": "52a7646c",
-              "Diffuse": "ac8ef344",
-              "MaterialMap": "09f2c65e"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "0167dff8",
-                "f8686cad",
-                "1d53634d"
-              ],
-              "Diffuse": [
-                "9c39adbd",
-                "fc8d7b2a",
-                "803a7c8e"
-              ],
-              "MaterialMap": [
-                "27296d37",
-                "52a5a73d",
-                "913e01be"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Rocketboo"
-  },
-  {
-    "id": "safety",
-    "name": "Safety",
-    "aliases": [
-      "safety",
-      "Safety Bangboo"
-    ],
-    "faction": "Belobog Heavy Industries",
-    "image_url": "images/Safety Portrait.png",
-    "release_date": "2024-07-04",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "4f2b130a",
-            "position_vb": "abe0b7be",
-            "texcoord_vb": "6c433add",
-            "blend_vb": "9d0368b4",
+            "ib": "f738099b",
+            "position_vb": "28ae009c",
+            "texcoord_vb": "456fa1fc",
+            "blend_vb": "199a4c81",
             "draw_vb": "ba8bde72"
           },
           "Body": {
-            "ib": "3a482f37",
-            "position_vb": "51ca1e7a",
-            "texcoord_vb": "27b62bac",
-            "blend_vb": "2e326236",
-            "draw_vb": "2ea7c52f",
+            "ib": "27450462",
+            "position_vb": "f89b7641",
+            "texcoord_vb": "cd5aa609",
+            "blend_vb": "b239ce4f",
+            "draw_vb": "26f1f4f0",
             "textures": {
-              "AmbientMap": "5736ff02",
-              "Diffuse": "c1c52286",
-              "MaterialMap": "cd946ccb"
+              "AmbientMap": "ea0c5d40",
+              "Diffuse": "242c68dc",
+              "MaterialMap": "bb175a7f"
             },
             "texture_aliases": {
               "AmbientMap": [
-                "dcfc4c36",
-                "3aa85c4d",
-                "a9181f59"
+                "022bba75",
+                "d0c28444",
+                "8a312c4c"
               ],
               "Diffuse": [
-                "e0fbba81",
-                "7ddcce23",
-                "8fb759c6"
+                "f89103ec",
+                "bad31b2d",
+                "c20c9c80"
               ],
               "MaterialMap": [
-                "7e79c6c1",
-                "75e338cb",
-                "207be8c3"
-              ]
-            }
-          },
-          "Car": {
-            "ib": "197e57b3",
-            "position_vb": "fef231cc",
-            "texcoord_vb": "69fb4682",
-            "blend_vb": "dcb7a14e",
-            "draw_vb": "5ddcd68f"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Safety"
-  },
-  {
-    "id": "plugaboo",
-    "name": "Plugaboo",
-    "aliases": [
-      "plugaboo",
-      "Plugaboo Bangboo"
-    ],
-    "faction": "Electric",
-    "image_url": "images/Plugboo Portrait.png",
-    "release_date": "2024-07-04",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Body": {
-            "ib": "d02f7502",
-            "position_vb": "c8ef0fc6",
-            "texcoord_vb": "4f67ed62",
-            "blend_vb": "e5d25e90",
-            "draw_vb": "f9568bf7",
-            "textures": {
-              "AmbientMap": "3fa6094b",
-              "Diffuse": "0cb231e7",
-              "MaterialMap": "106d34d0"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "e6c43413",
-                "49479112",
-                "8eb31315"
-              ],
-              "Diffuse": [
-                "4f28ac4c",
-                "226016eb",
-                "2bb55581"
-              ],
-              "MaterialMap": [
-                "dc6a29c9",
-                "f7eedf8f",
-                "c2cd327b"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Plugboo"
-  },
-  {
-    "id": "resonaboo",
-    "name": "Resonaboo",
-    "aliases": [
-      "resonaboo",
-      "Resonaboo Bangboo"
-    ],
-    "faction": "Ether",
-    "image_url": "images/Resonaboo Portrait.png",
-    "release_date": "2024-07-04",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "24a8828b",
-            "position_vb": "a2a47051",
-            "texcoord_vb": "894eae1f",
-            "blend_vb": "4266a4c4",
-            "draw_vb": "0183a3a6"
-          },
-          "Body": {
-            "ib": "4fb1ae75",
-            "position_vb": "d6451189",
-            "texcoord_vb": "2b8fd7fc",
-            "blend_vb": "061f3da4",
-            "draw_vb": "50397b00",
-            "textures": {
-              "AmbientMap": "c0009f66",
-              "Diffuse": "76862a21",
-              "MaterialMap": "ad0331db"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "3f97cae2",
-                "398fa6b9",
-                "fd1d366f"
-              ],
-              "Diffuse": [
-                "af2f615d",
-                "437ce9b1",
-                "ef19c701"
-              ],
-              "MaterialMap": [
-                "4124f874",
-                "d07b1461",
-                "849fe57b"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Resonaboo"
-  },
-  {
-    "id": "red_moccus",
-    "name": "Red Moccus",
-    "aliases": [
-      "red_moccus",
-      "Red Moccus Bangboo"
-    ],
-    "faction": "Sons of Calydon",
-    "image_url": "images/Red Moccus Portrait.png",
-    "release_date": "2024-09-25",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "84b6c806",
-            "position_vb": "1f719064",
-            "texcoord_vb": "d16fc055",
-            "blend_vb": "3bf8b136",
-            "draw_vb": "0183a3a6"
-          },
-          "Body": {
-            "ib": "0d2efbd7",
-            "position_vb": "5e184433",
-            "texcoord_vb": "cd125c1a",
-            "blend_vb": "151161af",
-            "draw_vb": "e591f187",
-            "textures": {
-              "AmbientMap": "fc589c1f",
-              "Diffuse": "57d12f32",
-              "MaterialMap": "68fa48b3"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "9e3a2eb4",
-                "a7e65abf",
-                "5cd9746a"
-              ],
-              "Diffuse": [
-                "cd32560e",
-                "aa96c05f",
-                "8e04ebdb"
-              ],
-              "MaterialMap": [
-                "8307487d",
-                "bc6b6d90",
-                "470efe27"
+                "b8ad6556",
+                "433782cc",
+                "0a21f165"
               ]
             }
           },
           "Weapon_01": {
-            "ib": "5c92fcf6",
-            "position_vb": "4f03a672",
-            "texcoord_vb": "fc21a0da",
-            "blend_vb": "b08ba602",
-            "draw_vb": "0969d851"
+            "ib": "4a8dc09e",
+            "position_vb": "3be6db2d",
+            "texcoord_vb": "b45f7a9e",
+            "blend_vb": "be46b1e0",
+            "draw_vb": "f3e2d803"
           },
           "Weapon_02": {
-            "ib": "50e1f034",
-            "position_vb": "03b1c845",
-            "texcoord_vb": "c3ab9000",
-            "blend_vb": "77135e0f",
-            "draw_vb": "b536bd10"
+            "ib": "21b4dddb",
+            "position_vb": "f3d1219f",
+            "texcoord_vb": "2a119278",
+            "blend_vb": "e858b826",
+            "draw_vb": "610eed7b"
           }
         },
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "RedMoccus"
-  },
-  {
-    "id": "officer_cui",
-    "name": "Officer Cui",
-    "aliases": [
-      "officer_cui",
-      "Officer Cui Bangboo"
-    ],
-    "faction": "Criminal Investigation Special Response Team",
-    "image_url": "images/Officer Cui Portrait.png",
-    "release_date": "2024-08-14",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "e53fea41",
-            "position_vb": "3391b0af",
-            "texcoord_vb": "97dcac8e",
-            "blend_vb": "2f6304e6",
-            "draw_vb": "d57d2c3f"
-          },
-          "Body": {
-            "ib": "141ca915",
-            "position_vb": "59dedb3a",
-            "texcoord_vb": "4523720b",
-            "blend_vb": "e8b7ed36",
-            "draw_vb": "d57bcad1",
-            "textures": {
-              "AmbientMap": "ec3bef00",
-              "Diffuse": "92118e0c",
-              "MaterialMap": "a83deaed"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "1a5ab0a7",
-                "09d9445d",
-                "40526811"
-              ],
-              "Diffuse": [
-                "748e2787",
-                "4f663199",
-                "033ddd8b"
-              ],
-              "MaterialMap": [
-                "ec2ca673",
-                "be7cc502",
-                "fa27c315"
-              ]
-            }
-          },
-          "Weapon": {
-            "ib": "3e554f88",
-            "position_vb": "3ef9598a",
-            "texcoord_vb": "cc6ed5f1",
-            "blend_vb": "95c7292a",
-            "draw_vb": "9a791d81",
-            "textures": {
-              "AmbientMap": "ec8243bf",
-              "Diffuse": "8af98989",
-              "MaterialMap": "21a79b1f"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "e780a3f6",
-                "5c2bcad3",
-                "c1562781"
-              ],
-              "Diffuse": [
-                "c1d1361a",
-                "ca8993ac",
-                "7e10d46a"
-              ],
-              "MaterialMap": [
-                "700bf152",
-                "019bfd54",
-                "c45ce92f"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Officercui"
-  },
-  {
-    "id": "avocaboo",
-    "name": "Avocaboo",
-    "aliases": [
-      "avocaboo",
-      "Avocaboo Bangboo"
-    ],
-    "faction": "Support",
-    "image_url": "images/Avocaboo Portrait.png",
-    "release_date": "2024-07-04",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "ff08213d",
-            "position_vb": "bb231b90",
-            "texcoord_vb": "82f231f0",
-            "blend_vb": "348ca508",
-            "draw_vb": "5df3bcd7"
-          },
-          "Body": {
-            "ib": "5b602f3b",
-            "position_vb": "eecde6ec",
-            "texcoord_vb": "b86a9738",
-            "blend_vb": "c695486c",
-            "draw_vb": "38e7e949",
-            "textures": {
-              "AmbientMap": "1f8bd622",
-              "Diffuse": "d2c6a790",
-              "MaterialMap": "14a8f4c3"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "8eb67149",
-                "f2d55e6f",
-                "da3d72d5"
-              ],
-              "Diffuse": [
-                "40eaf40c",
-                "42dc9514",
-                "8a86fe9d"
-              ],
-              "MaterialMap": [
-                "118c013e",
-                "f999ca75",
-                "0ec69b3f"
-              ]
-            }
-          },
-          "Weapon": {
-            "ib": "510d675d",
-            "position_vb": "c0f53a6a",
-            "texcoord_vb": "02f5de76",
-            "blend_vb": "475e1c27",
-            "draw_vb": "23bc6826",
-            "textures": {
-              "AmbientMap": "84e019c1",
-              "Diffuse": "bc8ae4cd",
-              "MaterialMap": "891eaabe"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "e52f61d2",
-                "f22e2e2c",
-                "e7dfa00e"
-              ],
-              "Diffuse": [
-                "d911deb8",
-                "f38252b2",
-                "b3f7938e"
-              ],
-              "MaterialMap": [
-                "be0bf579",
-                "aeac4f07",
-                "df644013"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Avocaboo"
-  },
-  {
-    "id": "bagboo",
-    "name": "Bagboo",
-    "aliases": [
-      "bagboo",
-      "Bagboo Bangboo"
-    ],
-    "faction": "Attack",
-    "image_url": "images/Bagboo Portrait.png",
-    "release_date": "2024-07-04",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "24a8828b",
-            "position_vb": "539c9daa",
-            "texcoord_vb": "03b0772e",
-            "blend_vb": "4266a4c4",
-            "draw_vb": "0183a3a6"
-          },
-          "Body": {
-            "ib": "cff75c13",
-            "position_vb": "b56f3d72",
-            "texcoord_vb": "5c3d2193",
-            "blend_vb": "4dc36450",
-            "draw_vb": "bdfd9b62",
-            "textures": {
-              "AmbientMap": "f9d7464e",
-              "Diffuse": "43fff68e",
-              "MaterialMap": "37c08bb8"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "4565a3b2",
-                "e032a1e9",
-                "2abc6a2a"
-              ],
-              "Diffuse": [
-                "eefad2a8",
-                "803147a5",
-                "70bcdbc1"
-              ],
-              "MaterialMap": [
-                "952037e5",
-                "267064a2",
-                "524bd79b"
-              ]
-            }
-          },
-          "Weapon1": {
-            "ib": "58ee0b9b",
-            "position_vb": "b327fa9f",
-            "texcoord_vb": "713ede87",
-            "blend_vb": "b2c4ed98",
-            "draw_vb": "f7effe55",
-            "alt_hashes": [
-              {
-                "position_vb": "d3912fb5",
-                "texcoord_vb": "f57e27c9"
-              }
-            ]
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Bagboo"
-  },
-  {
-    "id": "devilboo",
-    "name": "Devilboo",
-    "aliases": [
-      "devilboo",
-      "Devilboo Bangboo"
-    ],
-    "faction": "Ether",
-    "image_url": "images/Devilboo Portrait.png",
-    "release_date": "2024-07-04",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "24a8828b",
-            "position_vb": "a2a47051",
-            "texcoord_vb": "894eae1f",
-            "blend_vb": "4266a4c4",
-            "draw_vb": "0183a3a6"
-          },
-          "Body": {
-            "ib": "d773d205",
-            "position_vb": "63af8385",
-            "texcoord_vb": "eb1dc2e6",
-            "blend_vb": "52941ae0",
-            "draw_vb": "d704bf57",
-            "textures": {
-              "AmbientMap": "6d254469",
-              "Diffuse": "b09e886d",
-              "MaterialMap": "30e96c61"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "12eed882",
-                "8ce9981d",
-                "dd3a6186"
-              ],
-              "Diffuse": [
-                "3bbdce09",
-                "2f7113ed",
-                "3de22dc8"
-              ],
-              "MaterialMap": [
-                "a830e935",
-                "798dd0c3",
-                "bd062b95"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Devilboo"
+    "name_pt": "Excaliboo",
+    "rarity": "A"
   },
   {
     "id": "exploreboo",
     "name": "Exploreboo",
     "aliases": [
       "exploreboo",
-      "Exploreboo Bangboo"
+      "Exploreboo Bangboo",
+      "bangboo_exploreboo"
     ],
     "faction": "Anomaly",
-    "image_url": "images/Exploreboo Portrait.png",
+    "image_url": "images/Bangboo Exploreboo Portrait.webp",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -1237,18 +2030,21 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Exploreboo"
+    "name_pt": "Exploreboo",
+    "rarity": "A"
   },
   {
-    "id": "paperboo",
-    "name": "Paperboo",
+    "id": "ghost",
+    "name": "Booltergeist",
     "aliases": [
-      "paperboo",
-      "Paperboo Bangboo"
+      "ghost",
+      "bangboo_ghost",
+      "Ghost Bangboo",
+      "booltergeist",
+      "Booltergeist Bangboo"
     ],
-    "faction": "Defense",
-    "image_url": "images/Paperboo Portrait.png",
-    "release_date": "2024-07-04",
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Booltergeist Portrait.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1259,71 +2055,65 @@
         ],
         "components": {
           "Bangboo_Eyes_001": {
-            "ib": "ff08213d",
-            "position_vb": "3e733899",
-            "texcoord_vb": "8991da96",
-            "blend_vb": "348ca508",
-            "draw_vb": "5df3bcd7"
+            "ib": "6030e115",
+            "position_vb": "43ec70e9",
+            "texcoord_vb": "d9a9dd46",
+            "blend_vb": "d573813d",
+            "draw_vb": "cd0ddcdf"
           },
           "Body": {
-            "ib": "d34b3aa1",
-            "position_vb": "999cc7bc",
-            "texcoord_vb": "c581854f",
-            "blend_vb": "663c4b07",
-            "draw_vb": "6381afa6",
+            "ib": "2291525a",
+            "position_vb": "2342961e",
+            "texcoord_vb": "06a8fc45",
+            "blend_vb": "8a3c93da",
+            "draw_vb": "3504a228",
             "textures": {
-              "AmbientMap": "434b5a3f",
-              "Diffuse": "44e436be",
-              "MaterialMap": "90baa25a"
+              "AmbientMap": "24e74bb4",
+              "Diffuse": "6342fc4f",
+              "MaterialMap": "01088f94"
             },
             "texture_aliases": {
               "AmbientMap": [
-                "240bb900",
-                "ea68e6c3",
-                "4557eadb"
+                "32b085a0",
+                "1984bfc2",
+                "1106f307"
               ],
               "Diffuse": [
-                "fb19d084",
-                "a30d88c4",
-                "66e8ee35"
+                "5620a252",
+                "c9bf06b4",
+                "a6d8c7dc"
               ],
               "MaterialMap": [
-                "3187d6ca",
-                "c48d3172",
-                "0cac50c8"
+                "5fe2f8ec",
+                "5a6e1565",
+                "83cc3af5"
               ]
             }
           },
-          "Weapon_01": {
-            "ib": "3dbb0e08",
-            "position_vb": "7fa5a68b",
-            "texcoord_vb": "cfff68e8",
-            "blend_vb": "17587e14",
-            "draw_vb": "50ddf2d2"
-          },
-          "Weapon_02": {
-            "ib": "15b6a31b",
-            "position_vb": "b7f3e562",
-            "texcoord_vb": "d7a48717",
-            "blend_vb": "04705890",
-            "draw_vb": "8ed382ff"
+          "Mouth": {
+            "ib": "b9168814",
+            "position_vb": "11caf9e7",
+            "texcoord_vb": "f3bbec19",
+            "blend_vb": "fb36c78f",
+            "draw_vb": "ca9f101d"
           }
         },
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Paperboo"
+    "name_pt": "Ghost",
+    "rarity": "A"
   },
   {
-    "id": "penguinboo",
-    "name": "Penguinboo",
+    "id": "knightboo",
+    "name": "Knightboo",
     "aliases": [
-      "penguinboo",
-      "Penguinboo Bangboo"
+      "knightboo",
+      "bangboo_knightboo",
+      "Knightboo Bangboo"
     ],
-    "faction": "Ice",
-    "image_url": "images/Penguinboo Portrait.png",
-    "release_date": "2024-07-04",
+    "faction": "Bangboo",
+    "image_url": "images/Bangboo Knightboo Portrait.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1334,95 +2124,44 @@
         ],
         "components": {
           "Bangboo_Eyes_001": {
-            "ib": "4f2b130a",
-            "position_vb": "1d9c66d0",
-            "texcoord_vb": "df137990",
-            "blend_vb": "9d0368b4",
-            "draw_vb": "ba8bde72"
+            "ib": "b55e5468",
+            "position_vb": "cfabfe0c",
+            "texcoord_vb": "f8149441",
+            "blend_vb": "100fbf73",
+            "draw_vb": "0a877d89"
           },
           "Body": {
-            "ib": "3e6728e0",
-            "position_vb": "e08eae8a",
-            "texcoord_vb": "1a3cc1f1",
-            "blend_vb": "5ae91428",
-            "draw_vb": "f7f84b79"
+            "ib": "bdf46002",
+            "position_vb": "8d151cb5",
+            "texcoord_vb": "e2556cbe",
+            "blend_vb": "adb430ef",
+            "draw_vb": "7b6f434e"
+          },
+          "SeparateMesh_Bangboo_Knightboo_Horse_Bangboo_Knightboo_Weapon": {
+            "ib": "67bc1669",
+            "position_vb": "51f9066e",
+            "texcoord_vb": "4bab9d5a",
+            "blend_vb": "268acbd1",
+            "draw_vb": "abb380d9",
+            "alt_hashes": []
           }
         },
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Penguinboo"
-  },
-  {
-    "id": "sumoboo",
-    "name": "Sumoboo",
-    "aliases": [
-      "sumoboo",
-      "Sumoboo Bangboo"
-    ],
-    "faction": "Stun",
-    "image_url": "images/Sumoboo Portrait.png",
-    "release_date": "2024-07-04",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "ff08213d",
-            "position_vb": "bb231b90",
-            "texcoord_vb": "82f231f0",
-            "blend_vb": "cf23a922",
-            "draw_vb": "5df3bcd7"
-          },
-          "Body": {
-            "ib": "4ca2105a",
-            "position_vb": "d0f36252",
-            "texcoord_vb": "86c65451",
-            "blend_vb": "68e72aa2",
-            "draw_vb": "d0efedea",
-            "textures": {
-              "AmbientMap": "1f8bd622",
-              "Diffuse": "6070b7e3",
-              "MaterialMap": "3d2d6a95"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "8eb67149",
-                "f2d55e6f",
-                "da3d72d5"
-              ],
-              "Diffuse": [
-                "8b1432ed",
-                "6a9a2495",
-                "6feca953"
-              ],
-              "MaterialMap": [
-                "2dc50e38",
-                "02513eec",
-                "bd645704"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Sumoboo"
+    "name_pt": "Knightboo",
+    "rarity": "A"
   },
   {
     "id": "luckyboo",
     "name": "Luckyboo",
     "aliases": [
       "luckyboo",
-      "Luckyboo Bangboo"
+      "Luckyboo Bangboo",
+      "bangboo_luckyboo"
     ],
     "faction": "Event",
-    "image_url": "images/Luckyboo Portrait.png",
+    "image_url": "images/Bangboo Luckyboo Portrait.webp",
     "release_date": "2024-07-11",
     "base_skin_id": "default",
     "skins": [
@@ -1480,519 +2219,16 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Luckyboo"
-  },
-  {
-    "id": "ariel",
-    "name": "Ariel",
-    "aliases": [
-      "ariel",
-      "Ariel Bangboo"
-    ],
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Accessory": {
-            "draw_vb": "1eeb3d05",
-            "position_vb": "9b92005d",
-            "blend_vb": "584b504b",
-            "texcoord_vb": "795e7968",
-            "ib": "c56450f8"
-          },
-          "Body": {
-            "draw_vb": "3ba1b830",
-            "position_vb": "d66b1cf0",
-            "blend_vb": "fc3b1b76",
-            "texcoord_vb": "df023aa2",
-            "ib": "70056bfa",
-            "textures": {
-              "Diffuse": "8a33e58e",
-              "NormalMap": "5cf3709c",
-              "LightMap": "907a6d26",
-              "MaterialMap": "25ef7a9e"
-            }
-          },
-          "Eye": {
-            "draw_vb": "0302d6a6",
-            "position_vb": "dedc400b",
-            "blend_vb": "07eae96c",
-            "texcoord_vb": "d42684ff",
-            "ib": "76dfaf9f"
-          }
-        }
-      }
-    ],
-    "image_url": "images/Ariel Portrait.png"
-  },
-  {
-    "id": "baddieboo",
-    "name": "BaddieBoo",
-    "aliases": [
-      "baddieboo",
-      "BaddieBoo Bangboo"
-    ],
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_002": {
-            "ib": "77e5b362",
-            "position_vb": "2f176355",
-            "texcoord_vb": "dd1212e2",
-            "blend_vb": "c71f45cb",
-            "draw_vb": "e84f88d9"
-          },
-          "Body": {
-            "ib": "6d090a10",
-            "position_vb": "8f03b02c",
-            "texcoord_vb": "c901da99",
-            "blend_vb": "758a63a6",
-            "draw_vb": "527dda57",
-            "textures": {
-              "AmbientMap": "28293681",
-              "Diffuse": "fb4de426",
-              "MaterialMap": "2ecd0f57"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "5645e9fe",
-                "4f079dbd",
-                "aff47233"
-              ],
-              "Diffuse": [
-                "0106a7b6",
-                "625fd32f",
-                "fd60425d"
-              ],
-              "MaterialMap": [
-                "ba349b68",
-                "b4da4f87",
-                "0c4dbd1b"
-              ]
-            }
-          },
-          "Weapon_01": {
-            "ib": "9b3078ff",
-            "position_vb": "01e208e8",
-            "texcoord_vb": "8242d03a",
-            "blend_vb": "81f58050",
-            "draw_vb": "9bc14169"
-          },
-          "Weapon_02": {
-            "ib": "230486e7",
-            "position_vb": "a129fe39",
-            "texcoord_vb": "e1842872",
-            "blend_vb": "bd4debdd",
-            "draw_vb": "fca75d09"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Baddieboo",
-    "image_url": "images/Baddieboo Portrait.png"
-  },
-  {
-    "id": "bangvolver",
-    "name": "Bangvolver",
-    "aliases": [
-      "bangvolver",
-      "Bangvolver Bangboo"
-    ],
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "b55e5468",
-            "position_vb": "cfabfe0c",
-            "texcoord_vb": "e4603c3b",
-            "blend_vb": "100fbf73",
-            "draw_vb": "0a877d89"
-          },
-          "Body": {
-            "ib": "4fc10edc",
-            "position_vb": "60c3c800",
-            "texcoord_vb": "4cffee10",
-            "blend_vb": "7f4f2a6c",
-            "draw_vb": "73397291",
-            "textures": {
-              "AmbientMap": "1e2111aa",
-              "Diffuse": "361d6b3b",
-              "MaterialMap": "ca8b2b0c"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "b647c155",
-                "7030c850",
-                "9b4377ba"
-              ],
-              "Diffuse": [
-                "178c6aab",
-                "0893802d",
-                "dbff77b9"
-              ],
-              "MaterialMap": [
-                "a4434878",
-                "fde62ce4",
-                "ec664fa1"
-              ]
-            }
-          },
-          "Rose": {
-            "ib": "ba9a6b5b",
-            "position_vb": "e6217465",
-            "texcoord_vb": "695cf6b6",
-            "blend_vb": "b05aceb0",
-            "draw_vb": "e102cbd9"
-          },
-          "Weapon_01": {
-            "ib": "4389f60f",
-            "position_vb": "d363cac1",
-            "texcoord_vb": "4a590802",
-            "blend_vb": "6c7c8f8d",
-            "draw_vb": "e055c475"
-          },
-          "Weapon_02": {
-            "ib": "dcfc9063",
-            "position_vb": "25e92a3d",
-            "texcoord_vb": "071c3f59",
-            "blend_vb": "3b2d89e0",
-            "draw_vb": "cd444ce7"
-          },
-          "Weapon_03": {
-            "ib": "7dd86fc9",
-            "position_vb": "6df86484",
-            "texcoord_vb": "60e285af",
-            "blend_vb": "16060a52",
-            "draw_vb": "8db48e03"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Bangvolver",
-    "image_url": "images/Bangvolver Portrait.png"
-  },
-  {
-    "id": "boollseye",
-    "name": "Boollseye",
-    "aliases": [
-      "boollseye",
-      "Boollseye Bangboo"
-    ],
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Body": {
-            "ib": "cf979e17",
-            "position_vb": "ae46c9d3",
-            "texcoord_vb": "b764fbdb",
-            "blend_vb": "ac6d94b0",
-            "draw_vb": "1a753b23",
-            "textures": {
-              "AmbientMap": "734314a8",
-              "Diffuse": "32c5b466",
-              "MaterialMap": "ec226ffc"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "bd12f0d4",
-                "46115163",
-                "3052030b"
-              ],
-              "Diffuse": [
-                "a9ee0904",
-                "8f005382",
-                "8d83dba5"
-              ],
-              "MaterialMap": [
-                "611528c6",
-                "0a962cf2",
-                "73810847"
-              ]
-            }
-          },
-          "Weapon_01": {
-            "ib": "33bb9d0f",
-            "position_vb": "7cdd972d",
-            "texcoord_vb": "9a766e79",
-            "blend_vb": "53a91263",
-            "draw_vb": "cb351492"
-          },
-          "Weapon_02": {
-            "ib": "5b197182",
-            "position_vb": "30e9b89c",
-            "texcoord_vb": "a78e667b",
-            "blend_vb": "ba348397",
-            "draw_vb": "d3aab736"
-          },
-          "Weapon_03": {
-            "ib": "69f180e5",
-            "position_vb": "17455de3",
-            "texcoord_vb": "00aca928",
-            "blend_vb": "d623cbf7",
-            "draw_vb": "8524602e"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Boollseye",
-    "image_url": "images/Boollseye Portrait.png"
-  },
-  {
-    "id": "booressure",
-    "name": "Booressure",
-    "aliases": [
-      "booressure",
-      "Booressure Bangboo"
-    ],
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "fc3110ba",
-            "position_vb": "24b700e2",
-            "texcoord_vb": "b5a10491",
-            "blend_vb": "a72129b5",
-            "draw_vb": "31a170df"
-          },
-          "Body": {
-            "ib": "6341a662",
-            "position_vb": "a878c25a",
-            "texcoord_vb": "053a4bb9",
-            "blend_vb": "f466c23f",
-            "draw_vb": "6054deaf",
-            "textures": {
-              "AmbientMap": "d670f248",
-              "Diffuse": "895deb84",
-              "MaterialMap": "3cb1d386"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "b2dfb89c",
-                "0ac2cb3f",
-                "45d072ee"
-              ],
-              "Diffuse": [
-                "c9e81a2f",
-                "19a24fc0",
-                "9b0ccea0"
-              ],
-              "MaterialMap": [
-                "4ec7dbbd",
-                "0ea8052c",
-                "5b57ca0e"
-              ]
-            }
-          },
-          "Bubble": {
-            "ib": "56afd047",
-            "position_vb": "467472ad",
-            "texcoord_vb": "bae10fe0",
-            "blend_vb": "ab6d5f5e",
-            "draw_vb": "4ababa09"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Booressure",
-    "image_url": "images/Booressure Portrait.png"
-  },
-  {
-    "id": "cryboo",
-    "name": "Cryboo",
-    "aliases": [
-      "cryboo",
-      "Cryboo Bangboo"
-    ],
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "ff08213d",
-            "position_vb": "3e733899",
-            "texcoord_vb": "c774fc7b",
-            "blend_vb": "348ca508",
-            "draw_vb": "5df3bcd7"
-          },
-          "Body": {
-            "ib": "e694548a",
-            "position_vb": "8084c930",
-            "texcoord_vb": "4515e0d3",
-            "blend_vb": "fb5794f7",
-            "draw_vb": "e496ece2",
-            "textures": {
-              "AmbientMap": "c12e6de5",
-              "Diffuse": "72cfa619",
-              "MaterialMap": "4d6fc832"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "6ae6aa84",
-                "a9bee07c",
-                "53bc5730"
-              ],
-              "Diffuse": [
-                "c18bc5f1",
-                "a83e1145",
-                "032e1790"
-              ],
-              "MaterialMap": [
-                "f456219e",
-                "31934c29",
-                "8cb67b09"
-              ]
-            }
-          },
-          "Weapon": {
-            "ib": "02300058",
-            "position_vb": "3fdab1c0",
-            "texcoord_vb": "8ad208a4",
-            "blend_vb": "f18c0fe3",
-            "draw_vb": "54aca7b0",
-            "textures": {
-              "AmbientMap": "a500166c",
-              "Diffuse": "c612ca78",
-              "MaterialMap": "aa0d3953"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "65756396",
-                "51251eb5",
-                "bd9bacff"
-              ],
-              "Diffuse": [
-                "2a498e83",
-                "20e39348",
-                "9f989f82"
-              ],
-              "MaterialMap": [
-                "3a2a8cc2",
-                "23a4dc0e",
-                "54ec227a"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Cryboo",
-    "image_url": "images/Cryboo Portrait.png"
-  },
-  {
-    "id": "electroboo",
-    "name": "Electroboo",
-    "aliases": [
-      "electroboo",
-      "Electroboo Bangboo"
-    ],
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Body": {
-            "ib": "2e52372e",
-            "position_vb": "66a2bfad",
-            "texcoord_vb": "9abbc4d8",
-            "blend_vb": "f8e6d63b",
-            "draw_vb": "4c6e2aa5"
-          },
-          "Ears": {
-            "ib": "2df24e11",
-            "position_vb": "061fa22f",
-            "texcoord_vb": "785cd687",
-            "blend_vb": "9c9769d8",
-            "draw_vb": "9c68597a"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Electroboo",
-    "image_url": "images/Electroboo Portrait.png"
-  },
-  {
-    "id": "hiabangboo",
-    "name": "HIABangboo",
-    "aliases": [
-      "hiabangboo",
-      "HIABangboo Bangboo"
-    ],
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Body": {
-            "draw_vb": "b825c12a",
-            "position_vb": "e7794ef4",
-            "blend_vb": "2fd5b776",
-            "texcoord_vb": "283b4dce",
-            "ib": "b2663f29",
-            "textures": {
-              "Diffuse": "9b63e178",
-              "NormalMap": "41f04007",
-              "LightMap": "1bf83fad",
-              "MaterialMap": "2a16e29b"
-            }
-          }
-        }
-      }
-    ]
+    "name_pt": "Luckyboo",
+    "rarity": "A"
   },
   {
     "id": "magnetiboo",
     "name": "Magnetiboo",
     "aliases": [
       "magnetiboo",
-      "Magnetiboo Bangboo"
+      "Magnetiboo Bangboo",
+      "bangboo_magnetiboo"
     ],
     "base_skin_id": "default",
     "skins": [
@@ -2073,1084 +2309,8 @@
       }
     ],
     "name_pt": "Magnetiboo",
-    "image_url": "images/Magnetiboo Portrait.png"
-  },
-  {
-    "id": "securityboo",
-    "name": "Securityboo",
-    "aliases": [
-      "securityboo",
-      "Securityboo Bangboo"
-    ],
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Body": {
-            "draw_vb": "d57bcad1",
-            "position_vb": "59dedb3a",
-            "blend_vb": "a66ddfbe",
-            "texcoord_vb": "4523720b",
-            "ib": "141ca915",
-            "textures": {
-              "Diffuse": "92118e0c",
-              "NormalMap": "b9a342fa",
-              "LightMap": "a83deaed",
-              "MaterialMap": "ec3bef00"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "sprout",
-    "name": "Sprout",
-    "aliases": [
-      "sprout",
-      "Sprout Bangboo"
-    ],
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Accessory": {
-            "draw_vb": "f3664d5f",
-            "position_vb": "d186e634",
-            "blend_vb": "8288273e",
-            "texcoord_vb": "4519b19b",
-            "ib": "7aa4f172",
-            "textures": {
-              "Diffuse": "e85e5a9f",
-              "NormalMap": "1a2a3eae",
-              "LightMap": "e00e7138"
-            }
-          },
-          "Body": {
-            "draw_vb": "32387ca5",
-            "position_vb": "d689211f",
-            "blend_vb": "6c4f794a",
-            "texcoord_vb": "536a684c",
-            "ib": "0a41fe53",
-            "textures": {
-              "Diffuse": "733e646e",
-              "NormalMap": "858d48f3",
-              "LightMap": "1948fa11",
-              "MaterialMap": "87bea7b6"
-            }
-          },
-          "Eye": {
-            "draw_vb": "34240426",
-            "position_vb": "42f7499b",
-            "blend_vb": "92d77503",
-            "texcoord_vb": "af5a090d",
-            "ib": "8dfe5937"
-          }
-        }
-      }
-    ],
-    "image_url": "images/Sprout Portrait.png"
-  },
-  {
-    "id": "agentgulliver",
-    "name": "Agent Gulliver",
-    "aliases": [
-      "agent gulliver",
-      "bangboo_agentgulliver",
-      "Agent Gulliver Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "images/Agent Gulliver Portrait.png",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "24a8828b",
-            "position_vb": "539c9daa",
-            "texcoord_vb": "91aa3d58",
-            "blend_vb": "4266a4c4",
-            "draw_vb": "0183a3a6"
-          },
-          "Body": {
-            "ib": "b5e9169c",
-            "position_vb": "5ec165ea",
-            "texcoord_vb": "31703b5a",
-            "blend_vb": "7d1cdb3b",
-            "draw_vb": "0ca0d1db",
-            "textures": {
-              "AmbientMap": "722ec67d",
-              "Diffuse": "325ab536",
-              "MaterialMap": "34c1dd98"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "18098617",
-                "668883e0",
-                "e6ecb3a1"
-              ],
-              "Diffuse": [
-                "038b1e87",
-                "1207d304",
-                "b07a8f20"
-              ],
-              "MaterialMap": [
-                "aea38a0f",
-                "eb56fd3e",
-                "361ff553"
-              ]
-            }
-          },
-          "Weapon": {
-            "ib": "26ad2507",
-            "position_vb": "651ccd4a",
-            "texcoord_vb": "82ec42cd",
-            "blend_vb": "f6046614",
-            "draw_vb": "c3cbd1ec",
-            "textures": {
-              "AmbientMap": "279a3554",
-              "Diffuse": "a2ae74a1",
-              "MaterialMap": "93892ef0"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "41ccef94",
-                "594b0f26",
-                "8277ea4e"
-              ],
-              "Diffuse": [
-                "79548721",
-                "5a54a0ac",
-                "9956a28a"
-              ],
-              "MaterialMap": [
-                "f5239627",
-                "67d7520a",
-                "6d5139ca"
-              ]
-            }
-          },
-          "Weapon_01": {
-            "ib": "63f60536",
-            "position_vb": "e63c9c96",
-            "texcoord_vb": "afa2a4c7",
-            "blend_vb": "8aaa1465",
-            "draw_vb": "320e940c"
-          },
-          "Weapon_02": {
-            "ib": "5949ed53",
-            "position_vb": "7704bfcf",
-            "texcoord_vb": "c3fe1d45",
-            "blend_vb": "7924e816",
-            "draw_vb": "c4a1fb46"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "AgentGulliver"
-  },
-  {
-    "id": "angelboo",
-    "name": "Angelboo",
-    "aliases": [
-      "angelboo",
-      "bangboo_angelboo",
-      "Angelboo Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "76dfaf9f",
-            "position_vb": "dedc400b",
-            "texcoord_vb": "d42684ff",
-            "blend_vb": "07eae96c",
-            "draw_vb": "0302d6a6"
-          },
-          "Body": {
-            "ib": "70056bfa",
-            "position_vb": "d66b1cf0",
-            "texcoord_vb": "df023aa2",
-            "blend_vb": "fc3b1b76",
-            "draw_vb": "3ba1b830",
-            "textures": {
-              "AmbientMap": "25ef7a9e",
-              "Diffuse": "8a33e58e",
-              "MaterialMap": "907a6d26"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "351e400a",
-                "cffdfa5d",
-                "1fbe2418"
-              ],
-              "Diffuse": [
-                "825d6dbe",
-                "d1fb6e8a",
-                "f6f34e35"
-              ],
-              "MaterialMap": [
-                "8d2d9f8c",
-                "aa23cb90",
-                "e1b6a57d"
-              ]
-            }
-          },
-          "FX": {
-            "ib": "c56450f8",
-            "position_vb": "9b92005d",
-            "texcoord_vb": "795e7968",
-            "blend_vb": "584b504b",
-            "draw_vb": "1eeb3d05"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Angelboo"
-  },
-  {
-    "id": "battleboo",
-    "name": "Battleboo",
-    "aliases": [
-      "battleboo",
-      "bangboo_battleboo",
-      "Battleboo Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "c06808d8",
-            "position_vb": "4864ca4d",
-            "texcoord_vb": "c44c9c7d",
-            "blend_vb": "40385d44",
-            "draw_vb": "beb6f663"
-          },
-          "Body": {
-            "ib": "59f31ce8",
-            "position_vb": "00d72f58",
-            "texcoord_vb": "0015cc48",
-            "blend_vb": "fbacff8f",
-            "draw_vb": "2dfb1d02",
-            "textures": {
-              "AmbientMap": "0ea4eb2c",
-              "Diffuse": "9d3ab14b",
-              "MaterialMap": "aab539ba"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "c027e814",
-                "aeecead2",
-                "c44727ca"
-              ],
-              "Diffuse": [
-                "30f72b70",
-                "5555b876",
-                "9125bd4e"
-              ],
-              "MaterialMap": [
-                "c2b5519c",
-                "9cf19787",
-                "a690f114"
-              ]
-            }
-          },
-          "Weapon_01": {
-            "ib": "9a30d08b",
-            "position_vb": "de0ef5af",
-            "texcoord_vb": "a91423df",
-            "blend_vb": "2c03dd9b",
-            "draw_vb": "fdc5b1a9"
-          },
-          "Weapon_02": {
-            "ib": "139e3a0a",
-            "position_vb": "c521671b",
-            "texcoord_vb": "d321713d",
-            "blend_vb": "d553c908",
-            "draw_vb": "f76b6b09"
-          },
-          "Weapon_03": {
-            "ib": "819f8640",
-            "position_vb": "fa7ffafd",
-            "texcoord_vb": "b6e43c6e",
-            "blend_vb": "62d30084",
-            "draw_vb": "a9c4246c"
-          },
-          "Weapon_04": {
-            "ib": "feaca8b3",
-            "position_vb": "9041abb8",
-            "texcoord_vb": "a56d372f",
-            "blend_vb": "ed42f067",
-            "draw_vb": "79702a46"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Battleboo"
-  },
-  {
-    "id": "belion",
-    "name": "Belion",
-    "aliases": [
-      "belion",
-      "bangboo_belion",
-      "Belion Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "images/Belion Portrait.png",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "c06808d8",
-            "position_vb": "7858f7e1",
-            "texcoord_vb": "f9ac6c6a",
-            "blend_vb": "40385d44",
-            "draw_vb": "beb6f663"
-          },
-          "Body": {
-            "ib": "a5389d67",
-            "position_vb": "3d3abb7c",
-            "texcoord_vb": "81e15191",
-            "blend_vb": "68f39251",
-            "draw_vb": "ebbba455",
-            "textures": {
-              "AmbientMap": "14283f4d",
-              "Diffuse": "0d6c5f61",
-              "MaterialMap": "57671118"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "4276e2c9",
-                "89f73d91",
-                "b62c1168"
-              ],
-              "Diffuse": [
-                "0ada1bcf",
-                "e1105452",
-                "414c4c9c"
-              ],
-              "MaterialMap": [
-                "a6a31ce3",
-                "470d5d1c",
-                "f515809e"
-              ]
-            }
-          },
-          "Weapon": {
-            "ib": "f073a326",
-            "position_vb": "9f7b24eb",
-            "texcoord_vb": "0ca087b2",
-            "blend_vb": "d8a5ff2c",
-            "draw_vb": "9354420f"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Belion"
-  },
-  {
-    "id": "biggestfan",
-    "name": "Biggest Fan",
-    "aliases": [
-      "biggest fan",
-      "bangboo_biggestfan",
-      "Biggest Fan Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "images/Biggest Fan Portrait.png",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "ff08213d",
-            "position_vb": "bb231b90",
-            "texcoord_vb": "b8de8720",
-            "blend_vb": "348ca508",
-            "draw_vb": "5df3bcd7"
-          },
-          "Body": {
-            "ib": "680922e9",
-            "position_vb": "18aaa433",
-            "texcoord_vb": "2da22cd0",
-            "blend_vb": "2b69ad8f",
-            "draw_vb": "8ddaa550",
-            "textures": {
-              "AmbientMap": "f892b581",
-              "Diffuse": "94e0b3b8",
-              "MaterialMap": "a9278d63"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "f434472d",
-                "770e77dc",
-                "eb2afa68"
-              ],
-              "Diffuse": [
-                "0e7c82c2",
-                "e5ee2794",
-                "aa509564"
-              ],
-              "MaterialMap": [
-                "6970af3c",
-                "25633f20",
-                "e80f1bdf"
-              ]
-            }
-          },
-          "Weapon": {
-            "ib": "ba84292b",
-            "position_vb": "a99e0787",
-            "texcoord_vb": "732a03d9",
-            "blend_vb": "fd377c33",
-            "draw_vb": "22542607",
-            "textures": {
-              "AmbientMap": "640d0e30",
-              "Diffuse": "e02be4fc",
-              "MaterialMap": "c63065a0"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "a478f0f0",
-                "1fbce1d2",
-                "f496d510"
-              ],
-              "Diffuse": [
-                "d36abd14",
-                "0a618275",
-                "81f0182c"
-              ],
-              "MaterialMap": [
-                "4ceb2082",
-                "87bad648",
-                "f9ec9b3e"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "BiggestFan"
-  },
-  {
-    "id": "bildnboolok",
-    "name": "Bild N. Boolok",
-    "aliases": [
-      "bild n. boolok",
-      "bangboo_bildnboolok",
-      "Bild N. Boolok Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "images/Bild N. Boolok Portrait.png",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "c06808d8",
-            "position_vb": "9828a18d",
-            "texcoord_vb": "0abd1c38",
-            "blend_vb": "40385d44",
-            "draw_vb": "beb6f663"
-          },
-          "Body": {
-            "ib": "37fd35fd",
-            "position_vb": "5c41c498",
-            "texcoord_vb": "e0ad1bc3",
-            "blend_vb": "a23c8a14",
-            "draw_vb": "af8b4583"
-          },
-          "Weapon_1": {
-            "ib": "de054a8f",
-            "position_vb": "4c0bc5ef",
-            "texcoord_vb": "9a322197",
-            "blend_vb": "5a6fa373",
-            "draw_vb": "149abaa6"
-          },
-          "Weapon_2": {
-            "ib": "6add6eea",
-            "position_vb": "74fa5827",
-            "texcoord_vb": "354368fd",
-            "blend_vb": "6b93f10e",
-            "draw_vb": "dc722591"
-          },
-          "Weapon_3": {
-            "ib": "0e3a0033",
-            "position_vb": "2cc474e2",
-            "texcoord_vb": "bd8d59bc",
-            "blend_vb": "697f21f0",
-            "draw_vb": "c0ee97be"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "BildNBoolok"
-  },
-  {
-    "id": "birkblick",
-    "name": "Birkblick",
-    "aliases": [
-      "birkblick",
-      "bangboo_birkblick",
-      "Birkblick Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "images/Birkblick Portrait.png",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "16f55ced",
-            "position_vb": "aa3420e5",
-            "texcoord_vb": "c461b3d3",
-            "blend_vb": "eafdf892",
-            "draw_vb": "12be1d51"
-          },
-          "Body": {
-            "ib": "bf87baf8",
-            "position_vb": "49f1c78f",
-            "texcoord_vb": "2761b274",
-            "blend_vb": "9e9d3e2f",
-            "draw_vb": "56fa5e80",
-            "textures": {
-              "AmbientMap": "2b6165b7",
-              "Diffuse": "1a77ca12",
-              "MaterialMap": "9f8971e5"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "440e56a4",
-                "bd0f69b0",
-                "56fda824"
-              ],
-              "Diffuse": [
-                "19b9d71a",
-                "795435d1",
-                "64df7355"
-              ],
-              "MaterialMap": [
-                "35acade9",
-                "d1cc637e",
-                "d1f73f87"
-              ]
-            }
-          },
-          "Weapon": {
-            "ib": "05ae03e7",
-            "position_vb": "a7a97742",
-            "texcoord_vb": "c5c6b789",
-            "blend_vb": "00bd29f6",
-            "draw_vb": "986ea5ba",
-            "textures": {
-              "AmbientMap": "5254b683",
-              "Diffuse": "1852c7b8",
-              "MaterialMap": "ef30f0b3"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "f42e1900",
-                "2be05437",
-                "55be55e4"
-              ],
-              "Diffuse": [
-                "e86a0e0d",
-                "b29612dc",
-                "4c99dea4"
-              ],
-              "MaterialMap": [
-                "a3472c38",
-                "33b40458",
-                "41eeecd5"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Birkblick"
-  },
-  {
-    "id": "booparazzi",
-    "name": "Booparazzi",
-    "aliases": [
-      "booparazzi",
-      "bangboo_booparazzi",
-      "Booparazzi Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "b55e5468",
-            "position_vb": "cfabfe0c",
-            "texcoord_vb": "9ca0ea40",
-            "blend_vb": "100fbf73",
-            "draw_vb": "0a877d89"
-          },
-          "Body": {
-            "ib": "1a7b42df",
-            "position_vb": "9e45d165",
-            "texcoord_vb": "ef31c6bc",
-            "blend_vb": "8b92f06a",
-            "draw_vb": "4eef5fa5",
-            "textures": {
-              "AmbientMap": "32c7e4f7",
-              "Diffuse": "f66fa769",
-              "MaterialMap": "22de4439"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "6f83cfb7",
-                "f5085e9e",
-                "d0a1bf32"
-              ],
-              "Diffuse": [
-                "59c33e95",
-                "fc5dffe5",
-                "ad048f59"
-              ],
-              "MaterialMap": [
-                "7bba1203",
-                "87aa9e92",
-                "d95deff3"
-              ]
-            }
-          },
-          "Weapon_01": {
-            "ib": "d48f54d9",
-            "position_vb": "09a05de5",
-            "texcoord_vb": "8115f789",
-            "blend_vb": "dc45d9a2",
-            "draw_vb": "f8861aa2"
-          },
-          "Weapon_02": {
-            "ib": "346ac2b9",
-            "position_vb": "d58a1fc9",
-            "texcoord_vb": "3236f7a5",
-            "blend_vb": "df5ef1d8",
-            "draw_vb": "4fc91f45"
-          },
-          "Weapon_03": {
-            "ib": "d6832911",
-            "position_vb": "daa6b741",
-            "texcoord_vb": "062bbb26",
-            "blend_vb": "2cbda100",
-            "draw_vb": "3d3955ef"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Booparazzi"
-  },
-  {
-    "id": "brawlerboo",
-    "name": "Brawlerboo",
-    "aliases": [
-      "brawlerboo",
-      "bangboo_brawlerboo",
-      "Brawlerboo Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "images/Brawlerboo Portrait.png",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "b55e5468",
-            "position_vb": "cfabfe0c",
-            "texcoord_vb": "3f7d847d",
-            "blend_vb": "100fbf73",
-            "draw_vb": "0a877d89"
-          },
-          "Body": {
-            "ib": "506cfea7",
-            "position_vb": "ecd8dd71",
-            "texcoord_vb": "33182760",
-            "blend_vb": "218ba30a",
-            "draw_vb": "0969d851",
-            "textures": {
-              "AmbientMap": "790b2a37",
-              "Diffuse": "8bbdea43",
-              "MaterialMap": "d23685f4"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "c6994227",
-                "1ecf7b79",
-                "1b62f9bc"
-              ],
-              "Diffuse": [
-                "c962d6f1",
-                "5939ccce",
-                "635a2931"
-              ],
-              "MaterialMap": [
-                "86fc44d6",
-                "54e5a3e5",
-                "d64ef224"
-              ]
-            }
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Brawlerboo"
-  },
-  {
-    "id": "charley",
-    "name": "Charley",
-    "aliases": [
-      "charley",
-      "bangboo_charley",
-      "Charley Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "9b96750f",
-            "position_vb": "37edb25a",
-            "texcoord_vb": "a18e42fa",
-            "blend_vb": "e5ffb68d",
-            "draw_vb": "db462a2f"
-          },
-          "Bangboo_Eyes_001_2": {
-            "ib": "11036ef7",
-            "position_vb": "90cb0783",
-            "texcoord_vb": "ebe44ace",
-            "blend_vb": "ba6de1cc",
-            "draw_vb": "c784bd14"
-          },
-          "Body": {
-            "ib": "ebdf4159",
-            "position_vb": "9ff19180",
-            "texcoord_vb": "b82a0359",
-            "blend_vb": "48eb1bd9",
-            "draw_vb": "524dd410",
-            "textures": {
-              "AmbientMap": "6429bf13",
-              "Diffuse": "43842ee2",
-              "MaterialMap": "76e78837"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "96b68c0b",
-                "327056c4",
-                "4e900e21"
-              ],
-              "Diffuse": [
-                "ad93a562",
-                "a26defb0",
-                "6f287142"
-              ],
-              "MaterialMap": [
-                "51a7d91b",
-                "3984c669",
-                "48ee7a24"
-              ]
-            }
-          },
-          "Weapon_1": {
-            "ib": "3bb912ed",
-            "position_vb": "ceed8003",
-            "texcoord_vb": "beb96745",
-            "blend_vb": "7cc82dd4",
-            "draw_vb": "c607352d"
-          },
-          "Weapon_2": {
-            "ib": "0432a773",
-            "position_vb": "260c0fcb",
-            "texcoord_vb": "335ea3e0",
-            "blend_vb": "0489b2b5",
-            "draw_vb": "381138fc"
-          },
-          "Weapon_3": {
-            "ib": "ec896a28",
-            "position_vb": "6f39c85c",
-            "texcoord_vb": "825d2951",
-            "blend_vb": "30b47cd6",
-            "draw_vb": "4d61e6f3"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Charley"
-  },
-  {
-    "id": "excaliboo",
-    "name": "Excaliboo",
-    "aliases": [
-      "excaliboo",
-      "bangboo_excaliboo",
-      "Excaliboo Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "images/Excaliboo Portrait.png",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "f738099b",
-            "position_vb": "28ae009c",
-            "texcoord_vb": "456fa1fc",
-            "blend_vb": "199a4c81",
-            "draw_vb": "ba8bde72"
-          },
-          "Body": {
-            "ib": "27450462",
-            "position_vb": "f89b7641",
-            "texcoord_vb": "cd5aa609",
-            "blend_vb": "b239ce4f",
-            "draw_vb": "26f1f4f0",
-            "textures": {
-              "AmbientMap": "ea0c5d40",
-              "Diffuse": "242c68dc",
-              "MaterialMap": "bb175a7f"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "022bba75",
-                "d0c28444",
-                "8a312c4c"
-              ],
-              "Diffuse": [
-                "f89103ec",
-                "bad31b2d",
-                "c20c9c80"
-              ],
-              "MaterialMap": [
-                "b8ad6556",
-                "433782cc",
-                "0a21f165"
-              ]
-            }
-          },
-          "Weapon_01": {
-            "ib": "4a8dc09e",
-            "position_vb": "3be6db2d",
-            "texcoord_vb": "b45f7a9e",
-            "blend_vb": "be46b1e0",
-            "draw_vb": "f3e2d803"
-          },
-          "Weapon_02": {
-            "ib": "21b4dddb",
-            "position_vb": "f3d1219f",
-            "texcoord_vb": "2a119278",
-            "blend_vb": "e858b826",
-            "draw_vb": "610eed7b"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Excaliboo"
-  },
-  {
-    "id": "ghost",
-    "name": "Ghost",
-    "aliases": [
-      "ghost",
-      "bangboo_ghost",
-      "Ghost Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "6030e115",
-            "position_vb": "43ec70e9",
-            "texcoord_vb": "d9a9dd46",
-            "blend_vb": "d573813d",
-            "draw_vb": "cd0ddcdf"
-          },
-          "Body": {
-            "ib": "2291525a",
-            "position_vb": "2342961e",
-            "texcoord_vb": "06a8fc45",
-            "blend_vb": "8a3c93da",
-            "draw_vb": "3504a228",
-            "textures": {
-              "AmbientMap": "24e74bb4",
-              "Diffuse": "6342fc4f",
-              "MaterialMap": "01088f94"
-            },
-            "texture_aliases": {
-              "AmbientMap": [
-                "32b085a0",
-                "1984bfc2",
-                "1106f307"
-              ],
-              "Diffuse": [
-                "5620a252",
-                "c9bf06b4",
-                "a6d8c7dc"
-              ],
-              "MaterialMap": [
-                "5fe2f8ec",
-                "5a6e1565",
-                "83cc3af5"
-              ]
-            }
-          },
-          "Mouth": {
-            "ib": "b9168814",
-            "position_vb": "11caf9e7",
-            "texcoord_vb": "f3bbec19",
-            "blend_vb": "fb36c78f",
-            "draw_vb": "ca9f101d"
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Ghost"
-  },
-  {
-    "id": "knightboo",
-    "name": "Knightboo",
-    "aliases": [
-      "knightboo",
-      "bangboo_knightboo",
-      "Knightboo Bangboo"
-    ],
-    "faction": "Bangboo",
-    "image_url": "images/Knightboo Portrait.png",
-    "base_skin_id": "default",
-    "skins": [
-      {
-        "id": "default",
-        "name": "Default",
-        "aliases": [
-          "default"
-        ],
-        "components": {
-          "Bangboo_Eyes_001": {
-            "ib": "b55e5468",
-            "position_vb": "cfabfe0c",
-            "texcoord_vb": "f8149441",
-            "blend_vb": "100fbf73",
-            "draw_vb": "0a877d89"
-          },
-          "Body": {
-            "ib": "bdf46002",
-            "position_vb": "8d151cb5",
-            "texcoord_vb": "e2556cbe",
-            "blend_vb": "adb430ef",
-            "draw_vb": "7b6f434e"
-          },
-          "SeparateMesh_Bangboo_Knightboo_Horse_Bangboo_Knightboo_Weapon": {
-            "ib": "67bc1669",
-            "position_vb": "51f9066e",
-            "texcoord_vb": "4bab9d5a",
-            "blend_vb": "268acbd1",
-            "draw_vb": "abb380d9",
-            "alt_hashes": []
-          }
-        },
-        "last_verified_version": "game_extract_3.4.0"
-      }
-    ],
-    "name_pt": "Knightboo"
+    "image_url": "images/Bangboo Magnetiboo Portrait.webp",
+    "rarity": "A"
   },
   {
     "id": "observaboo",
@@ -3158,10 +2318,12 @@
     "aliases": [
       "observaboo",
       "bangboo_observaboo",
-      "Observaboo Bangboo"
+      "Observaboo Bangboo",
+      "hiabangboo",
+      "HIABangboo Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Bangboo Observaboo Portrait.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3288,6 +2450,100 @@
     "name_pt": "Observaboo"
   },
   {
+    "id": "officer_cui",
+    "name": "Officer Cui",
+    "aliases": [
+      "officer_cui",
+      "Officer Cui Bangboo",
+      "bangboo_officercui",
+      "securityboo",
+      "Securityboo Bangboo"
+    ],
+    "faction": "Criminal Investigation Special Response Team",
+    "image_url": "images/Bangboo Officer Cui Portrait.webp",
+    "release_date": "2024-08-14",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "e53fea41",
+            "position_vb": "3391b0af",
+            "texcoord_vb": "97dcac8e",
+            "blend_vb": "2f6304e6",
+            "draw_vb": "d57d2c3f"
+          },
+          "Body": {
+            "ib": "141ca915",
+            "position_vb": "59dedb3a",
+            "texcoord_vb": "4523720b",
+            "blend_vb": "e8b7ed36",
+            "draw_vb": "d57bcad1",
+            "textures": {
+              "AmbientMap": "ec3bef00",
+              "Diffuse": "92118e0c",
+              "MaterialMap": "a83deaed"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "1a5ab0a7",
+                "09d9445d",
+                "40526811"
+              ],
+              "Diffuse": [
+                "748e2787",
+                "4f663199",
+                "033ddd8b"
+              ],
+              "MaterialMap": [
+                "ec2ca673",
+                "be7cc502",
+                "fa27c315"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "3e554f88",
+            "position_vb": "3ef9598a",
+            "texcoord_vb": "cc6ed5f1",
+            "blend_vb": "95c7292a",
+            "draw_vb": "9a791d81",
+            "textures": {
+              "AmbientMap": "ec8243bf",
+              "Diffuse": "8af98989",
+              "MaterialMap": "21a79b1f"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "e780a3f6",
+                "5c2bcad3",
+                "c1562781"
+              ],
+              "Diffuse": [
+                "c1d1361a",
+                "ca8993ac",
+                "7e10d46a"
+              ],
+              "MaterialMap": [
+                "700bf152",
+                "019bfd54",
+                "c45ce92f"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Officercui",
+    "rarity": "S"
+  },
+  {
     "id": "overtimeboo",
     "name": "Overtimeboo",
     "aliases": [
@@ -3296,7 +2552,7 @@
       "Overtimeboo Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "images/Overtimeboo Portrait.png",
+    "image_url": "images/Bangboo Overtimeboo Portrait.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3395,18 +2651,139 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Overtimeboo"
+    "name_pt": "Overtimeboo",
+    "rarity": "A"
+  },
+  {
+    "id": "paperboo",
+    "name": "Paperboo",
+    "aliases": [
+      "paperboo",
+      "Paperboo Bangboo",
+      "bangboo_paperboo"
+    ],
+    "faction": "Defense",
+    "image_url": "images/Bangboo Paperboo Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "3e733899",
+            "texcoord_vb": "8991da96",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
+          "Body": {
+            "ib": "d34b3aa1",
+            "position_vb": "999cc7bc",
+            "texcoord_vb": "c581854f",
+            "blend_vb": "663c4b07",
+            "draw_vb": "6381afa6",
+            "textures": {
+              "AmbientMap": "434b5a3f",
+              "Diffuse": "44e436be",
+              "MaterialMap": "90baa25a"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "240bb900",
+                "ea68e6c3",
+                "4557eadb"
+              ],
+              "Diffuse": [
+                "fb19d084",
+                "a30d88c4",
+                "66e8ee35"
+              ],
+              "MaterialMap": [
+                "3187d6ca",
+                "c48d3172",
+                "0cac50c8"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "3dbb0e08",
+            "position_vb": "7fa5a68b",
+            "texcoord_vb": "cfff68e8",
+            "blend_vb": "17587e14",
+            "draw_vb": "50ddf2d2"
+          },
+          "Weapon_02": {
+            "ib": "15b6a31b",
+            "position_vb": "b7f3e562",
+            "texcoord_vb": "d7a48717",
+            "blend_vb": "04705890",
+            "draw_vb": "8ed382ff"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Paperboo",
+    "rarity": "A"
+  },
+  {
+    "id": "penguinboo",
+    "name": "Penguinboo",
+    "aliases": [
+      "penguinboo",
+      "Penguinboo Bangboo",
+      "bangboo_penguinboo"
+    ],
+    "faction": "Ice",
+    "image_url": "images/Bangboo Penguinboo Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "4f2b130a",
+            "position_vb": "1d9c66d0",
+            "texcoord_vb": "df137990",
+            "blend_vb": "9d0368b4",
+            "draw_vb": "ba8bde72"
+          },
+          "Body": {
+            "ib": "3e6728e0",
+            "position_vb": "e08eae8a",
+            "texcoord_vb": "1a3cc1f1",
+            "blend_vb": "5ae91428",
+            "draw_vb": "f7f84b79"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Penguinboo",
+    "rarity": "A"
   },
   {
     "id": "phantomboo",
-    "name": "Phantomboo",
+    "name": "Robin",
     "aliases": [
       "phantomboo",
       "bangboo_phantomboo",
-      "Phantomboo Bangboo"
+      "Phantomboo Bangboo",
+      "robin",
+      "Robin Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Bangboo Robin Portrait.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3497,7 +2874,65 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Phantomboo"
+    "name_pt": "Phantomboo",
+    "rarity": "S"
+  },
+  {
+    "id": "plugaboo",
+    "name": "Plugaboo",
+    "aliases": [
+      "plugaboo",
+      "Plugaboo Bangboo",
+      "plugboo",
+      "bangboo_plugboo"
+    ],
+    "faction": "Electric",
+    "image_url": "images/Bangboo Plugaboo Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Body": {
+            "ib": "d02f7502",
+            "position_vb": "c8ef0fc6",
+            "texcoord_vb": "4f67ed62",
+            "blend_vb": "e5d25e90",
+            "draw_vb": "f9568bf7",
+            "textures": {
+              "AmbientMap": "3fa6094b",
+              "Diffuse": "0cb231e7",
+              "MaterialMap": "106d34d0"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "e6c43413",
+                "49479112",
+                "8eb31315"
+              ],
+              "Diffuse": [
+                "4f28ac4c",
+                "226016eb",
+                "2bb55581"
+              ],
+              "MaterialMap": [
+                "dc6a29c9",
+                "f7eedf8f",
+                "c2cd327b"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Plugboo",
+    "rarity": "S"
   },
   {
     "id": "pudding",
@@ -3508,7 +2943,7 @@
       "Pudding Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Bangboo Pudding Portrait.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3627,7 +3062,7 @@
       "Rabbit Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Bangboo Rabbit Portrait.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3747,6 +3182,146 @@
     "name_pt": "Rabbit"
   },
   {
+    "id": "red_moccus",
+    "name": "Red Moccus",
+    "aliases": [
+      "red_moccus",
+      "Red Moccus Bangboo",
+      "bangboo_redmoccus"
+    ],
+    "faction": "Sons of Calydon",
+    "image_url": "images/Bangboo Red Moccus Portrait.webp",
+    "release_date": "2024-09-25",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "84b6c806",
+            "position_vb": "1f719064",
+            "texcoord_vb": "d16fc055",
+            "blend_vb": "3bf8b136",
+            "draw_vb": "0183a3a6"
+          },
+          "Body": {
+            "ib": "0d2efbd7",
+            "position_vb": "5e184433",
+            "texcoord_vb": "cd125c1a",
+            "blend_vb": "151161af",
+            "draw_vb": "e591f187",
+            "textures": {
+              "AmbientMap": "fc589c1f",
+              "Diffuse": "57d12f32",
+              "MaterialMap": "68fa48b3"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "9e3a2eb4",
+                "a7e65abf",
+                "5cd9746a"
+              ],
+              "Diffuse": [
+                "cd32560e",
+                "aa96c05f",
+                "8e04ebdb"
+              ],
+              "MaterialMap": [
+                "8307487d",
+                "bc6b6d90",
+                "470efe27"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "5c92fcf6",
+            "position_vb": "4f03a672",
+            "texcoord_vb": "fc21a0da",
+            "blend_vb": "b08ba602",
+            "draw_vb": "0969d851"
+          },
+          "Weapon_02": {
+            "ib": "50e1f034",
+            "position_vb": "03b1c845",
+            "texcoord_vb": "c3ab9000",
+            "blend_vb": "77135e0f",
+            "draw_vb": "b536bd10"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "RedMoccus",
+    "rarity": "S"
+  },
+  {
+    "id": "resonaboo",
+    "name": "Resonaboo",
+    "aliases": [
+      "resonaboo",
+      "Resonaboo Bangboo",
+      "bangboo_resonaboo"
+    ],
+    "faction": "Ether",
+    "image_url": "images/Bangboo Resonaboo Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "24a8828b",
+            "position_vb": "a2a47051",
+            "texcoord_vb": "894eae1f",
+            "blend_vb": "4266a4c4",
+            "draw_vb": "0183a3a6"
+          },
+          "Body": {
+            "ib": "4fb1ae75",
+            "position_vb": "d6451189",
+            "texcoord_vb": "2b8fd7fc",
+            "blend_vb": "061f3da4",
+            "draw_vb": "50397b00",
+            "textures": {
+              "AmbientMap": "c0009f66",
+              "Diffuse": "76862a21",
+              "MaterialMap": "ad0331db"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "3f97cae2",
+                "398fa6b9",
+                "fd1d366f"
+              ],
+              "Diffuse": [
+                "af2f615d",
+                "437ce9b1",
+                "ef19c701"
+              ],
+              "MaterialMap": [
+                "4124f874",
+                "d07b1461",
+                "849fe57b"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Resonaboo",
+    "rarity": "S"
+  },
+  {
     "id": "robot",
     "name": "Robot",
     "aliases": [
@@ -3755,7 +3330,7 @@
       "Robot Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Bangboo Robot Portrait.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3878,15 +3453,208 @@
     "name_pt": "Robot"
   },
   {
+    "id": "rocketboo",
+    "name": "Rocketboo",
+    "aliases": [
+      "rocketboo",
+      "Rocketboo Bangboo",
+      "bangboo_rocketboo"
+    ],
+    "faction": "Belobog Heavy Industries",
+    "image_url": "images/Bangboo Rocketboo Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "bb231b90",
+            "texcoord_vb": "82f231f0",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
+          "Body": {
+            "ib": "1af87afb",
+            "position_vb": "97935da9",
+            "texcoord_vb": "cf14d255",
+            "blend_vb": "86e8be71",
+            "draw_vb": "038d996c",
+            "textures": {
+              "AmbientMap": "cdfc97d2",
+              "Diffuse": "451d6e10",
+              "MaterialMap": "0f7e6983"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "c969f0bc",
+                "9078ede3",
+                "ccb722bb"
+              ],
+              "Diffuse": [
+                "bb929e2b",
+                "fb400c5d",
+                "0c102d7c"
+              ],
+              "MaterialMap": [
+                "9084b1b9",
+                "7d047f26",
+                "066d46df"
+              ]
+            }
+          },
+          "Weapon": {
+            "ib": "8690d011",
+            "position_vb": "e1c64bc3",
+            "texcoord_vb": "710f7ba4",
+            "blend_vb": "60b48726",
+            "draw_vb": "6563d7a3",
+            "textures": {
+              "AmbientMap": "52a7646c",
+              "Diffuse": "ac8ef344",
+              "MaterialMap": "09f2c65e"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "0167dff8",
+                "f8686cad",
+                "1d53634d"
+              ],
+              "Diffuse": [
+                "9c39adbd",
+                "fc8d7b2a",
+                "803a7c8e"
+              ],
+              "MaterialMap": [
+                "27296d37",
+                "52a5a73d",
+                "913e01be"
+              ]
+            }
+          },
+          "Weapon_T": {
+            "ib": "924efc70",
+            "position_vb": "4becb18d",
+            "texcoord_vb": "640a249b",
+            "blend_vb": "a9bbc36f",
+            "draw_vb": "2034379e",
+            "textures": {
+              "AmbientMap": "52a7646c",
+              "Diffuse": "ac8ef344",
+              "MaterialMap": "09f2c65e"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "0167dff8",
+                "f8686cad",
+                "1d53634d"
+              ],
+              "Diffuse": [
+                "9c39adbd",
+                "fc8d7b2a",
+                "803a7c8e"
+              ],
+              "MaterialMap": [
+                "27296d37",
+                "52a5a73d",
+                "913e01be"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Rocketboo",
+    "rarity": "S"
+  },
+  {
+    "id": "safety",
+    "name": "Safety",
+    "aliases": [
+      "safety",
+      "Safety Bangboo",
+      "bangboo_safety"
+    ],
+    "faction": "Belobog Heavy Industries",
+    "image_url": "images/Bangboo Safety Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "4f2b130a",
+            "position_vb": "abe0b7be",
+            "texcoord_vb": "6c433add",
+            "blend_vb": "9d0368b4",
+            "draw_vb": "ba8bde72"
+          },
+          "Body": {
+            "ib": "3a482f37",
+            "position_vb": "51ca1e7a",
+            "texcoord_vb": "27b62bac",
+            "blend_vb": "2e326236",
+            "draw_vb": "2ea7c52f",
+            "textures": {
+              "AmbientMap": "5736ff02",
+              "Diffuse": "c1c52286",
+              "MaterialMap": "cd946ccb"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "dcfc4c36",
+                "3aa85c4d",
+                "a9181f59"
+              ],
+              "Diffuse": [
+                "e0fbba81",
+                "7ddcce23",
+                "8fb759c6"
+              ],
+              "MaterialMap": [
+                "7e79c6c1",
+                "75e338cb",
+                "207be8c3"
+              ]
+            }
+          },
+          "Car": {
+            "ib": "197e57b3",
+            "position_vb": "fef231cc",
+            "texcoord_vb": "69fb4682",
+            "blend_vb": "dcb7a14e",
+            "draw_vb": "5ddcd68f"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Safety",
+    "rarity": "S"
+  },
+  {
     "id": "sailorboo",
-    "name": "Sailorboo",
+    "name": "Miss Esme",
     "aliases": [
       "sailorboo",
       "bangboo_sailorboo",
-      "Sailorboo Bangboo"
+      "Sailorboo Bangboo",
+      "miss esme",
+      "Miss Esme Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Bangboo Miss Esme Portrait.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4014,18 +3782,168 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Sailorboo"
+    "name_pt": "Sailorboo",
+    "rarity": "S"
+  },
+  {
+    "id": "sharkboo",
+    "name": "Sharkboo",
+    "aliases": [
+      "sharkboo",
+      "Sharkboo Bangboo",
+      "bangboo_sharkboo"
+    ],
+    "faction": "Victoria Housekeeping Co.",
+    "image_url": "images/Bangboo Sharkboo Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "3e733899",
+            "texcoord_vb": "ba92fca0",
+            "blend_vb": "348ca508",
+            "draw_vb": "5df3bcd7"
+          },
+          "Body": {
+            "ib": "f502a761",
+            "position_vb": "3096414e",
+            "texcoord_vb": "9cc1b9bf",
+            "blend_vb": "330b1bdd",
+            "draw_vb": "0c42bee7",
+            "textures": {
+              "AmbientMap": "a88da90c",
+              "Diffuse": "56424e5a",
+              "MaterialMap": "e2b72e91"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "93deca74",
+                "11868005",
+                "a94202ea"
+              ],
+              "Diffuse": [
+                "0ea9fb94",
+                "b2981a46",
+                "278c58dc"
+              ],
+              "MaterialMap": [
+                "d6ffcf09",
+                "5022d653",
+                "7412abcc"
+              ]
+            }
+          },
+          "Weapon_01": {
+            "ib": "a29d0cef",
+            "position_vb": "cdd06b3f",
+            "texcoord_vb": "2a1d0d5a",
+            "blend_vb": "0f704b70",
+            "draw_vb": "01572433"
+          },
+          "Weapon_02": {
+            "ib": "657a8858",
+            "position_vb": "3cded529",
+            "texcoord_vb": "abe37e18",
+            "blend_vb": "19eba4e6",
+            "draw_vb": "530e6535"
+          },
+          "Weapon_03": {
+            "ib": "9c7e7d1b",
+            "position_vb": "42ae40a9",
+            "texcoord_vb": "a7e0630e",
+            "blend_vb": "33367bf5",
+            "draw_vb": "bc6791aa"
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Sharkboo",
+    "rarity": "S"
+  },
+  {
+    "id": "sumoboo",
+    "name": "Sumoboo",
+    "aliases": [
+      "sumoboo",
+      "Sumoboo Bangboo",
+      "bangboo_sumoboo"
+    ],
+    "faction": "Stun",
+    "image_url": "images/Bangboo Sumoboo Portrait.webp",
+    "release_date": "2024-07-04",
+    "base_skin_id": "default",
+    "skins": [
+      {
+        "id": "default",
+        "name": "Default",
+        "aliases": [
+          "default"
+        ],
+        "components": {
+          "Bangboo_Eyes_001": {
+            "ib": "ff08213d",
+            "position_vb": "bb231b90",
+            "texcoord_vb": "82f231f0",
+            "blend_vb": "cf23a922",
+            "draw_vb": "5df3bcd7"
+          },
+          "Body": {
+            "ib": "4ca2105a",
+            "position_vb": "d0f36252",
+            "texcoord_vb": "86c65451",
+            "blend_vb": "68e72aa2",
+            "draw_vb": "d0efedea",
+            "textures": {
+              "AmbientMap": "1f8bd622",
+              "Diffuse": "6070b7e3",
+              "MaterialMap": "3d2d6a95"
+            },
+            "texture_aliases": {
+              "AmbientMap": [
+                "8eb67149",
+                "f2d55e6f",
+                "da3d72d5"
+              ],
+              "Diffuse": [
+                "8b1432ed",
+                "6a9a2495",
+                "6feca953"
+              ],
+              "MaterialMap": [
+                "2dc50e38",
+                "02513eec",
+                "bd645704"
+              ]
+            }
+          }
+        },
+        "last_verified_version": "game_extract_3.4.0"
+      }
+    ],
+    "name_pt": "Sumoboo",
+    "rarity": "A"
   },
   {
     "id": "ultraboo",
-    "name": "Ultraboo",
+    "name": "Ultra Jake",
     "aliases": [
       "ultraboo",
       "bangboo_ultraboo",
-      "Ultraboo Bangboo"
+      "Ultraboo Bangboo",
+      "ultra jake",
+      "Ultra Jake Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Bangboo Ultra Jake Portrait.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4086,18 +4004,19 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Ultraboo"
+    "name_pt": "Ultraboo",
+    "rarity": "S"
   },
   {
-    "id": "yaya",
-    "name": "YaYa",
+    "id": "sprout",
+    "name": "Sprout",
     "aliases": [
+      "sprout",
+      "Sprout Bangboo",
       "yaya",
       "bangboo_yaya",
       "YaYa Bangboo"
     ],
-    "faction": "Bangboo",
-    "image_url": "",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4161,6 +4080,8 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "YaYa"
+    "image_url": "images/Bangboo Sprout Portrait.webp",
+    "name_pt": "YaYa",
+    "rarity": "S"
   }
 ]

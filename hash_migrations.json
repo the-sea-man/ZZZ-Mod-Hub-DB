@@ -1,7 +1,7 @@
 {
   "version": "3.4",
-  "total_rules": 5528,
-  "total_migrations": 772,
+  "total_rules": 5519,
+  "total_migrations": 763,
   "modules_processed": 100,
   "rules": {
     "d131acb1": {
@@ -113650,21 +113650,6 @@
         }
       ]
     },
-    "05a692cc": {
-      "hash": "05a692cc",
-      "character": "Lindverne",
-      "description": "Lindverne Moonlit Promenade Body_1 AmbientMap (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4",
-      "actions": [
-        {
-          "type": "update_hash",
-          "new_hash": "a4929f7c",
-          "source": "Lindverne",
-          "description": "Lindverne Moonlit Promenade Body_1 AmbientMap (3.4)"
-        }
-      ]
-    },
     "070721c3": {
       "hash": "070721c3",
       "character": "PracticedPerfection",
@@ -113755,21 +113740,6 @@
         }
       ]
     },
-    "1855c6a0": {
-      "hash": "1855c6a0",
-      "character": "Lindverne",
-      "description": "Lindverne Moonlit Promenade Body_1 MaterialMap (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4",
-      "actions": [
-        {
-          "type": "update_hash",
-          "new_hash": "6fc8a0ef",
-          "source": "Lindverne",
-          "description": "Lindverne Moonlit Promenade Body_1 MaterialMap (3.4)"
-        }
-      ]
-    },
     "187af499": {
       "hash": "187af499",
       "character": "Sunbringer",
@@ -113827,21 +113797,6 @@
           "new_hash": "f2112ff5",
           "source": "Lindverne",
           "description": "Lindverne Vestiges of Dawn Face position_vb (3.4)"
-        }
-      ]
-    },
-    "1cedaed1": {
-      "hash": "1cedaed1",
-      "character": "Remielle",
-      "description": "Remielle Feathered Murmurs Face position_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4",
-      "actions": [
-        {
-          "type": "update_hash",
-          "new_hash": "c94f02e6",
-          "source": "Remielle",
-          "description": "Remielle Feathered Murmurs Face position_vb (3.4)"
         }
       ]
     },
@@ -114085,42 +114040,6 @@
         }
       ]
     },
-    "52587c5e": {
-      "hash": "52587c5e",
-      "character": "Sunbringer",
-      "description": "Sunbringer Vestiges of Dawn Eyebrow position_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4",
-      "actions": [
-        {
-          "type": "update_hash",
-          "new_hash": "a9810423",
-          "source": "Sunbringer",
-          "description": "Sunbringer Vestiges of Dawn Eyebrow position_vb (3.4)"
-        }
-      ]
-    },
-    "52b32532": {
-      "hash": "52b32532",
-      "character": "Alice",
-      "description": "Alice Celestian Etiquette Face draw_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4",
-      "actions": [
-        {
-          "type": "update_hash",
-          "new_hash": "70088a4a",
-          "source": "Alice",
-          "description": "Alice Celestian Etiquette Face draw_vb (3.4)"
-        },
-        {
-          "type": "update_hash",
-          "new_hash": "70088a4a",
-          "source": "Lindverne",
-          "description": "Lindverne Moonlit Promenade Body_2 draw_vb (3.4)"
-        }
-      ]
-    },
     "55e8e297": {
       "hash": "55e8e297",
       "character": "Lindverne",
@@ -114361,21 +114280,6 @@
         }
       ]
     },
-    "8c1eecb6": {
-      "hash": "8c1eecb6",
-      "character": "Lindverne",
-      "description": "Lindverne Moonlit Promenade Body_1 Diffuse (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4",
-      "actions": [
-        {
-          "type": "update_hash",
-          "new_hash": "96223f83",
-          "source": "Lindverne",
-          "description": "Lindverne Moonlit Promenade Body_1 Diffuse (3.4)"
-        }
-      ]
-    },
     "8c44df4f": {
       "hash": "8c44df4f",
       "character": "Dracaene",
@@ -114448,21 +114352,6 @@
           "new_hash": "053f7536",
           "source": "Lindverne",
           "description": "Lindverne Vestiges of Dawn Face position_vb (3.4)"
-        }
-      ]
-    },
-    "a03a0875": {
-      "hash": "a03a0875",
-      "character": "Lahmu",
-      "description": "Lahmu 01 draw_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4",
-      "actions": [
-        {
-          "type": "update_hash",
-          "new_hash": "c21188c3",
-          "source": "Lahmu",
-          "description": "Lahmu 01 draw_vb (3.4)"
         }
       ]
     },
@@ -114786,21 +114675,6 @@
         }
       ]
     },
-    "db36da06": {
-      "hash": "db36da06",
-      "character": "Remielle",
-      "description": "Remielle Feathered Murmurs Eyebrow position_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4",
-      "actions": [
-        {
-          "type": "update_hash",
-          "new_hash": "fc375434",
-          "source": "Remielle",
-          "description": "Remielle Feathered Murmurs Eyebrow position_vb (3.4)"
-        }
-      ]
-    },
     "dd2422e7": {
       "hash": "dd2422e7",
       "character": "Lindverne",
@@ -115008,21 +114882,6 @@
           "new_hash": "d13a1ab0",
           "source": "Mushussu",
           "description": "Mushussu Body_01 position_vb (3.4)"
-        }
-      ]
-    },
-    "fe86fc3f": {
-      "hash": "fe86fc3f",
-      "character": "ZhuYuan",
-      "description": "ZhuYuan Suppressor of Evil Body draw_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4",
-      "actions": [
-        {
-          "type": "update_hash",
-          "new_hash": "291f7f5a",
-          "source": "ZhuYuan",
-          "description": "ZhuYuan Suppressor of Evil Body draw_vb (3.4)"
         }
       ]
     },
@@ -120357,14 +120216,6 @@
       "version_to": "3.4"
     },
     {
-      "old_hash": "05a692cc",
-      "new_hash": "a4929f7c",
-      "character": "Lindverne",
-      "component": "Lindverne Moonlit Promenade Body_1 AmbientMap (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4"
-    },
-    {
       "old_hash": "070721c3",
       "new_hash": "06abc3a2",
       "character": "PracticedPerfection",
@@ -120413,14 +120264,6 @@
       "version_to": "3.4"
     },
     {
-      "old_hash": "1855c6a0",
-      "new_hash": "6fc8a0ef",
-      "character": "Lindverne",
-      "component": "Lindverne Moonlit Promenade Body_1 MaterialMap (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4"
-    },
-    {
       "old_hash": "187af499",
       "new_hash": "63199d06",
       "character": "Sunbringer",
@@ -120449,14 +120292,6 @@
       "new_hash": "f2112ff5",
       "character": "Lindverne",
       "component": "Lindverne Vestiges of Dawn Face position_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4"
-    },
-    {
-      "old_hash": "1cedaed1",
-      "new_hash": "c94f02e6",
-      "character": "Remielle",
-      "component": "Remielle Feathered Murmurs Face position_vb (3.4)",
       "version_from": "3.3",
       "version_to": "3.4"
     },
@@ -120597,22 +120432,6 @@
       "version_to": "3.4"
     },
     {
-      "old_hash": "52587c5e",
-      "new_hash": "a9810423",
-      "character": "Sunbringer",
-      "component": "Sunbringer Vestiges of Dawn Eyebrow position_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4"
-    },
-    {
-      "old_hash": "52b32532",
-      "new_hash": "70088a4a",
-      "character": "Alice",
-      "component": "Alice Celestian Etiquette Face draw_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4"
-    },
-    {
       "old_hash": "55e8e297",
       "new_hash": "c03835f3",
       "character": "Lindverne",
@@ -120749,14 +120568,6 @@
       "version_to": "3.4"
     },
     {
-      "old_hash": "8c1eecb6",
-      "new_hash": "96223f83",
-      "character": "Lindverne",
-      "component": "Lindverne Moonlit Promenade Body_1 Diffuse (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4"
-    },
-    {
       "old_hash": "8c44df4f",
       "new_hash": "d5346e02",
       "character": "Dracaene",
@@ -120793,14 +120604,6 @@
       "new_hash": "053f7536",
       "character": "Lindverne",
       "component": "Lindverne Vestiges of Dawn Face position_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4"
-    },
-    {
-      "old_hash": "a03a0875",
-      "new_hash": "c21188c3",
-      "character": "Lahmu",
-      "component": "Lahmu 01 draw_vb (3.4)",
       "version_from": "3.3",
       "version_to": "3.4"
     },
@@ -120957,14 +120760,6 @@
       "version_to": "3.4"
     },
     {
-      "old_hash": "db36da06",
-      "new_hash": "fc375434",
-      "character": "Remielle",
-      "component": "Remielle Feathered Murmurs Eyebrow position_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4"
-    },
-    {
       "old_hash": "dd2422e7",
       "new_hash": "482b0998",
       "character": "Lindverne",
@@ -121073,14 +120868,6 @@
       "new_hash": "d13a1ab0",
       "character": "Mushussu",
       "component": "Mushussu Body_01 position_vb (3.4)",
-      "version_from": "3.3",
-      "version_to": "3.4"
-    },
-    {
-      "old_hash": "fe86fc3f",
-      "new_hash": "291f7f5a",
-      "character": "ZhuYuan",
-      "component": "ZhuYuan Suppressor of Evil Body draw_vb (3.4)",
       "version_from": "3.3",
       "version_to": "3.4"
     },
