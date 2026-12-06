@@ -1527,7 +1527,8 @@
           }
         }
       }
-    ]
+    ],
+    "image_url": "images/Ariel Portrait.png"
   },
   {
     "id": "baddieboo",
@@ -1599,7 +1600,8 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Baddieboo"
+    "name_pt": "Baddieboo",
+    "image_url": "images/Baddieboo Portrait.png"
   },
   {
     "id": "bangvolver",
@@ -1685,7 +1687,8 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Bangvolver"
+    "name_pt": "Bangvolver",
+    "image_url": "images/Bangvolver Portrait.png"
   },
   {
     "id": "boollseye",
@@ -1757,7 +1760,8 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Boollseye"
+    "name_pt": "Boollseye",
+    "image_url": "images/Boollseye Portrait.png"
   },
   {
     "id": "booressure",
@@ -1822,7 +1826,8 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Booressure"
+    "name_pt": "Booressure",
+    "image_url": "images/Booressure Portrait.png"
   },
   {
     "id": "cryboo",
@@ -1909,7 +1914,8 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Cryboo"
+    "name_pt": "Cryboo",
+    "image_url": "images/Cryboo Portrait.png"
   },
   {
     "id": "electroboo",
@@ -1945,7 +1951,8 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Electroboo"
+    "name_pt": "Electroboo",
+    "image_url": "images/Electroboo Portrait.png"
   },
   {
     "id": "hiabangboo",
@@ -2065,7 +2072,8 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Magnetiboo"
+    "name_pt": "Magnetiboo",
+    "image_url": "images/Magnetiboo Portrait.png"
   },
   {
     "id": "securityboo",
@@ -2150,7 +2158,8 @@
           }
         }
       }
-    ]
+    ],
+    "image_url": "images/Sprout Portrait.png"
   },
   {
     "id": "agentgulliver",
@@ -2161,7 +2170,7 @@
       "Agent Gulliver Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Agent Gulliver Portrait.png",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2422,7 +2431,7 @@
       "Belion Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Belion Portrait.png",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2490,7 +2499,7 @@
       "Biggest Fan Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Biggest Fan Portrait.png",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2580,7 +2589,7 @@
       "Bild N. Boolok Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Bild N. Boolok Portrait.png",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2640,7 +2649,7 @@
       "Birkblick Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Birkblick Portrait.png",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2812,7 +2821,7 @@
       "Brawlerboo Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Brawlerboo Portrait.png",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2962,7 +2971,7 @@
       "Excaliboo Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Excaliboo Portrait.png",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3105,7 +3114,7 @@
       "Knightboo Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Knightboo Portrait.png",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3287,7 +3296,7 @@
       "Overtimeboo Bangboo"
     ],
     "faction": "Bangboo",
-    "image_url": "",
+    "image_url": "images/Overtimeboo Portrait.png",
     "base_skin_id": "default",
     "skins": [
       {
