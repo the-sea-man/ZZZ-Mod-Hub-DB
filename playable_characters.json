@@ -861,7 +861,8 @@
         }
       ],
       "game_id": 1401,
-      "name_pt": "Alice Thymefield"
+      "name_pt": "Alice Thymefield",
+      "weapon_image_url": "images/Weapon Alice Thymefield.webp"
     },
     {
       "id": "anby_demara",
@@ -1052,7 +1053,8 @@
         }
       ],
       "game_id": 1011,
-      "name_pt": "Anby Demara"
+      "name_pt": "Anby Demara",
+      "weapon_image_url": "images/Weapon Anby Demara.webp"
     },
     {
       "id": "anton_ivanov",
@@ -1246,7 +1248,8 @@
         }
       ],
       "game_id": 1111,
-      "name_pt": "Anton Ivanov"
+      "name_pt": "Anton Ivanov",
+      "weapon_image_url": "images/Weapon Anton Ivanov.webp"
     },
     {
       "id": "aria",
@@ -1876,7 +1879,8 @@
       "alternate_forms": [
         "aria_robot"
       ],
-      "name_pt": "Aria"
+      "name_pt": "Aria",
+      "weapon_image_url": "images/Weapon Aria.webp"
     },
     {
       "id": "asaba_harumasa",
@@ -2311,7 +2315,8 @@
         }
       ],
       "game_id": 1201,
-      "name_pt": "Asaba Harumasa"
+      "name_pt": "Asaba Harumasa",
+      "weapon_image_url": "images/Weapon Asaba Harumasa.webp"
     },
     {
       "id": "astra_yao",
@@ -2720,7 +2725,8 @@
         }
       ],
       "game_id": 1311,
-      "name_pt": "Astra Yao"
+      "name_pt": "Astra Yao",
+      "weapon_image_url": "images/Weapon Astra Yao.webp"
     },
     {
       "id": "banyue",
@@ -2970,7 +2976,8 @@
         }
       ],
       "game_id": 1471,
-      "name_pt": "Banyue"
+      "name_pt": "Banyue",
+      "weapon_image_url": "images/Weapon Banyue.webp"
     },
     {
       "id": "ben_bigger",
@@ -3108,7 +3115,8 @@
         }
       ],
       "game_id": 1121,
-      "name_pt": "Ben Bigger"
+      "name_pt": "Ben Bigger",
+      "weapon_image_url": "images/Weapon Ben Bigger.webp"
     },
     {
       "id": "billy_kid",
@@ -3310,7 +3318,8 @@
         }
       ],
       "game_id": 1081,
-      "name_pt": "Billy Kid"
+      "name_pt": "Billy Kid",
+      "weapon_image_url": "images/Weapon Billy Kid.webp"
     },
     {
       "id": "burnice_white",
@@ -3472,7 +3481,8 @@
         }
       ],
       "game_id": 1171,
-      "name_pt": "Burnice White"
+      "name_pt": "Burnice White",
+      "weapon_image_url": "images/Weapon Burnice White.webp"
     },
     {
       "id": "caesar_king",
@@ -3666,7 +3676,8 @@
         }
       ],
       "game_id": 1071,
-      "name_pt": "Caesar King"
+      "name_pt": "Caesar King",
+      "weapon_image_url": "images/Weapon Caesar King.webp"
     },
     {
       "id": "cissia",
@@ -4192,7 +4203,8 @@
         }
       ],
       "game_id": 1521,
-      "name_pt": "Císsia"
+      "name_pt": "Císsia",
+      "weapon_image_url": "images/Weapon Cissia.webp"
     },
     {
       "id": "corin_wickes",
@@ -4386,7 +4398,8 @@
         }
       ],
       "game_id": 1061,
-      "name_pt": "Corin Wickes"
+      "name_pt": "Corin Wickes",
+      "weapon_image_url": "images/Weapon Corin Wickes.webp"
     },
     {
       "id": "dialyn",
@@ -4702,7 +4715,8 @@
         }
       ],
       "game_id": 1481,
-      "name_pt": "Dialyn"
+      "name_pt": "Dialyn",
+      "weapon_image_url": "images/Weapon Dialyn.webp"
     },
     {
       "id": "ellen_joe",
@@ -5067,7 +5081,8 @@
         }
       ],
       "game_id": 1191,
-      "name_pt": "Ellen Joe"
+      "name_pt": "Ellen Joe",
+      "weapon_image_url": "images/Weapon Ellen Joe.webp"
     },
     {
       "id": "evelyn_chevalier",
@@ -5452,7 +5467,8 @@
         }
       ],
       "game_id": 1321,
-      "name_pt": "Evelyn Chevalier"
+      "name_pt": "Evelyn Chevalier",
+      "weapon_image_url": "images/Weapon Evelyn Chevalier.webp"
     },
     {
       "id": "grace_howard",
@@ -5687,7 +5703,8 @@
         }
       ],
       "game_id": 1181,
-      "name_pt": "Grace Howard"
+      "name_pt": "Grace Howard",
+      "weapon_image_url": "images/Weapon Grace Howard.webp"
     },
     {
       "id": "hoshimi_miyabi",
@@ -6296,7 +6313,8 @@
         }
       ],
       "game_id": 1091,
-      "name_pt": "Hoshimi Miyabi"
+      "name_pt": "Hoshimi Miyabi",
+      "weapon_image_url": "images/Weapon Hoshimi Miyabi.webp"
     },
     {
       "id": "hugo_vlad",
@@ -6673,7 +6691,8 @@
         }
       ],
       "game_id": 1291,
-      "name_pt": "Hugo Vlad"
+      "name_pt": "Hugo Vlad",
+      "weapon_image_url": "images/Weapon Hugo Vlad.webp"
     },
     {
       "id": "jane_doe",
@@ -7053,7 +7072,8 @@
         }
       ],
       "game_id": 1261,
-      "name_pt": "Jane Doe"
+      "name_pt": "Jane Doe",
+      "weapon_image_url": "images/Weapon Jane Doe.webp"
     },
     {
       "id": "ju_fufu",
@@ -7305,7 +7325,8 @@
         }
       ],
       "game_id": 1391,
-      "name_pt": "Ju Fufu"
+      "name_pt": "Ju Fufu",
+      "weapon_image_url": "images/Weapon Ju Fufu.webp"
     },
     {
       "id": "koleda_belobog",
@@ -7467,7 +7488,8 @@
         }
       ],
       "game_id": 1101,
-      "name_pt": "Koleda Belobog"
+      "name_pt": "Koleda Belobog",
+      "weapon_image_url": "images/Weapon Koleda Belobog.webp"
     },
     {
       "id": "komano_manato",
@@ -7846,7 +7868,8 @@
         }
       ],
       "game_id": 1441,
-      "name_pt": "Komano Manato"
+      "name_pt": "Komano Manato",
+      "weapon_image_url": "images/Weapon Komano Manato.webp"
     },
     {
       "id": "lighter",
@@ -8065,7 +8088,8 @@
         }
       ],
       "game_id": 1161,
-      "name_pt": "Lighter"
+      "name_pt": "Lighter",
+      "weapon_image_url": "images/Weapon Lighter.webp"
     },
     {
       "id": "lucia_elowen",
@@ -8347,7 +8371,8 @@
         }
       ],
       "game_id": 1451,
-      "name_pt": "Lúcia Elowen"
+      "name_pt": "Lúcia Elowen",
+      "weapon_image_url": "images/Weapon Lucia Elowen.webp"
     },
     {
       "id": "luciana_de_montefio",
@@ -9148,7 +9173,8 @@
         }
       ],
       "game_id": 1151,
-      "name_pt": "Luciana de Montefio"
+      "name_pt": "Luciana de Montefio",
+      "weapon_image_url": "images/Weapon Luciana de Montefio.webp"
     },
     {
       "id": "nangong_yu",
@@ -9708,7 +9734,8 @@
         }
       ],
       "game_id": 1511,
-      "name_pt": "Nangong Yu"
+      "name_pt": "Nangong Yu",
+      "weapon_image_url": "images/Weapon Nangong Yu.webp"
     },
     {
       "id": "nekomiya_mana",
@@ -9887,7 +9914,8 @@
         }
       ],
       "game_id": 1021,
-      "name_pt": "Nekomiya Mana"
+      "name_pt": "Nekomiya Mana",
+      "weapon_image_url": "images/Weapon Nekomiya Mana.webp"
     },
     {
       "id": "nicole_demara",
@@ -10303,7 +10331,8 @@
         }
       ],
       "game_id": 1031,
-      "name_pt": "Nicole Demara"
+      "name_pt": "Nicole Demara",
+      "weapon_image_url": "images/Weapon Nicole Demara.webp"
     },
     {
       "id": "norma_hollowell",
@@ -10749,7 +10778,8 @@
         }
       ],
       "game_id": 1571,
-      "name_pt": "Norma Hollowell"
+      "name_pt": "Norma Hollowell",
+      "weapon_image_url": "images/Weapon Norma Hollowell.webp"
     },
     {
       "id": "orphie_magnusson_magus",
@@ -11052,7 +11082,8 @@
         }
       ],
       "game_id": 1301,
-      "name_pt": "Orfeu Magnusson & Magus"
+      "name_pt": "Orfeu Magnusson & Magus",
+      "weapon_image_url": "images/Weapon Orphie Magnusson & Magus.webp"
     },
     {
       "id": "pan_yinhu",
@@ -11415,7 +11446,8 @@
         }
       ],
       "game_id": 1421,
-      "name_pt": "Pan Yinhu"
+      "name_pt": "Pan Yinhu",
+      "weapon_image_url": "images/Weapon Pan Yinhu.webp"
     },
     {
       "id": "piper_wheel",
@@ -11638,7 +11670,8 @@
         }
       ],
       "game_id": 1281,
-      "name_pt": "Piper Wheel"
+      "name_pt": "Piper Wheel",
+      "weapon_image_url": "images/Weapon Piper Wheel.webp"
     },
     {
       "id": "promeia",
@@ -12045,7 +12078,8 @@
         }
       ],
       "game_id": 1541,
-      "name_pt": "Promeia"
+      "name_pt": "Promeia",
+      "weapon_image_url": "images/Weapon Promeia.webp"
     },
     {
       "id": "pulchra_fellini",
@@ -12375,7 +12409,8 @@
         }
       ],
       "game_id": 1351,
-      "name_pt": "Pulchra Fellini"
+      "name_pt": "Pulchra Fellini",
+      "weapon_image_url": "images/Weapon Pulchra Fellini.webp"
     },
     {
       "id": "pyrois",
@@ -12581,7 +12616,8 @@
         }
       ],
       "game_id": 1551,
-      "name_pt": "Pyrois"
+      "name_pt": "Pyrois",
+      "weapon_image_url": "images/Weapon Pyrois.webp"
     },
     {
       "id": "qingyi",
@@ -12771,7 +12807,8 @@
         }
       ],
       "game_id": 1251,
-      "name_pt": "Qingyi"
+      "name_pt": "Qingyi",
+      "weapon_image_url": "images/Weapon Qingyi.webp"
     },
     {
       "id": "remielle_dan",
@@ -14439,7 +14476,8 @@
         }
       ],
       "game_id": 1581,
-      "name_pt": "Remielle Dan"
+      "name_pt": "Remielle Dan",
+      "weapon_image_url": "images/Weapon Remielle Dan.webp"
     },
     {
       "id": "seed",
@@ -14749,7 +14787,8 @@
         }
       ],
       "game_id": 1461,
-      "name_pt": "Seed"
+      "name_pt": "Seed",
+      "weapon_image_url": "images/Weapon Seed.webp"
     },
     {
       "id": "seth_lowell",
@@ -14940,7 +14979,8 @@
         }
       ],
       "game_id": 1271,
-      "name_pt": "Seth Lowell"
+      "name_pt": "Seth Lowell",
+      "weapon_image_url": "images/Weapon Seth Lowell.webp"
     },
     {
       "id": "soldier_0_anby",
@@ -15133,7 +15173,8 @@
         }
       ],
       "game_id": 1381,
-      "name_pt": "Soldado N.º 0 - Anby"
+      "name_pt": "Soldado N.º 0 - Anby",
+      "weapon_image_url": "images/Weapon Soldier 0 - Anby.webp"
     },
     {
       "id": "soldier_11",
@@ -15302,7 +15343,8 @@
         }
       ],
       "game_id": 1041,
-      "name_pt": "N.º 11"
+      "name_pt": "N.º 11",
+      "weapon_image_url": "images/Weapon Soldier 11.webp"
     },
     {
       "id": "soukaku",
@@ -15480,7 +15522,8 @@
         }
       ],
       "game_id": 1131,
-      "name_pt": "Soukaku"
+      "name_pt": "Soukaku",
+      "weapon_image_url": "images/Weapon Soukaku.webp"
     },
     {
       "id": "starlight_billy_kid",
@@ -15926,7 +15969,8 @@
         }
       ],
       "game_id": 1531,
-      "name_pt": "Billy Estelar"
+      "name_pt": "Billy Estelar",
+      "weapon_image_url": "images/Weapon Starlight - Billy Kid.webp"
     },
     {
       "id": "sunna",
@@ -16634,7 +16678,8 @@
         }
       ],
       "game_id": 1491,
-      "name_pt": "Sunna"
+      "name_pt": "Sunna",
+      "weapon_image_url": "images/Weapon Sunna.webp"
     },
     {
       "id": "trigger",
@@ -16894,7 +16939,8 @@
         }
       ],
       "game_id": 1361,
-      "name_pt": "Trigger"
+      "name_pt": "Trigger",
+      "weapon_image_url": "images/Weapon Trigger.webp"
     },
     {
       "id": "tsukishiro_yanagi",
@@ -17146,7 +17192,8 @@
         }
       ],
       "game_id": 1221,
-      "name_pt": "Tsukishiro Yanagi"
+      "name_pt": "Tsukishiro Yanagi",
+      "weapon_image_url": "images/Weapon Tsukishiro Yanagi.webp"
     },
     {
       "id": "ukinami_yuzuha",
@@ -17717,7 +17764,8 @@
         }
       ],
       "game_id": 1411,
-      "name_pt": "Ukinami Yuzuha"
+      "name_pt": "Ukinami Yuzuha",
+      "weapon_image_url": "images/Weapon Ukinami Yuzuha.webp"
     },
     {
       "id": "velina_airgid",
@@ -18179,7 +18227,8 @@
         }
       ],
       "game_id": 1561,
-      "name_pt": "Velina Airgid"
+      "name_pt": "Velina Airgid",
+      "weapon_image_url": "images/Weapon Velina Airgid.webp"
     },
     {
       "id": "vivian_banshee",
@@ -18793,7 +18842,8 @@
         }
       ],
       "game_id": 1331,
-      "name_pt": "Vivian Banshee"
+      "name_pt": "Vivian Banshee",
+      "weapon_image_url": "images/Weapon Vivian Banshee.webp"
     },
     {
       "id": "von_lycaon",
@@ -18989,7 +19039,8 @@
         }
       ],
       "game_id": 1141,
-      "name_pt": "Von Lycaon"
+      "name_pt": "Von Lycaon",
+      "weapon_image_url": "images/Weapon Von Lycaon.webp"
     },
     {
       "id": "ye_shunguang",
@@ -20457,7 +20508,8 @@
         }
       ],
       "game_id": 1431,
-      "name_pt": "Ye Shunguang"
+      "name_pt": "Ye Shunguang",
+      "weapon_image_url": "images/Weapon Ye Shunguang.webp"
     },
     {
       "id": "yidhari_murphy",
@@ -20676,7 +20728,8 @@
         }
       ],
       "game_id": 1051,
-      "name_pt": "Yidhari Murphy"
+      "name_pt": "Yidhari Murphy",
+      "weapon_image_url": "images/Weapon Yidhari Murphy.webp"
     },
     {
       "id": "yixuan",
@@ -21430,7 +21483,8 @@
         }
       ],
       "game_id": 1341,
-      "name_pt": "Zhao"
+      "name_pt": "Zhao",
+      "weapon_image_url": "images/Weapon Zhao.webp"
     },
     {
       "id": "zhu_yuan",
@@ -21916,7 +21970,8 @@
         }
       ],
       "game_id": 1241,
-      "name_pt": "Zhu Yuan"
+      "name_pt": "Zhu Yuan",
+      "weapon_image_url": "images/Weapon Zhu Yuan.webp"
     },
     {
       "id": "belle",
@@ -25280,7 +25335,8 @@
         }
       ],
       "game_id": 1591,
-      "name_pt": "Sigrid de L'Azur"
+      "name_pt": "Sigrid de L'Azur",
+      "weapon_image_url": "images/Weapon Sigrid de L'Azur.webp"
     },
     {
       "id": "claret_flint",
@@ -25577,7 +25633,8 @@
         }
       ],
       "game_id": 1611,
-      "name_pt": "Claret Flint"
+      "name_pt": "Claret Flint",
+      "weapon_image_url": "images/Weapon Claret Flint.webp"
     },
     {
       "id": "roxy_ifrita_pryce",
@@ -25970,7 +26027,8 @@
         }
       ],
       "game_id": 1621,
-      "name_pt": "Roxy Ifrita Pryce"
+      "name_pt": "Roxy Ifrita Pryce",
+      "weapon_image_url": "images/Weapon Roxy Ifrita Pryce.webp"
     },
     {
       "id": "phoenix_reffaella",
@@ -26709,7 +26767,8 @@
         }
       ],
       "game_id": 1641,
-      "name_pt": "Phoenix Rafaella"
+      "name_pt": "Phoenix Rafaella",
+      "weapon_image_url": "images/Weapon Phoenix Reffaella.webp"
     },
     {
       "id": "severian_lowell",
@@ -27314,7 +27373,8 @@
         }
       ],
       "game_id": 1631,
-      "name_pt": "Severian Lowell"
+      "name_pt": "Severian Lowell",
+      "weapon_image_url": "images/Weapon Severian Lowell.webp"
     },
     {
       "id": "sunbringer",
@@ -28043,7 +28103,8 @@
         "lindverne",
         "dracaene"
       ],
-      "name_pt": "Alvorada"
+      "name_pt": "Alvorada",
+      "weapon_image_url": "images/Weapon Eldreda.webp"
     },
     {
       "id": "kafka",
@@ -28458,7 +28519,8 @@
         }
       ],
       "game_id": 1651,
-      "name_pt": "Kafka"
+      "name_pt": "Kafka",
+      "weapon_image_url": "images/Weapon Kafka.webp"
     },
     {
       "id": "robin",
@@ -29062,7 +29124,8 @@
         }
       ],
       "game_id": 1661,
-      "name_pt": "Robin"
+      "name_pt": "Robin",
+      "weapon_image_url": "images/Weapon Robin.webp"
     },
     {
       "id": "aria_robot",
@@ -29478,7 +29541,8 @@
         "energetic_idol",
         "discordant_note"
       ],
-      "name_pt": "Aria"
+      "name_pt": "Aria",
+      "weapon_image_url": "images/Weapon Aria (Robot).webp"
     },
     {
       "id": "lindverne",
@@ -30062,7 +30126,8 @@
       "game_id": 1602,
       "parent_character_id": "sunbringer",
       "form_type": "teenage",
-      "name_pt": "Lindverne Alvorada"
+      "name_pt": "Lindverne Alvorada",
+      "weapon_image_url": "images/Weapon Lindverne.webp"
     },
     {
       "id": "dracaene",
@@ -30578,7 +30643,8 @@
       ],
       "game_id": 1603,
       "parent_character_id": "sunbringer",
-      "form_type": "child"
+      "form_type": "child",
+      "weapon_image_url": "images/Weapon Dracaene.webp"
     }
   ]
 }

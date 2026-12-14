@@ -1,5 +1,27 @@
 [
   {
+    "id": "2.3.3-release",
+    "date": "2026-12-13T21:48:19Z",
+    "title": "Fairy's Secret Folder 2.3.3 is out",
+    "message": "Built from your feedback on 2.3.2: mods can turn on the mods they need, updates keep your names, notes, tags and presets, in-game save slots go up to 9 and stay saved, and F10 is quick again with the in-game menu on.",
+    "title_pt_BR": "Fairy's Secret Folder 2.3.3 chegou",
+    "message_pt_BR": "Feita com o feedback de vocês sobre a 2.3.2: mods podem ligar os mods de que precisam, atualizações mantêm nomes, notas, tags e predefinições, os slots de salvamento no jogo vão até 9 e não somem, e o F10 volta a ser rápido com o menu no jogo ligado.",
+    "title_zh": "Fairy's Secret Folder 2.3.3 已发布",
+    "message_zh": "根据大家对 2.3.2 的反馈制作：Mod 可以连同所需的 Mod 一起开启，更新会保留名称、备注、标签和预设，游戏内存档槽增加到 9 个且不再丢失，开启游戏内菜单时 F10 也重新变快了。",
+    "title_es": "Fairy's Secret Folder 2.3.3 ya está aquí",
+    "message_es": "Hecha con sus comentarios sobre la 2.3.2: los mods pueden encender los mods que necesitan, las actualizaciones conservan nombres, notas, etiquetas y perfiles, las ranuras de guardado en el juego llegan a 9 y no se vacían, y F10 vuelve a ser rápido con el menú del juego activado.",
+    "title_ja": "Fairy's Secret Folder 2.3.3 公開",
+    "message_ja": "2.3.2 へのフィードバックから生まれたアップデートです。Mod が必要な Mod を一緒にオンにでき、アップデートしても名前・メモ・タグ・プリセットが残り、ゲーム内セーブスロットは 9 個に増えて消えなくなり、ゲーム内メニューをオンにしても F10 がまた速くなりました。",
+    "title_ko": "Fairy's Secret Folder 2.3.3 출시",
+    "message_ko": "2.3.2에 대한 피드백으로 만든 업데이트입니다. 모드가 필요한 모드를 함께 켜고, 업데이트해도 이름·메모·태그·프리셋이 남으며, 게임 내 저장 슬롯이 9개로 늘고 사라지지 않고, 게임 내 메뉴를 켜도 F10이 다시 빨라졌습니다.",
+    "title_ru": "Вышла Fairy's Secret Folder 2.3.3",
+    "message_ru": "Сделано по вашим отзывам о 2.3.2: моды включают нужные им моды, обновления сохраняют имена, заметки, теги и пресеты, слотов сохранения в игре стало 9 и они не пропадают, а F10 снова быстрый с внутриигровым меню.",
+    "title_th": "Fairy's Secret Folder 2.3.3 มาแล้ว",
+    "message_th": "ทำจากความคิดเห็นของทุกคนต่อ 2.3.2: ม็อดเปิดม็อดที่ต้องใช้ไปพร้อมกันได้ อัปเดตแล้วชื่อ โน้ต แท็ก และพรีเซ็ตยังอยู่ ช่องบันทึกในเกมเพิ่มเป็น 9 ช่องและไม่หาย และ F10 กลับมาเร็วแม้เปิดเมนูในเกม",
+    "title_zh_TW": "Fairy's Secret Folder 2.3.3 已發布",
+    "message_zh_TW": "根據大家對 2.3.2 的回饋製作：Mod 可以連同所需的 Mod 一起開啟，更新會保留名稱、備註、標籤和預設，遊戲內存檔槽增加到 9 個且不再遺失，開啟遊戲內選單時 F10 也重新變快了。"
+  },
+  {
     "id": "2.3.2-release",
     "date": "2026-12-05T02:40:09Z",
     "title": "Fairy's Secret Folder 2.3.2 is out",
