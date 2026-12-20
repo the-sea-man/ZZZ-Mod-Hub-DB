@@ -633,7 +633,7 @@
       "A NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC A.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -708,7 +708,7 @@
       "Amy NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Amy.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -832,7 +832,7 @@
       "A-Shuo NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC A-Shuo.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -908,14 +908,15 @@
   },
   {
     "id": "bellechild",
-    "name": "BelleChild",
+    "name": "Belle (Child)",
     "aliases": [
       "bellechild",
       "npc_bellechild",
-      "BelleChild NPC"
+      "BelleChild NPC",
+      "belle (child)"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Belle (Child).webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1009,7 +1010,7 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "BelleChild"
+    "name_pt": "Belle (Criança)"
   },
   {
     "id": "bertha",
@@ -1020,7 +1021,7 @@
       "Bertha NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Bertha.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1105,7 +1106,7 @@
       "Big Daddy NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Big Daddy.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1166,7 +1167,7 @@
       "Damian NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Damian.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1279,7 +1280,7 @@
       "Bringer NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Bringer.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1350,7 +1351,7 @@
       "Cairn NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Cairn.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1443,7 +1444,7 @@
       "Carlo Maroon NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Carlo Maroon.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1518,7 +1519,7 @@
       "Carinus NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Carinus.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1635,14 +1636,15 @@
   },
   {
     "id": "carinusbroken",
-    "name": "CarinusBroken",
+    "name": "Carinus (Damaged)",
     "aliases": [
       "carinusbroken",
       "npc_carinusbroken",
-      "CarinusBroken NPC"
+      "CarinusBroken NPC",
+      "carinus (damaged)"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Carinus (Damaged).webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1701,7 +1703,7 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "CarinusBroken"
+    "name_pt": "Carinus (Danificado)"
   },
   {
     "id": "carole",
@@ -1712,7 +1714,7 @@
       "Carole Arna NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Carole Arna.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1870,7 +1872,7 @@
       "Ask NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Ask.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1909,7 +1911,7 @@
       "Give Change NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Give Change.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -1948,7 +1950,7 @@
       "Buy NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Buy.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2009,7 +2011,7 @@
       "Casper NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Casper.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2132,7 +2134,7 @@
       "Cecilia NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Cecilia.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2278,7 +2280,7 @@
       "Chef NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Chef.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2317,7 +2319,7 @@
       "Coco NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Coco.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2385,7 +2387,7 @@
       "Conrad NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Conrad.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2439,7 +2441,7 @@
       "Crispyboo NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Crispyboo.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2522,7 +2524,7 @@
       "Crowe NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Crowe.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2646,7 +2648,7 @@
       "D. Ata NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC D. Ata.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2685,7 +2687,7 @@
       "Dice Watcher NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Dice Watcher.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2717,7 +2719,7 @@
       "Dina NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Dina.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2805,14 +2807,15 @@
   },
   {
     "id": "ellenuniform",
-    "name": "EllenUniform",
+    "name": "Ellen (School Uniform)",
     "aliases": [
       "ellenuniform",
       "npc_ellenuniform",
-      "EllenUniform NPC"
+      "EllenUniform NPC",
+      "ellen (school uniform)"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Ellen (School Uniform).webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -2938,7 +2941,7 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "EllenUniform"
+    "name_pt": "Ellen (Uniforme Escolar)"
   },
   {
     "id": "emmie",
@@ -2949,7 +2952,7 @@
       "Emmie NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Emmie.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3020,7 +3023,7 @@
       "Eve NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Eve.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3190,14 +3193,15 @@
   },
   {
     "id": "femalebettybrenda",
-    "name": "Female_BettyBrenda",
+    "name": "Betty",
     "aliases": [
       "female_bettybrenda",
       "npc_female_bettybrenda",
-      "Female_BettyBrenda NPC"
+      "Female_BettyBrenda NPC",
+      "betty"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Betty.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3240,18 +3244,19 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Female_BettyBrenda"
+    "name_pt": "Betty"
   },
   {
     "id": "furrybear",
-    "name": "Furry_Bear",
+    "name": "Furry Bear",
     "aliases": [
       "furry_bear",
       "npc_furry_bear",
-      "Furry_Bear NPC"
+      "Furry_Bear NPC",
+      "furry bear"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Furry Bear.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3298,7 +3303,7 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "Furry_Bear"
+    "name_pt": "Urso Peludo"
   },
   {
     "id": "grannyleisha",
@@ -3309,7 +3314,7 @@
       "Granny Leisha NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Granny Leisha.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3391,7 +3396,7 @@
       "Hartman NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Hartman.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3554,7 +3559,7 @@
       "Kasa NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Kasa.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3615,7 +3620,7 @@
       "Casey NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Casey.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3771,7 +3776,7 @@
       "Lilac NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Lilac.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -3898,7 +3903,7 @@
       "Ye Shiyuan NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Ye Shiyuan.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4006,7 +4011,7 @@
       "Lucius NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Lucius.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4077,7 +4082,7 @@
       "Lyla NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Lyla.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4162,7 +4167,7 @@
       "Lynn NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Lynn.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4282,14 +4287,15 @@
   },
   {
     "id": "mainmecha",
-    "name": "MainMecha",
+    "name": "Golden Mecha",
     "aliases": [
       "mainmecha",
       "npc_mainmecha",
-      "MainMecha NPC"
+      "MainMecha NPC",
+      "golden mecha"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Golden Mecha.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4366,7 +4372,7 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "MainMecha"
+    "name_pt": "Mecaboo Dourado"
   },
   {
     "id": "mcdonaldsbangboo",
@@ -4377,7 +4383,7 @@
       "M-Boo NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC M-Boo.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4416,7 +4422,7 @@
       "Mishka NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Mishka.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4467,7 +4473,7 @@
       "Monna NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Monna.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4652,7 +4658,7 @@
       "Mr. Roar NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Mr. Roar.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4684,14 +4690,15 @@
   },
   {
     "id": "mysteriousman",
-    "name": "MysteriousMan",
+    "name": "Mysterious Man",
     "aliases": [
       "mysteriousman",
       "npc_mysteriousman",
-      "MysteriousMan NPC"
+      "MysteriousMan NPC",
+      "mysterious man"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Mysterious Man.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4748,7 +4755,7 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "MysteriousMan"
+    "name_pt": "Homem Misterioso"
   },
   {
     "id": "nolan",
@@ -4759,7 +4766,7 @@
       "Roland NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Roland.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4810,7 +4817,7 @@
       "Old Demir NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Old Demir.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4919,7 +4926,7 @@
       "Old Duyi NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Old Duyi.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -4977,14 +4984,15 @@
   },
   {
     "id": "olliegarten",
-    "name": "OllieGarten",
+    "name": "Ollie",
     "aliases": [
       "olliegarten",
       "npc_olliegarten",
-      "OllieGarten NPC"
+      "OllieGarten NPC",
+      "ollie"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Ollie.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -5034,7 +5042,7 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "OllieGarten"
+    "name_pt": "Ollie"
   },
   {
     "id": "ophelia",
@@ -5045,7 +5053,7 @@
       "Ophelia NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Ophelia.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -5150,7 +5158,7 @@
       "Orchidea NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Orchidea.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -5254,7 +5262,7 @@
       "Orlenda NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Orlenda.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -5465,7 +5473,7 @@
       "Perlman NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Perlman.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -5544,7 +5552,7 @@
       "Pompey NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Pompey.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -5609,7 +5617,7 @@
       "Prophetboo NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Prophetboo.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -5663,7 +5671,7 @@
       "Central Computing Hub NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Central Computing Hub.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -5717,7 +5725,7 @@
       "Ruby NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Ruby.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -5841,7 +5849,7 @@
       "Sandy NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Sandy.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -5895,7 +5903,7 @@
       "Sarah NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Sarah.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -6003,7 +6011,7 @@
       "Serpico NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Serpico.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -6120,7 +6128,7 @@
       "Severian NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Severian.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -6273,7 +6281,7 @@
       "Shellboo NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Shellboo.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -6334,7 +6342,7 @@
       "Blaze NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Blaze.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -6388,7 +6396,7 @@
       "Susie NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Susie.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -6493,7 +6501,7 @@
       "Sweety NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Sweety.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -6622,7 +6630,7 @@
       "Tarshi NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Tarshi.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -6722,7 +6730,7 @@
       "Fool in a Barrel NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Fool in a Barrel.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -6747,14 +6755,15 @@
   },
   {
     "id": "triviabroken",
-    "name": "TriviaBroken",
+    "name": "Truvia (Damaged)",
     "aliases": [
       "triviabroken",
       "npc_triviabroken",
-      "TriviaBroken NPC"
+      "TriviaBroken NPC",
+      "truvia (damaged)"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Truvia (Damaged).webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -6842,7 +6851,7 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "TriviaBroken"
+    "name_pt": "Truvia (Danificada)"
   },
   {
     "id": "trivia",
@@ -6853,7 +6862,7 @@
       "Truvia NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Truvia.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -6984,7 +6993,7 @@
       "Twiggy NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Twiggy.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -7066,7 +7075,7 @@
       "Vesper NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Vesper.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -7130,7 +7139,7 @@
       "Vince NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Vince.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -7213,7 +7222,7 @@
       "Weatherboo NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Weatherboo.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -7266,14 +7275,15 @@
   },
   {
     "id": "wisechild",
-    "name": "WiseChild",
+    "name": "Wise (Child)",
     "aliases": [
       "wisechild",
       "npc_wisechild",
-      "WiseChild NPC"
+      "WiseChild NPC",
+      "wise (child)"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Wise (Child).webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -7367,7 +7377,7 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "WiseChild"
+    "name_pt": "Wise (Criança)"
   },
   {
     "id": "woof",
@@ -7378,7 +7388,7 @@
       "Woof NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Woof.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -7473,7 +7483,7 @@
       "Ray NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Ray.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -7537,7 +7547,7 @@
       "Yi NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Yi.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -7569,14 +7579,15 @@
   },
   {
     "id": "yuansysmall",
-    "name": "YuansySmall",
+    "name": "Qingming Birds",
     "aliases": [
       "yuansysmall",
       "npc_yuansysmall",
-      "YuansySmall NPC"
+      "YuansySmall NPC",
+      "qingming birds"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Qingming Birds.webp",
     "base_skin_id": "default",
     "skins": [
       {
@@ -7597,7 +7608,7 @@
         "last_verified_version": "game_extract_3.4.0"
       }
     ],
-    "name_pt": "YuansySmall"
+    "name_pt": "Pássaro Qingming"
   },
   {
     "id": "zerothboo",
@@ -7608,7 +7619,7 @@
       "Zerothboo NPC"
     ],
     "faction": "NPC",
-    "image_url": "",
+    "image_url": "images/NPC Zerothboo.webp",
     "base_skin_id": "default",
     "skins": [
       {

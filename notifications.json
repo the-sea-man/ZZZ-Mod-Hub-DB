@@ -1,5 +1,27 @@
 [
   {
+    "id": "2.4.0-release",
+    "date": "2026-12-20T05:46:16Z",
+    "title": "Fairy's Secret Folder 2.4.0 is out",
+    "message": "Switch skins without reloading with the new In-Game Wardrobe, browse Discover by character, drag mods onto characters in the Library, and enjoy presets that follow renamed or moved mods. Also includes Bandizip .rar/.7z support and major Linux speed and memory fixes.",
+    "title_pt_BR": "Fairy's Secret Folder 2.4.0 chegou",
+    "message_pt_BR": "Troque skins sem recarregar com o novo Guarda-roupa no jogo, navegue no Descobrir por personagem, arraste mods para os personagens na Biblioteca e use predefinições que acompanham mods renomeados ou movidos. Também traz suporte ao Bandizip para .rar/.7z e melhorias de velocidade e memória no Linux.",
+    "title_zh": "Fairy's Secret Folder 2.4.0 已发布",
+    "message_zh": "新增游戏内衣柜，无需重载即可切换皮肤；支持在发现页按角色浏览、在库中将 Mod 拖到角色上，重命名或移动 Mod 后预设也会自动跟随。同时新增 Bandizip .rar/.7z 解压支持，并修复了 Linux 上的卡顿与内存占用问题。",
+    "title_es": "Fairy's Secret Folder 2.4.0 ya está aquí",
+    "message_es": "Cambia skins sin recargar con el nuevo Armario en el juego, explora Descubrir por personaje, arrastra mods a los personajes en la Biblioteca y conserva perfiles que siguen a los mods renombrados o movidos. Incluye soporte de Bandizip para .rar/.7z y grandes mejoras de rendimiento y memoria en Linux.",
+    "title_ja": "Fairy's Secret Folder 2.4.0 公開",
+    "message_ja": "新機能「ゲーム内ワードローブ」でリロードなしにスキンを切り替えられます。Discover のキャラクター別表示、ライブラリでのドラッグ移動、名前変更や移動に追従するプリセット、Bandizip での .rar/.7z 展開、Linux での動作とメモリの大幅な改善も含まれます。",
+    "title_ko": "Fairy's Secret Folder 2.4.0 출시",
+    "message_ko": "새 게임 내 옷장으로 리로드 없이 스킨을 전환하고, 탐색에서 캐릭터별로 둘러보고, 라이브러리에서 캐릭터로 모드를 드래그하고, 이름 변경 및 이동을 따라가는 프리셋을 사용하세요. Bandizip .rar/.7z 지원과 Linux 속도 및 메모리 개선도 포함됩니다.",
+    "title_ru": "Вышла Fairy's Secret Folder 2.4.0",
+    "message_ru": "Переключайте скины без перезагрузки с новым внутриигровым гардеробом, ищите моды по персонажам в Discover, перетаскивайте моды на персонажей в библиотеке и используйте пресеты, которые следуют за переименованными и перемещёнными модами. Также добавлена поддержка Bandizip для .rar/.7z и крупные улучшения скорости и памяти на Linux.",
+    "title_th": "Fairy's Secret Folder 2.4.0 เปิดตัวแล้ว",
+    "message_th": "สลับสกินได้โดยไม่ต้องรีโหลดด้วยตู้เสื้อผ้าในเกมใหม่ เลือกดูหน้าค้นพบตามตัวละคร ลากม็อดไปวางบนตัวละครในคลัง และใช้พรีเซ็ตที่ติดตามม็อดเมื่อเปลี่ยนชื่อหรือย้ายโฟลเดอร์ได้แล้ว พร้อมรองรับ Bandizip สำหรับไฟล์ .rar/.7z และปรับปรุงความเร็วและหน่วยความจำบน Linux",
+    "title_zh_TW": "Fairy's Secret Folder 2.4.0 已發布",
+    "message_zh_TW": "新增遊戲內衣櫃，無需重載即可切換造型；支援在探索頁依角色瀏覽、在資料庫中將 Mod 拖到角色上，重新命名或移動 Mod 後預設也會自動跟隨。同時新增 Bandizip .rar/.7z 解壓縮支援，並修復了 Linux 上的卡頓與記憶體佔用問題。"
+  },
+  {
     "id": "2.3.3-release",
     "date": "2026-12-13T21:48:19Z",
     "title": "Fairy's Secret Folder 2.3.3 is out",
