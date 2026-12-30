@@ -310,7 +310,11 @@
         }
       ],
       "game_id": 1211,
-      "name_pt": "Alexandrina Sebastiane"
+      "name_pt": "Alexandrina Sebastiane",
+      "name_zh": "丽娜",
+      "name_zh_tw": "麗娜",
+      "name_ja": "リナ",
+      "name_ko": "리나"
     },
     {
       "id": "alice_thymefield",
@@ -862,7 +866,11 @@
       ],
       "game_id": 1401,
       "name_pt": "Alice Thymefield",
-      "weapon_image_url": "images/Weapon Alice Thymefield.webp"
+      "weapon_image_url": "images/Weapon Alice Thymefield.webp",
+      "name_zh": "爱丽丝",
+      "name_zh_tw": "愛麗絲",
+      "name_ja": "アリス",
+      "name_ko": "앨리스"
     },
     {
       "id": "anby_demara",
@@ -1054,7 +1062,11 @@
       ],
       "game_id": 1011,
       "name_pt": "Anby Demara",
-      "weapon_image_url": "images/Weapon Anby Demara.webp"
+      "weapon_image_url": "images/Weapon Anby Demara.webp",
+      "name_zh": "安比",
+      "name_zh_tw": "安比",
+      "name_ja": "アンビー",
+      "name_ko": "엔비"
     },
     {
       "id": "anton_ivanov",
@@ -1249,7 +1261,11 @@
       ],
       "game_id": 1111,
       "name_pt": "Anton Ivanov",
-      "weapon_image_url": "images/Weapon Anton Ivanov.webp"
+      "weapon_image_url": "images/Weapon Anton Ivanov.webp",
+      "name_zh": "安东",
+      "name_zh_tw": "安東",
+      "name_ja": "アンドー",
+      "name_ko": "앤톤"
     },
     {
       "id": "aria",
@@ -1880,7 +1896,11 @@
         "aria_robot"
       ],
       "name_pt": "Aria",
-      "weapon_image_url": "images/Weapon Aria.webp"
+      "weapon_image_url": "images/Weapon Aria.webp",
+      "name_zh": "爱芮",
+      "name_zh_tw": "愛芮",
+      "name_ja": "アリア",
+      "name_ko": "아리아"
     },
     {
       "id": "asaba_harumasa",
@@ -2316,7 +2336,15 @@
       ],
       "game_id": 1201,
       "name_pt": "Asaba Harumasa",
-      "weapon_image_url": "images/Weapon Asaba Harumasa.webp"
+      "weapon_image_url": "images/Weapon Asaba Harumasa.webp",
+      "name_zh": "悠真",
+      "name_zh_tw": "悠真",
+      "name_ja": "浅羽悠真",
+      "name_ko": "하루마사",
+      "search_names": [
+        "浅羽悠真",
+        "淺羽悠真"
+      ]
     },
     {
       "id": "astra_yao",
@@ -2726,7 +2754,11 @@
       ],
       "game_id": 1311,
       "name_pt": "Astra Yao",
-      "weapon_image_url": "images/Weapon Astra Yao.webp"
+      "weapon_image_url": "images/Weapon Astra Yao.webp",
+      "name_zh": "耀嘉音",
+      "name_zh_tw": "耀嘉音",
+      "name_ja": "アストラ",
+      "name_ko": "아스트라"
     },
     {
       "id": "banyue",
@@ -2977,7 +3009,11 @@
       ],
       "game_id": 1471,
       "name_pt": "Banyue",
-      "weapon_image_url": "images/Weapon Banyue.webp"
+      "weapon_image_url": "images/Weapon Banyue.webp",
+      "name_zh": "般岳",
+      "name_zh_tw": "般岳",
+      "name_ja": "盤岳",
+      "name_ko": "반악"
     },
     {
       "id": "ben_bigger",
@@ -3116,7 +3152,11 @@
       ],
       "game_id": 1121,
       "name_pt": "Ben Bigger",
-      "weapon_image_url": "images/Weapon Ben Bigger.webp"
+      "weapon_image_url": "images/Weapon Ben Bigger.webp",
+      "name_zh": "本",
+      "name_zh_tw": "本",
+      "name_ja": "ベン",
+      "name_ko": "벤"
     },
     {
       "id": "billy_kid",
@@ -3319,7 +3359,11 @@
       ],
       "game_id": 1081,
       "name_pt": "Billy Kid",
-      "weapon_image_url": "images/Weapon Billy Kid.webp"
+      "weapon_image_url": "images/Weapon Billy Kid.webp",
+      "name_zh": "比利",
+      "name_zh_tw": "比利",
+      "name_ja": "ビリー",
+      "name_ko": "빌리"
     },
     {
       "id": "burnice_white",
@@ -3482,7 +3526,11 @@
       ],
       "game_id": 1171,
       "name_pt": "Burnice White",
-      "weapon_image_url": "images/Weapon Burnice White.webp"
+      "weapon_image_url": "images/Weapon Burnice White.webp",
+      "name_zh": "柏妮思",
+      "name_zh_tw": "柏妮思",
+      "name_ja": "バーニス",
+      "name_ko": "버니스"
     },
     {
       "id": "caesar_king",
@@ -3677,7 +3725,11 @@
       ],
       "game_id": 1071,
       "name_pt": "Caesar King",
-      "weapon_image_url": "images/Weapon Caesar King.webp"
+      "weapon_image_url": "images/Weapon Caesar King.webp",
+      "name_zh": "凯撒",
+      "name_zh_tw": "凱撒",
+      "name_ja": "シーザー",
+      "name_ko": "카이사르"
     },
     {
       "id": "cissia",
@@ -4204,7 +4256,11 @@
       ],
       "game_id": 1521,
       "name_pt": "Císsia",
-      "weapon_image_url": "images/Weapon Cissia.webp"
+      "weapon_image_url": "images/Weapon Cissia.webp",
+      "name_zh": "希希芙",
+      "name_zh_tw": "希希芙",
+      "name_ja": "シーシィア",
+      "name_ko": "시시아"
     },
     {
       "id": "corin_wickes",
@@ -4399,7 +4455,11 @@
       ],
       "game_id": 1061,
       "name_pt": "Corin Wickes",
-      "weapon_image_url": "images/Weapon Corin Wickes.webp"
+      "weapon_image_url": "images/Weapon Corin Wickes.webp",
+      "name_zh": "可琳",
+      "name_zh_tw": "可琳",
+      "name_ja": "カリン",
+      "name_ko": "코린"
     },
     {
       "id": "dialyn",
@@ -4716,7 +4776,11 @@
       ],
       "game_id": 1481,
       "name_pt": "Dialyn",
-      "weapon_image_url": "images/Weapon Dialyn.webp"
+      "weapon_image_url": "images/Weapon Dialyn.webp",
+      "name_zh": "琉音",
+      "name_zh_tw": "琉音",
+      "name_ja": "ダイアリン",
+      "name_ko": "다이아린"
     },
     {
       "id": "ellen_joe",
@@ -5082,7 +5146,11 @@
       ],
       "game_id": 1191,
       "name_pt": "Ellen Joe",
-      "weapon_image_url": "images/Weapon Ellen Joe.webp"
+      "weapon_image_url": "images/Weapon Ellen Joe.webp",
+      "name_zh": "艾莲",
+      "name_zh_tw": "艾蓮",
+      "name_ja": "エレン",
+      "name_ko": "엘렌"
     },
     {
       "id": "evelyn_chevalier",
@@ -5468,7 +5536,11 @@
       ],
       "game_id": 1321,
       "name_pt": "Evelyn Chevalier",
-      "weapon_image_url": "images/Weapon Evelyn Chevalier.webp"
+      "weapon_image_url": "images/Weapon Evelyn Chevalier.webp",
+      "name_zh": "伊芙琳",
+      "name_zh_tw": "伊芙琳",
+      "name_ja": "イヴリン",
+      "name_ko": "이블린"
     },
     {
       "id": "grace_howard",
@@ -5704,7 +5776,11 @@
       ],
       "game_id": 1181,
       "name_pt": "Grace Howard",
-      "weapon_image_url": "images/Weapon Grace Howard.webp"
+      "weapon_image_url": "images/Weapon Grace Howard.webp",
+      "name_zh": "格莉丝",
+      "name_zh_tw": "格莉絲",
+      "name_ja": "グレース",
+      "name_ko": "그레이스"
     },
     {
       "id": "hoshimi_miyabi",
@@ -6314,7 +6390,15 @@
       ],
       "game_id": 1091,
       "name_pt": "Hoshimi Miyabi",
-      "weapon_image_url": "images/Weapon Hoshimi Miyabi.webp"
+      "weapon_image_url": "images/Weapon Hoshimi Miyabi.webp",
+      "name_zh": "雅",
+      "name_zh_tw": "雅",
+      "name_ja": "星見雅",
+      "name_ko": "미야비",
+      "search_names": [
+        "星见雅",
+        "星見雅"
+      ]
     },
     {
       "id": "hugo_vlad",
@@ -6692,7 +6776,11 @@
       ],
       "game_id": 1291,
       "name_pt": "Hugo Vlad",
-      "weapon_image_url": "images/Weapon Hugo Vlad.webp"
+      "weapon_image_url": "images/Weapon Hugo Vlad.webp",
+      "name_zh": "雨果",
+      "name_zh_tw": "雨果",
+      "name_ja": "ヒューゴ",
+      "name_ko": "휴고"
     },
     {
       "id": "jane_doe",
@@ -7073,7 +7161,11 @@
       ],
       "game_id": 1261,
       "name_pt": "Jane Doe",
-      "weapon_image_url": "images/Weapon Jane Doe.webp"
+      "weapon_image_url": "images/Weapon Jane Doe.webp",
+      "name_zh": "简",
+      "name_zh_tw": "簡",
+      "name_ja": "ジェーン",
+      "name_ko": "제인"
     },
     {
       "id": "ju_fufu",
@@ -7326,7 +7418,11 @@
       ],
       "game_id": 1391,
       "name_pt": "Ju Fufu",
-      "weapon_image_url": "images/Weapon Ju Fufu.webp"
+      "weapon_image_url": "images/Weapon Ju Fufu.webp",
+      "name_zh": "橘福福",
+      "name_zh_tw": "橘福福",
+      "name_ja": "橘福福",
+      "name_ko": "귤복복"
     },
     {
       "id": "koleda_belobog",
@@ -7489,7 +7585,11 @@
       ],
       "game_id": 1101,
       "name_pt": "Koleda Belobog",
-      "weapon_image_url": "images/Weapon Koleda Belobog.webp"
+      "weapon_image_url": "images/Weapon Koleda Belobog.webp",
+      "name_zh": "珂蕾妲",
+      "name_zh_tw": "珂蕾妲",
+      "name_ja": "クレタ",
+      "name_ko": "콜레다"
     },
     {
       "id": "komano_manato",
@@ -7869,7 +7969,11 @@
       ],
       "game_id": 1441,
       "name_pt": "Komano Manato",
-      "weapon_image_url": "images/Weapon Komano Manato.webp"
+      "weapon_image_url": "images/Weapon Komano Manato.webp",
+      "name_zh": "真斗",
+      "name_zh_tw": "真斗",
+      "name_ja": "狛野真斗",
+      "name_ko": "마나토"
     },
     {
       "id": "lighter",
@@ -8089,7 +8193,11 @@
       ],
       "game_id": 1161,
       "name_pt": "Lighter",
-      "weapon_image_url": "images/Weapon Lighter.webp"
+      "weapon_image_url": "images/Weapon Lighter.webp",
+      "name_zh": "莱特",
+      "name_zh_tw": "萊特",
+      "name_ja": "ライト",
+      "name_ko": "라이터"
     },
     {
       "id": "lucia_elowen",
@@ -8372,7 +8480,11 @@
       ],
       "game_id": 1451,
       "name_pt": "Lúcia Elowen",
-      "weapon_image_url": "images/Weapon Lucia Elowen.webp"
+      "weapon_image_url": "images/Weapon Lucia Elowen.webp",
+      "name_zh": "卢西娅",
+      "name_zh_tw": "盧西婭",
+      "name_ja": "リュシア",
+      "name_ko": "루시아"
     },
     {
       "id": "luciana_de_montefio",
@@ -9174,7 +9286,11 @@
       ],
       "game_id": 1151,
       "name_pt": "Luciana de Montefio",
-      "weapon_image_url": "images/Weapon Luciana de Montefio.webp"
+      "weapon_image_url": "images/Weapon Luciana de Montefio.webp",
+      "name_zh": "露西",
+      "name_zh_tw": "露西",
+      "name_ja": "ルーシー",
+      "name_ko": "루시"
     },
     {
       "id": "nangong_yu",
@@ -9735,7 +9851,11 @@
       ],
       "game_id": 1511,
       "name_pt": "Nangong Yu",
-      "weapon_image_url": "images/Weapon Nangong Yu.webp"
+      "weapon_image_url": "images/Weapon Nangong Yu.webp",
+      "name_zh": "南宫羽",
+      "name_zh_tw": "南宮羽",
+      "name_ja": "南宮羽",
+      "name_ko": "남궁우"
     },
     {
       "id": "nekomiya_mana",
@@ -9915,7 +10035,16 @@
       ],
       "game_id": 1021,
       "name_pt": "Nekomiya Mana",
-      "weapon_image_url": "images/Weapon Nekomiya Mana.webp"
+      "weapon_image_url": "images/Weapon Nekomiya Mana.webp",
+      "name_zh": "猫又",
+      "name_zh_tw": "貓又",
+      "name_ja": "猫又",
+      "name_ko": "네코마타",
+      "search_names": [
+        "猫宫又奈",
+        "貓宮又奈",
+        "猫宮又奈"
+      ]
     },
     {
       "id": "nicole_demara",
@@ -10332,7 +10461,11 @@
       ],
       "game_id": 1031,
       "name_pt": "Nicole Demara",
-      "weapon_image_url": "images/Weapon Nicole Demara.webp"
+      "weapon_image_url": "images/Weapon Nicole Demara.webp",
+      "name_zh": "妮可",
+      "name_zh_tw": "妮可",
+      "name_ja": "ニコ",
+      "name_ko": "니콜"
     },
     {
       "id": "norma_hollowell",
@@ -10779,7 +10912,11 @@
       ],
       "game_id": 1571,
       "name_pt": "Norma Hollowell",
-      "weapon_image_url": "images/Weapon Norma Hollowell.webp"
+      "weapon_image_url": "images/Weapon Norma Hollowell.webp",
+      "name_zh": "诺姆",
+      "name_zh_tw": "諾姆",
+      "name_ja": "ノルムー",
+      "name_ko": "노르마"
     },
     {
       "id": "orphie_magnusson_magus",
@@ -11083,7 +11220,11 @@
       ],
       "game_id": 1301,
       "name_pt": "Orfeu Magnusson & Magus",
-      "weapon_image_url": "images/Weapon Orphie Magnusson & Magus.webp"
+      "weapon_image_url": "images/Weapon Orphie Magnusson & Magus.webp",
+      "name_zh": "奥菲丝&「鬼火」",
+      "name_zh_tw": "奧菲絲&「鬼火」",
+      "name_ja": "オルペウス&「鬼火」",
+      "name_ko": "오피&「도깨비불」"
     },
     {
       "id": "pan_yinhu",
@@ -11447,7 +11588,11 @@
       ],
       "game_id": 1421,
       "name_pt": "Pan Yinhu",
-      "weapon_image_url": "images/Weapon Pan Yinhu.webp"
+      "weapon_image_url": "images/Weapon Pan Yinhu.webp",
+      "name_zh": "潘引壶",
+      "name_zh_tw": "潘引壺",
+      "name_ja": "潘引壺",
+      "name_ko": "반인호"
     },
     {
       "id": "piper_wheel",
@@ -11671,7 +11816,11 @@
       ],
       "game_id": 1281,
       "name_pt": "Piper Wheel",
-      "weapon_image_url": "images/Weapon Piper Wheel.webp"
+      "weapon_image_url": "images/Weapon Piper Wheel.webp",
+      "name_zh": "派派",
+      "name_zh_tw": "派派",
+      "name_ja": "パイパー",
+      "name_ko": "파이퍼"
     },
     {
       "id": "promeia",
@@ -12079,7 +12228,11 @@
       ],
       "game_id": 1541,
       "name_pt": "Promeia",
-      "weapon_image_url": "images/Weapon Promeia.webp"
+      "weapon_image_url": "images/Weapon Promeia.webp",
+      "name_zh": "普罗米娅",
+      "name_zh_tw": "普羅米婭",
+      "name_ja": "プロメイア",
+      "name_ko": "프로미아"
     },
     {
       "id": "pulchra_fellini",
@@ -12410,7 +12563,11 @@
       ],
       "game_id": 1351,
       "name_pt": "Pulchra Fellini",
-      "weapon_image_url": "images/Weapon Pulchra Fellini.webp"
+      "weapon_image_url": "images/Weapon Pulchra Fellini.webp",
+      "name_zh": "波可娜",
+      "name_zh_tw": "波可娜",
+      "name_ja": "プルクラ",
+      "name_ko": "펄크라"
     },
     {
       "id": "pyrois",
@@ -12617,7 +12774,11 @@
       ],
       "game_id": 1551,
       "name_pt": "Pyrois",
-      "weapon_image_url": "images/Weapon Pyrois.webp"
+      "weapon_image_url": "images/Weapon Pyrois.webp",
+      "name_zh": "佩洛伊斯",
+      "name_zh_tw": "佩洛伊斯",
+      "name_ja": "ピュロイス",
+      "name_ko": "피로이스"
     },
     {
       "id": "qingyi",
@@ -12808,7 +12969,11 @@
       ],
       "game_id": 1251,
       "name_pt": "Qingyi",
-      "weapon_image_url": "images/Weapon Qingyi.webp"
+      "weapon_image_url": "images/Weapon Qingyi.webp",
+      "name_zh": "青衣",
+      "name_zh_tw": "青衣",
+      "name_ja": "青衣",
+      "name_ko": "청의"
     },
     {
       "id": "remielle_dan",
@@ -14477,7 +14642,11 @@
       ],
       "game_id": 1581,
       "name_pt": "Remielle Dan",
-      "weapon_image_url": "images/Weapon Remielle Dan.webp"
+      "weapon_image_url": "images/Weapon Remielle Dan.webp",
+      "name_zh": "蕾米埃尔",
+      "name_zh_tw": "蕾米埃爾",
+      "name_ja": "レミエール",
+      "name_ko": "레미엘"
     },
     {
       "id": "seed",
@@ -14788,7 +14957,11 @@
       ],
       "game_id": 1461,
       "name_pt": "Seed",
-      "weapon_image_url": "images/Weapon Seed.webp"
+      "weapon_image_url": "images/Weapon Seed.webp",
+      "name_zh": "「席德」",
+      "name_zh_tw": "「席德」",
+      "name_ja": "「シード」",
+      "name_ko": "「시드」"
     },
     {
       "id": "seth_lowell",
@@ -14980,7 +15153,11 @@
       ],
       "game_id": 1271,
       "name_pt": "Seth Lowell",
-      "weapon_image_url": "images/Weapon Seth Lowell.webp"
+      "weapon_image_url": "images/Weapon Seth Lowell.webp",
+      "name_zh": "赛斯",
+      "name_zh_tw": "賽斯",
+      "name_ja": "セス",
+      "name_ko": "세스"
     },
     {
       "id": "soldier_0_anby",
@@ -15174,7 +15351,11 @@
       ],
       "game_id": 1381,
       "name_pt": "Soldado N.º 0 - Anby",
-      "weapon_image_url": "images/Weapon Soldier 0 - Anby.webp"
+      "weapon_image_url": "images/Weapon Soldier 0 - Anby.webp",
+      "name_zh": "零号·安比",
+      "name_zh_tw": "零號·安比",
+      "name_ja": "0号・アンビー",
+      "name_ko": "0호·엔비"
     },
     {
       "id": "soldier_11",
@@ -15344,7 +15525,11 @@
       ],
       "game_id": 1041,
       "name_pt": "N.º 11",
-      "weapon_image_url": "images/Weapon Soldier 11.webp"
+      "weapon_image_url": "images/Weapon Soldier 11.webp",
+      "name_zh": "「11号」",
+      "name_zh_tw": "「11號」",
+      "name_ja": "「11号」",
+      "name_ko": "「11호」"
     },
     {
       "id": "soukaku",
@@ -15523,7 +15708,11 @@
       ],
       "game_id": 1131,
       "name_pt": "Soukaku",
-      "weapon_image_url": "images/Weapon Soukaku.webp"
+      "weapon_image_url": "images/Weapon Soukaku.webp",
+      "name_zh": "苍角",
+      "name_zh_tw": "蒼角",
+      "name_ja": "蒼角",
+      "name_ko": "소우카쿠"
     },
     {
       "id": "starlight_billy_kid",
@@ -15970,7 +16159,11 @@
       ],
       "game_id": 1531,
       "name_pt": "Billy Estelar",
-      "weapon_image_url": "images/Weapon Starlight - Billy Kid.webp"
+      "weapon_image_url": "images/Weapon Starlight - Billy Kid.webp",
+      "name_zh": "星徽·比利",
+      "name_zh_tw": "星徽·比利",
+      "name_ja": "スターライト･ビリー",
+      "name_ko": "스타라이트·빌리"
     },
     {
       "id": "sunna",
@@ -16679,7 +16872,11 @@
       ],
       "game_id": 1491,
       "name_pt": "Sunna",
-      "weapon_image_url": "images/Weapon Sunna.webp"
+      "weapon_image_url": "images/Weapon Sunna.webp",
+      "name_zh": "千夏",
+      "name_zh_tw": "千夏",
+      "name_ja": "千夏",
+      "name_ko": "수나"
     },
     {
       "id": "trigger",
@@ -16940,7 +17137,11 @@
       ],
       "game_id": 1361,
       "name_pt": "Trigger",
-      "weapon_image_url": "images/Weapon Trigger.webp"
+      "weapon_image_url": "images/Weapon Trigger.webp",
+      "name_zh": "「扳机」",
+      "name_zh_tw": "「扳機」",
+      "name_ja": "「トリガー」",
+      "name_ko": "「트리거」"
     },
     {
       "id": "tsukishiro_yanagi",
@@ -17193,7 +17394,14 @@
       ],
       "game_id": 1221,
       "name_pt": "Tsukishiro Yanagi",
-      "weapon_image_url": "images/Weapon Tsukishiro Yanagi.webp"
+      "weapon_image_url": "images/Weapon Tsukishiro Yanagi.webp",
+      "name_zh": "柳",
+      "name_zh_tw": "柳",
+      "name_ja": "月城柳",
+      "name_ko": "야나기",
+      "search_names": [
+        "月城柳"
+      ]
     },
     {
       "id": "ukinami_yuzuha",
@@ -17765,7 +17973,11 @@
       ],
       "game_id": 1411,
       "name_pt": "Ukinami Yuzuha",
-      "weapon_image_url": "images/Weapon Ukinami Yuzuha.webp"
+      "weapon_image_url": "images/Weapon Ukinami Yuzuha.webp",
+      "name_zh": "柚叶",
+      "name_zh_tw": "柚葉",
+      "name_ja": "浮波柚葉",
+      "name_ko": "유즈하"
     },
     {
       "id": "velina_airgid",
@@ -18228,7 +18440,11 @@
       ],
       "game_id": 1561,
       "name_pt": "Velina Airgid",
-      "weapon_image_url": "images/Weapon Velina Airgid.webp"
+      "weapon_image_url": "images/Weapon Velina Airgid.webp",
+      "name_zh": "维琳娜",
+      "name_zh_tw": "維琳娜",
+      "name_ja": "ヴェリナ",
+      "name_ko": "벨리나"
     },
     {
       "id": "vivian_banshee",
@@ -18843,7 +19059,11 @@
       ],
       "game_id": 1331,
       "name_pt": "Vivian Banshee",
-      "weapon_image_url": "images/Weapon Vivian Banshee.webp"
+      "weapon_image_url": "images/Weapon Vivian Banshee.webp",
+      "name_zh": "薇薇安",
+      "name_zh_tw": "薇薇安",
+      "name_ja": "ビビアン",
+      "name_ko": "비비안"
     },
     {
       "id": "von_lycaon",
@@ -19040,7 +19260,11 @@
       ],
       "game_id": 1141,
       "name_pt": "Von Lycaon",
-      "weapon_image_url": "images/Weapon Von Lycaon.webp"
+      "weapon_image_url": "images/Weapon Von Lycaon.webp",
+      "name_zh": "莱卡恩",
+      "name_zh_tw": "萊卡恩",
+      "name_ja": "ライカン",
+      "name_ko": "리카온"
     },
     {
       "id": "ye_shunguang",
@@ -20509,7 +20733,11 @@
       ],
       "game_id": 1431,
       "name_pt": "Ye Shunguang",
-      "weapon_image_url": "images/Weapon Ye Shunguang.webp"
+      "weapon_image_url": "images/Weapon Ye Shunguang.webp",
+      "name_zh": "叶瞬光",
+      "name_zh_tw": "葉瞬光",
+      "name_ja": "葉瞬光",
+      "name_ko": "엽빛나"
     },
     {
       "id": "yidhari_murphy",
@@ -20729,7 +20957,11 @@
       ],
       "game_id": 1051,
       "name_pt": "Yidhari Murphy",
-      "weapon_image_url": "images/Weapon Yidhari Murphy.webp"
+      "weapon_image_url": "images/Weapon Yidhari Murphy.webp",
+      "name_zh": "伊德海莉",
+      "name_zh_tw": "伊德海莉",
+      "name_ja": "イドリー",
+      "name_ko": "이드하리"
     },
     {
       "id": "yixuan",
@@ -21313,7 +21545,11 @@
         }
       ],
       "game_id": 1371,
-      "name_pt": "Yixuan"
+      "name_pt": "Yixuan",
+      "name_zh": "仪玄",
+      "name_zh_tw": "儀玄",
+      "name_ja": "儀玄",
+      "name_ko": "의현"
     },
     {
       "id": "zhao",
@@ -21484,7 +21720,11 @@
       ],
       "game_id": 1341,
       "name_pt": "Zhao",
-      "weapon_image_url": "images/Weapon Zhao.webp"
+      "weapon_image_url": "images/Weapon Zhao.webp",
+      "name_zh": "照",
+      "name_zh_tw": "照",
+      "name_ja": "照",
+      "name_ko": "자오"
     },
     {
       "id": "zhu_yuan",
@@ -21971,7 +22211,11 @@
       ],
       "game_id": 1241,
       "name_pt": "Zhu Yuan",
-      "weapon_image_url": "images/Weapon Zhu Yuan.webp"
+      "weapon_image_url": "images/Weapon Zhu Yuan.webp",
+      "name_zh": "朱鸢",
+      "name_zh_tw": "朱鳶",
+      "name_ja": "朱鳶",
+      "name_ko": "주연"
     },
     {
       "id": "belle",
@@ -23418,7 +23662,11 @@
         }
       ],
       "game_id": 2021,
-      "name_pt": "Belle"
+      "name_pt": "Belle",
+      "name_zh": "铃",
+      "name_zh_tw": "鈴",
+      "name_ja": "リン",
+      "name_ko": "벨"
     },
     {
       "id": "wise",
@@ -24733,7 +24981,11 @@
         }
       ],
       "game_id": 2011,
-      "name_pt": "Wise"
+      "name_pt": "Wise",
+      "name_zh": "哲",
+      "name_zh_tw": "哲",
+      "name_ja": "アキラ",
+      "name_ko": "와이즈"
     },
     {
       "id": "sigrid_de_l_azur",
@@ -25336,7 +25588,11 @@
       ],
       "game_id": 1591,
       "name_pt": "Sigrid de L'Azur",
-      "weapon_image_url": "images/Weapon Sigrid de L'Azur.webp"
+      "weapon_image_url": "images/Weapon Sigrid de L'Azur.webp",
+      "name_zh": "希格莉德",
+      "name_zh_tw": "希格莉德",
+      "name_ja": "シグリッド",
+      "name_ko": "시그리드"
     },
     {
       "id": "claret_flint",
@@ -25634,7 +25890,11 @@
       ],
       "game_id": 1611,
       "name_pt": "Claret Flint",
-      "weapon_image_url": "images/Weapon Claret Flint.webp"
+      "weapon_image_url": "images/Weapon Claret Flint.webp",
+      "name_zh": "克拉蕾",
+      "name_zh_tw": "克拉蕾",
+      "name_ja": "クラレッタ",
+      "name_ko": "클라렛"
     },
     {
       "id": "roxy_ifrita_pryce",
@@ -26028,7 +26288,11 @@
       ],
       "game_id": 1621,
       "name_pt": "Roxy Ifrita Pryce",
-      "weapon_image_url": "images/Weapon Roxy Ifrita Pryce.webp"
+      "weapon_image_url": "images/Weapon Roxy Ifrita Pryce.webp",
+      "name_zh": "洛克茜",
+      "name_zh_tw": "洛克茜",
+      "name_ja": "ロクシー",
+      "name_ko": "록시"
     },
     {
       "id": "phoenix_reffaella",
@@ -26768,7 +27032,11 @@
       ],
       "game_id": 1641,
       "name_pt": "Phoenix Rafaella",
-      "weapon_image_url": "images/Weapon Phoenix Reffaella.webp"
+      "weapon_image_url": "images/Weapon Phoenix Reffaella.webp",
+      "name_zh": "菲欧妮",
+      "name_zh_tw": "菲歐妮",
+      "name_ja": "フィオニー",
+      "name_ko": "피닉스"
     },
     {
       "id": "severian_lowell",
@@ -27374,7 +27642,11 @@
       ],
       "game_id": 1631,
       "name_pt": "Severian Lowell",
-      "weapon_image_url": "images/Weapon Severian Lowell.webp"
+      "weapon_image_url": "images/Weapon Severian Lowell.webp",
+      "name_zh": "赛维里安",
+      "name_zh_tw": "賽維里安",
+      "name_ja": "セヴェリアン",
+      "name_ko": "세베리안"
     },
     {
       "id": "sunbringer",
@@ -28104,7 +28376,11 @@
         "dracaene"
       ],
       "name_pt": "Alvorada",
-      "weapon_image_url": "images/Weapon Eldreda.webp"
+      "weapon_image_url": "images/Weapon Eldreda.webp",
+      "name_zh": "挽昼",
+      "name_zh_tw": "挽晝",
+      "name_ja": "サンブリンガー",
+      "name_ko": "태양을 가져온 자"
     },
     {
       "id": "kafka",
@@ -28520,7 +28796,11 @@
       ],
       "game_id": 1651,
       "name_pt": "Kafka",
-      "weapon_image_url": "images/Weapon Kafka.webp"
+      "weapon_image_url": "images/Weapon Kafka.webp",
+      "name_zh": "卡芙卡",
+      "name_zh_tw": "卡芙卡",
+      "name_ja": "カフカ",
+      "name_ko": "카프카"
     },
     {
       "id": "robin",
@@ -29125,7 +29405,11 @@
       ],
       "game_id": 1661,
       "name_pt": "Robin",
-      "weapon_image_url": "images/Weapon Robin.webp"
+      "weapon_image_url": "images/Weapon Robin.webp",
+      "name_zh": "知更鸟",
+      "name_zh_tw": "知更鳥",
+      "name_ja": "ロビン",
+      "name_ko": "로빈"
     },
     {
       "id": "aria_robot",
@@ -29542,7 +29826,11 @@
         "discordant_note"
       ],
       "name_pt": "Aria",
-      "weapon_image_url": "images/Weapon Aria (Robot).webp"
+      "weapon_image_url": "images/Weapon Aria (Robot).webp",
+      "name_zh": "爱芮（机器人）",
+      "name_zh_tw": "愛芮（機器人）",
+      "name_ja": "アリア（ロボット）",
+      "name_ko": "아리아 (로봇)"
     },
     {
       "id": "lindverne",
@@ -30127,7 +30415,9 @@
       "parent_character_id": "sunbringer",
       "form_type": "teenage",
       "name_pt": "Lindverne Alvorada",
-      "weapon_image_url": "images/Weapon Lindverne.webp"
+      "weapon_image_url": "images/Weapon Lindverne.webp",
+      "name_zh": "林德薇恩",
+      "name_zh_tw": "林德薇恩"
     },
     {
       "id": "dracaene",
@@ -30644,7 +30934,9 @@
       "game_id": 1603,
       "parent_character_id": "sunbringer",
       "form_type": "child",
-      "weapon_image_url": "images/Weapon Dracaene.webp"
+      "weapon_image_url": "images/Weapon Dracaene.webp",
+      "name_zh": "德蕾琪娜",
+      "name_zh_tw": "德蕾琪娜"
     }
   ]
 }

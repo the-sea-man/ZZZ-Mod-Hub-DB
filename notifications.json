@@ -1,5 +1,27 @@
 [
   {
+    "id": "2.4.1-release",
+    "date": "2026-12-26T14:30:00Z",
+    "title": "Fairy's Secret Folder 2.4.1 is out",
+    "message": "Two new app styles, several pictures per mod, and linking many mods to GameBanana at once. The app also installs locked archives, shows which mods share a key, finds XXMI in any folder, and shows Agent names in Chinese, Japanese and Korean.",
+    "title_pt_BR": "Fairy's Secret Folder 2.4.1 chegou",
+    "message_pt_BR": "Dois novos estilos do app, várias imagens por mod e vínculo de muitos mods ao GameBanana de uma vez. O app também instala arquivos com senha, mostra quais mods usam a mesma tecla, encontra o XXMI em qualquer pasta e mostra os nomes dos Agentes em chinês, japonês e coreano.",
+    "title_zh": "Fairy's Secret Folder 2.4.1 已发布",
+    "message_zh": "新增两种应用风格，一个 Mod 可放多张图片，还能批量关联 GameBanana。现在可以安装加密压缩包、显示哪些 Mod 共用按键、在任意文件夹中找到 XXMI，并以中文、日文和韩文显示代理人名字。",
+    "title_es": "Fairy's Secret Folder 2.4.1 ya está aquí",
+    "message_es": "Dos estilos nuevos, varias imágenes por mod y vínculo de muchos mods a GameBanana de una vez. La app también instala archivos con contraseña, muestra qué mods comparten una tecla, encuentra XXMI en cualquier carpeta y muestra los nombres de los Agentes en chino, japonés y coreano.",
+    "title_ja": "Fairy's Secret Folder 2.4.1 公開",
+    "message_ja": "新しいアプリスタイル 2 種、1 つの MOD に複数の画像、GameBanana へのまとめてリンクに対応しました。パスワード付きアーカイブのインストール、同じキーを使う MOD の表示、フォルダーを問わない XXMI の検出、エージェント名の日本語・中国語・韓国語表示もできます。",
+    "title_ko": "Fairy's Secret Folder 2.4.1 출시",
+    "message_ko": "새 앱 스타일 2개, 모드 하나에 여러 이미지, 여러 모드를 한 번에 GameBanana에 연결하는 기능이 추가되었습니다. 암호가 걸린 압축 파일도 설치하고, 같은 키를 쓰는 모드를 보여 주고, 어느 폴더에 있든 XXMI를 찾고, 에이전트 이름을 한국어, 중국어, 일본어로 표시합니다.",
+    "title_ru": "Вышла Fairy's Secret Folder 2.4.1",
+    "message_ru": "Два новых стиля, несколько картинок у мода и связь многих модов с GameBanana за один раз. Приложение также ставит архивы под паролем, показывает моды с общей клавишей, находит XXMI в любой папке и показывает имена агентов на китайском, японском и корейском.",
+    "title_th": "Fairy's Secret Folder 2.4.1 เปิดตัวแล้ว",
+    "message_th": "สไตล์แอปใหม่สองแบบ หลายรูปต่อหนึ่งม็อด และลิงก์ม็อดหลายตัวกับ GameBanana ในครั้งเดียว แอปยังติดตั้งไฟล์ที่ใส่รหัสผ่านได้ บอกว่าม็อดใดใช้ปุ่มเดียวกัน หา XXMI ได้ในทุกโฟลเดอร์ และแสดงชื่อ Agent เป็นภาษาจีน ญี่ปุ่น และเกาหลี",
+    "title_zh_TW": "Fairy's Secret Folder 2.4.1 已發布",
+    "message_zh_TW": "新增兩種應用程式風格，一個 Mod 可放多張圖片，還能批次連結 GameBanana。現在可以安裝加密壓縮檔、顯示哪些 Mod 共用按鍵、在任意資料夾中找到 XXMI，並以中文、日文和韓文顯示代理人名字。"
+  },
+  {
     "id": "2.4.0-release",
     "date": "2026-12-20T05:46:16Z",
     "title": "Fairy's Secret Folder 2.4.0 is out",
