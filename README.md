@@ -1,7 +1,7 @@
-# ZZZ Mod Hub — Authoritative Character & Asset Database (`ZZZ-Mod-Hub-DB`)
+# ZZZ Mod Hub — Public Character & Hash Database (`ZZZ-Mod-Hub-DB`)
 
-> **Role:** Authoritative source repository for Zenless Zone Zero in-game asset metadata, 3DMigoto buffer/texture hashes, and UI artwork distributed to `ZzzModManager-Tauri` (`the-sea-man/ZZZ-Mod-Hub-DB`).
-> Prioritizes direct offline game-file extraction for released game content over external scraping or legacy imports.
+> **Generated Repository — Do Not Edit Directly.**
+> This repository (`the-sea-man/ZZZ-Mod-Hub-DB`) is published automatically from the `database/` directory of ZZZ Mod Hub by `scripts/publish_db.py`. Any manual edits pushed directly to this repository will be overwritten on the next database sync.
 
 ## Contents
 
@@ -11,11 +11,3 @@
 - `npcs.json`, `weapons.json`, `enemies.json`, `ui.json` — Non-playable entity and UI target definitions.
 - `notifications.json`, `community_feed.json`, `supporters.json`, `special_thanks.json` — In-app release announcements, community feed, Patreon supporters, and people thanked for testing or other help.
 - `images/` — Agent and outfit portraits, icons, and mindscape artwork.
-
-## Local Workspace Contributors
-
-- Read `AGENTS.md` for source hierarchy, OpSec rules, and cross-project boundaries.
-- Route cross-project updates, sync requests, and bug reports through `INBOX.md`.
-- Validate schema, image headers, and repository integrity before publishing:
-  - `python -B scripts/db_doctor.py`
-  - `python -B -m unittest discover -s tests -t . -v` (`tests/test_db_integrity.py`)

@@ -7,7 +7,7 @@
       "ellen weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Deep Sea Visitor.webp",
+    "image_url": "images/W-Engine Deep Sea Visitor.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -39,7 +39,7 @@
       "nekomata weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Steel Cushion.webp",
+    "image_url": "images/W-Engine Steel Cushion.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -71,7 +71,7 @@
       "soldier 11 weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine The Brimstone.webp",
+    "image_url": "images/W-Engine The Brimstone.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -120,7 +120,7 @@
       "lycaon weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine The Restrained.webp",
+    "image_url": "images/W-Engine The Restrained.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -152,7 +152,7 @@
       "grace weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Fusion Compiler.webp",
+    "image_url": "images/W-Engine Fusion Compiler.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -196,7 +196,7 @@
       "rina weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Weeping Cradle.webp",
+    "image_url": "images/W-Engine Weeping Cradle.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -235,7 +235,7 @@
       "koleda weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Hellfire Gears.webp",
+    "image_url": "images/W-Engine Hellfire Gears.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -274,7 +274,7 @@
       "zhu yuan weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Riot Suppressor Mark VI.webp",
+    "image_url": "images/W-Engine Riot Suppressor Mark VI.png",
     "release_date": "2024-07-24",
     "base_skin_id": "default",
     "skins": [
@@ -313,7 +313,7 @@
       "jane doe weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Sharpened Stinger.webp",
+    "image_url": "images/W-Engine Sharpened Stinger.png",
     "release_date": "2024-09-04",
     "base_skin_id": "default",
     "skins": [
@@ -345,7 +345,7 @@
       "caesar weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Tusks of Fury.webp",
+    "image_url": "images/W-Engine Tusks of Fury.png",
     "release_date": "2024-09-25",
     "base_skin_id": "default",
     "skins": [
@@ -407,7 +407,7 @@
       "burnice weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Flamemaker Shaker.webp",
+    "image_url": "images/W-Engine Flamemaker Shaker.png",
     "release_date": "2024-10-16",
     "base_skin_id": "default",
     "skins": [
@@ -469,7 +469,7 @@
       "miyabi weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Hailstorm Shrine.webp",
+    "image_url": "images/W-Engine Hailstorm Shrine.png",
     "release_date": "2024-12-18",
     "base_skin_id": "default",
     "skins": [
@@ -523,7 +523,7 @@
       "yanagi weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Timeweaver.webp",
+    "image_url": "images/W-Engine Timeweaver.png",
     "release_date": "2024-11-06",
     "base_skin_id": "default",
     "skins": [
@@ -562,7 +562,7 @@
       "lighter weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Blazing Laurel.webp",
+    "image_url": "images/W-Engine Blazing Laurel.png",
     "release_date": "2024-11-27",
     "base_skin_id": "default",
     "skins": [
@@ -594,7 +594,7 @@
       "anby weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Demara Battery Mark II.webp",
+    "image_url": "images/W-Engine Demara Battery Mark II.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -626,7 +626,7 @@
       "nicole weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine The Vault.webp",
+    "image_url": "images/W-Engine The Vault.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -658,7 +658,7 @@
       "billy weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Starlight Engine Replica.webp",
+    "image_url": "images/W-Engine Starlight Engine Replica.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -695,7 +695,7 @@
       "ben weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Big Cylinder.webp",
+    "image_url": "images/W-Engine Big Cylinder.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -727,7 +727,7 @@
       "anton weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Drill Rig - Red Axis.webp",
+    "image_url": "images/W-Engine Drill Rig - Red Axis.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -759,7 +759,7 @@
       "corin weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Housekeeper.webp",
+    "image_url": "images/W-Engine Housekeeper.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -791,7 +791,7 @@
       "soukaku weapon"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Bashful Demon.webp",
+    "image_url": "images/W-Engine Bashful Demon.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -919,7 +919,7 @@
       "bunny_band"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Bunny Band.webp",
+    "image_url": "images/W-Engine Bunny Band.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -950,7 +950,7 @@
       "street_superstar"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Street Superstar.webp",
+    "image_url": "images/W-Engine Street Superstar.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -984,7 +984,7 @@
       "steam_oven"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Steam Oven.webp",
+    "image_url": "images/W-Engine Steam Oven.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -1015,7 +1015,7 @@
       "starlight_engine"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Starlight Engine.webp",
+    "image_url": "images/W-Engine Starlight Engine.png",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -1042,7 +1042,7 @@
       "gilded_blossom"
     ],
     "faction": "W-Engine",
-    "image_url": "images/W-Engine Gilded Blossom.webp",
+    "image_url": "images/W-Engine Gilded Blossom.png",
     "release_date": "2024-08-14",
     "base_skin_id": "default",
     "skins": [
