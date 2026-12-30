@@ -7,7 +7,7 @@
       "Fairy NPC"
     ],
     "faction": "Phaethon",
-    "image_url": "images/NPC Fairy.png",
+    "image_url": "images/NPC Fairy.webp",
     "release_date": "2024-07-04"
   },
   {
@@ -18,7 +18,7 @@
       "Rain NPC"
     ],
     "faction": "Sixth Street",
-    "image_url": "images/NPC Rain.png",
+    "image_url": "images/NPC Rain.webp",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -96,7 +96,7 @@
       "Shepherd NPC"
     ],
     "faction": "Hollow Investigator",
-    "image_url": "images/NPC Shepherd.png",
+    "image_url": "images/NPC Shepherd.webp",
     "release_date": "2024-07-04"
   },
   {
@@ -107,7 +107,7 @@
       "Venus NPC"
     ],
     "faction": "Promenade",
-    "image_url": "images/NPC Venus.png",
+    "image_url": "images/NPC Venus.webp",
     "release_date": "2024-07-04"
   },
   {
@@ -118,7 +118,7 @@
       "Asha Arcade"
     ],
     "faction": "Godfinger",
-    "image_url": "images/NPC Asha.png",
+    "image_url": "images/NPC Asha.webp",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -215,7 +215,7 @@
       "Elfy Music"
     ],
     "faction": "Bardic Needle",
-    "image_url": "images/NPC Elfy.png",
+    "image_url": "images/NPC Elfy.webp",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -259,7 +259,7 @@
       "Tin Master Coffee"
     ],
     "faction": "Coff Cafe",
-    "image_url": "images/NPC Tin Master.png",
+    "image_url": "images/NPC Tin Master.webp",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -297,7 +297,7 @@
       "sjal"
     ],
     "faction": "Waterfall Soup",
-    "image_url": "images/NPC Sjal.png",
+    "image_url": "images/NPC Sjal.webp",
     "release_date": "2024-07-04"
   },
   {
@@ -308,7 +308,7 @@
       "General Chop Ramen"
     ],
     "faction": "Waterfall Soup",
-    "image_url": "images/NPC General Chop.png",
+    "image_url": "images/NPC General Chop.webp",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -451,7 +451,7 @@
       "Enzo Workshop"
     ],
     "faction": "Turbo Remaster",
-    "image_url": "images/NPC Enzo.png",
+    "image_url": "images/NPC Enzo.webp",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -560,7 +560,7 @@
       "Howl Dog"
     ],
     "faction": "Newsstand",
-    "image_url": "images/NPC Howl.png",
+    "image_url": "images/NPC Howl.webp",
     "release_date": "2024-07-04"
   },
   {
@@ -571,7 +571,7 @@
       "Mewmew"
     ],
     "faction": "Public Security",
-    "image_url": "images/NPC Officer Mewmew.png",
+    "image_url": "images/NPC Officer Mewmew.webp",
     "release_date": "2024-07-04",
     "base_skin_id": "default",
     "skins": [
@@ -610,7 +610,7 @@
       "Gingerbread NPC"
     ],
     "faction": "Lumina Square",
-    "image_url": "images/NPC Gingerbread.png",
+    "image_url": "images/NPC Gingerbread.webp",
     "release_date": "2026-04-10"
   },
   {
@@ -621,7 +621,7 @@
       "Potato NPC"
     ],
     "faction": "Lumina Square",
-    "image_url": "images/NPC Potato.png",
+    "image_url": "images/NPC Potato.webp",
     "release_date": "2026-04-10"
   },
   {

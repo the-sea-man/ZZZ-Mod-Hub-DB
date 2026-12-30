@@ -1,6 +1,11 @@
 # =======================================================
 # Permanent Whitelist: Only Track Distribution Database Files
 # =======================================================
+# Git origin (the-sea-man/ZZZ-Mod-Hub-DB) is a public distribution mirror.
+# Workspace governance/AI/script/test files (AGENTS.md, CLAUDE.md, GEMINI.md,
+# .gemini/, .agents/, INBOX.md, FACTS.md, UNKNOWN.md, STATUS.md, scripts/, tests/)
+# stay intentionally untracked locally until publishing ownership decouples from
+# ZzzModManager-Tauri/scripts/publish_db.py.
 
 # 1. Ignore everything by default
 /*
@@ -21,6 +26,8 @@
 /merge_report.json
 /test*.json
 /Tests-Do_Not_Upload/
+/node_modules/
+/.pytest_cache/
 *.tmp
 *.bak
 *.log
